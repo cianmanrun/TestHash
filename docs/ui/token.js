@@ -71,11 +71,18 @@ async function read(fast=false){
   if(!document.hidden)timer=setTimeout(()=>read(Date.now()-lastDirect>=80000),delay)
  }
 }
-function activate(event){
- stream?.close();clearTimeout(timer)
- if(document.hidden)return
+let retryStream,backoff=15000
+function subscribe(){
+ if(!labels.length||document.hidden)return
  // Public, untrusted invalidation signal. Neither mint nor URL is taken from it.
  stream=new EventSource(topic+'/sse')
+ stream.onopen=()=>{backoff=15000}
+ stream.onerror=()=>{
+  stream.close()
+  clearTimeout(retryStream)
+  retryStream=setTimeout(subscribe,backoff)
+  backoff=Math.min(300000,backoff*2)
+ }
  stream.onmessage=evt=>{
   try{
    const hint=JSON.parse(evt.data)
@@ -89,11 +96,21 @@ function activate(event){
    read(true)
   }catch{}
  }
+}
+function suspend(){
+ stream?.close()
+ clearTimeout(queued);clearTimeout(timer);clearTimeout(retryStream)
+}
+function activate(event){
+ suspend()
+ if(document.hidden)return
+ // Only the desktop shows the CA and trading link. Other routes poll without opening a stream.
+ if(labels.length)retryStream=setTimeout(subscribe,650)
  if(!event&&cached()){lastDirect=Date.now();read(false)}
  else read(true)
 }
 window.addEventListener('online',activate)
-window.addEventListener('pagehide',()=>{stream?.close();clearTimeout(timer)})
+window.addEventListener('pagehide',suspend)
 window.addEventListener('pageshow',e=>{if(e.persisted)activate(e)})
 document.addEventListener('visibilitychange',activate)
 activate()
