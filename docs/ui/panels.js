@@ -6,12 +6,11 @@ for(const b of all('[data-boost]'))b.onclick=()=>{
  for(const a of all('[data-boost]'))a.setAttribute('aria-expanded',String(a===b&&open))
  show('boostMore',open);text('boostMore',info[b.dataset.boost])
 }
-for(const id of 'xBurn xBlock myDue myPaid myPower have claimDue inPot pays myWorth sPaid sBurned sBack sBlocks aCap aHold aHolders aSupply aWhere aFull aGone aShare aCounting aBurners aPaid aPaidTo aPot aOwed aSpent '.split(' '))text(id,'Inactive')
+for(const id of 'xBurn xBlock myDue myPaid myPower sBack sBlocks aCounting aBurners aOwed aSpent'.split(' '))text(id,'Inactive')
 for(const a of all('[data-page=analytics] dd'))if(a.textContent.trim()==='–')a.textContent='N/A'
 for(const a of all('[data-page=analytics] .curve'))if(!a.children.length)a.textContent='No records available.'
 text('yFuel','Testnet');text('yHelped',INDEX);text('yProgram',PROGRAM)
-text('claimGo','Review proposed rules');$('claimGo').removeAttribute('data-address')
-$('claimGo').onclick=()=>location.assign('/whitepaper/#money')
+import './claims.js'
 text('many','0 listings');text('noLots','No marketplace contract is active. Explore the catalog below.');show('noLots',true)
 text('noOwn','No TestHash machines issued.');show('noOwn',true);show('toMarket',true)
 text('mintNote','Planned mint · pricing preview only');text('mintGo','Minting inactive')

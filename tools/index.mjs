@@ -48,6 +48,7 @@ const changed=new Map()
 for(const e of rows.reverse()){
  if(e.err||!e.memo?.includes('TestHash/1/'))continue
  let ps
+ await new Promise(resolve=>setTimeout(resolve,315))
  try{ps=await fetchReceipt(e.signature)}
  catch(error){
   if(/Not a successful|Invalid batch|Missing TestHash|Invalid proof|Proof mismatch/.test(error.message))continue

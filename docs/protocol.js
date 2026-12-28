@@ -20,10 +20,11 @@ export async function check(p){
  if(zeroBits(h)<BITS||(p.hash!==undefined&&p.hash!==hex(h)))throw Error('Proof mismatch')
  return hex(h)
 }
-export function receiptTx(wallet,blockhash,nonces){
+export function receiptTx(wallet,blockhash,nonces,registration=null){
+ if(registration!==null&&(!/^TestHash\/claim\/1\/[0-9]{5}\/[1-9A-HJ-NP-Za-km-z]{32,44}\/[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(registration)||nonces.length))throw Error('Invalid registration')
  const W=globalThis.solanaWeb3
  const tx=new W.Transaction({feePayer:new W.PublicKey(wallet),recentBlockhash:blockhash})
- tx.add(new W.TransactionInstruction({programId:new W.PublicKey(PROGRAM),keys:[],data:enc.encode('TestHash/1/'+nonces.join(','))}))
+ tx.add(new W.TransactionInstruction({programId:new W.PublicKey(PROGRAM),keys:[],data:enc.encode(registration??('TestHash/1/'+nonces.join(',')))}))
  const msg=tx.compileMessage()
  // The read-only index is deliberately not passed to Memo, which requires every
  // instruction account to sign. It never receives money or write privileges.

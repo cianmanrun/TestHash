@@ -1,5 +1,5 @@
 import {MINT,POOL,DATA,market,chain,read,estimate,sol} from '../operations.js'
-import {INDEX,GENESIS,DAY,validKey} from '../protocol.js'
+import {PROGRAM,DAY,validKey} from '../protocol.js'
 import {$,text,show,link,short,mode,fmt,utc,now,table,row,addressLink,copy} from './common.js'
 import {user} from './live.js'
 const dollars=v=>v==null?'Unavailable':Number(v).toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:v<1?10:2})
@@ -15,13 +15,13 @@ function update(key,value){for(const tag of document.querySelectorAll('[data-val
 function preview(){
  const day=Math.floor(now()/DAY)
  const ready=ledger&&ledger.complete&&data&&data.started<=(day-1)*DAY&&now()-data.updated<2100&&liveBalance!==null
- const n=liveBalance===null?null:Math.floor(liveBalance/3)
+ const n=liveBalance===null?null:Math.floor(Math.min(remaining,liveBalance)/3)
  text('pays',n===null?'Unavailable':sol(n))
  text('inPot',sol(liveBalance));text('aPot',sol(liveBalance));update('pool',sol(liveBalance))
- text('claimDue',liveBalance===null?'Checking reserve':liveBalance?'Tracking only':'Awaiting funding')
+ text('claimDue',liveBalance===null?'Checking reserve':liveBalance?(day<20816?'First round Dec 29':day===20816?'Registration open':'Daily settlement'):'Awaiting funding')
  candidate=null
  if(ready){
-  candidate=estimate(liveBalance,ledger.value.users,day-1)
+  candidate=estimate(Math.min(liveBalance,149988640),ledger.value.users,day-1)
   text('myWorth',user.key?sol(candidate.rows.find(p=>p.wallet===user.key)?.lamports??0):'Select a wallet')
  }else text('myWorth','Pending daily close')
  const why=!data?'Archive not available yet.':data.started>(day-1)*DAY?'Waiting for the first complete UTC day of receipts.':now()-data.updated>=2100?'Archive delayed. Estimates paused.':'Waiting for a complete network and reserve read.'
@@ -35,11 +35,45 @@ $('dailyFile').onclick=()=>{
 }
 $('poolLink').href=url;$('poolLink').textContent=POOL
 $('copyPool').onclick=()=>copy($('copyPool'),POOL)
+let sent=[],page=0,remaining=149988640
+const transfers=new Map()
+function paint(){
+ const pages=Math.max(1,Math.ceil(sent.length/8))
+ page=Math.min(pages-1,Math.max(0,page))
+ $('handedBack').disabled=page===0;$('handedOn').disabled=page===pages-1
+ text('handedAt',(page+1)+' / '+pages)
+ table('handedRows',sent.slice(page*8,page*8+8).map(p=>row(utc(p.time),addressLink(p.wallet),sol(p.amount),link(short(p.sig),'https://solscan.io/tx/'+p.sig))),'No finalized miner payouts found.')
+}
+$('handedBack').onclick=()=>{page--;paint()}
+$('handedOn').onclick=()=>{page++;paint()}
+async function paid(tx,id){
+ const list=[]
+ for(const e of tx){
+  if(e.err||!e.memo?.includes('TestHash/reward/1/'))continue
+  if(!transfers.has(e.signature)){
+   const t=await read('getTransaction',[e.signature,{commitment:'finalized',encoding:'jsonParsed',maxSupportedTransactionVersion:0}])
+   if(!t)throw Error('Not yet indexed')
+   const m=t.transaction.message,ix=m.instructions[0],q=ix.parsed?.info
+   if(t.meta.err||t.transaction.signatures[0]!==e.signature||m.accountKeys[0].pubkey!==POOL||!m.accountKeys[0].signer||m.instructions.length!==2||ix.program!=='system'||ix.parsed.type!=='transfer'||q.source!==POOL||!Number.isSafeInteger(q.lamports)||q.lamports<1000000||m.instructions[1].programId!==PROGRAM||!/^TestHash\/reward\/1\/\d{5}$/.test(m.instructions[1].parsed))continue
+   const n=m.accountKeys.findIndex(a=>a.pubkey===q.destination)
+   if(t.meta.postBalances[n]-t.meta.preBalances[n]!==q.lamports)continue
+   transfers.set(e.signature,{time:t.blockTime,sig:e.signature,wallet:q.destination,fee:t.meta.fee,amount:q.lamports})
+  }
+  list.push(transfers.get(e.signature))
+ }
+ if(id!==generation)return
+ sent=list;paint()
+ const amount=list.reduce((a,b)=>a+b.amount,0)
+ remaining=Math.max(0,149988640-amount-list.reduce((a,b)=>a+b.fee,0))
+ text('sPaid',sol(amount));text('aPaid',sol(amount));text('aPaidTo',new Set(list.map(p=>p.wallet)).size)
+ preview()
+}
 async function activity(id){
  try{
-  const tx=await read('getSignaturesForAddress',[POOL,{limit:20,commitment:'finalized'}])
+  const tx=await read('getSignaturesForAddress',[POOL,{limit:1000,commitment:'finalized'}])
   if(id!==generation)return
-  table('poolActivity',tx.filter(t=>!t.err).map(t=>row(t.blockTime?utc(t.blockTime):'Unknown time',fmt(t.slot),link(short(t.signature),'https://solscan.io/tx/'+t.signature))),'No successful transactions in the latest 20 entries.')
+  paid(tx,id).catch(()=>table('handedRows',[],'Could not read transfers. Check Solscan.'))
+  table('poolActivity',tx.slice(0,20).filter(t=>!t.err).map(t=>row(t.blockTime?utc(t.blockTime):'Unknown time',fmt(t.slot),link(short(t.signature),'https://solscan.io/tx/'+t.signature))),'No successful transactions in the latest 20 entries.')
  }catch{if(id===generation)table('poolActivity',[],'Activity unavailable. Check the reserve on Solscan.')}
 }
 async function personal(){
@@ -81,7 +115,7 @@ async function refresh(){
   preview();return
  }
  const pending=personal()
- if(mode==='payouts')activity(id)
+ if(['payouts','analytics'].includes(mode))activity(id)
  const [s,q]=await Promise.allSettled([recent('funds',chain),recent('market',()=>market(MINT))])
  if(id!==generation)return
  const backup=data?.mint===mint&&data?.pool===POOL&&now()-data.updated<2100?data:null

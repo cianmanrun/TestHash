@@ -272,9 +272,9 @@ dialog { width:100%; max-width:none; margin:auto 0 0; padding:18px 18px calc(22p
     <div class="two">
       <div><div class="box full" id="claim">
         <h3>Miner reserve</h3><p class="much" id="claimDue">–</p>
-        <button type="button" class="big" data-address id="claimGo">Connect wallet</button>
-        <p class="read" id="claimNote">Mainnet balance only. No claim contract is active. Points have no cash value.</p>
-        <p id="claimSays" role="status"></p>
+        <button type="button" class="big" disabled id="claimGo">Checking eligibility</button>
+        <p class="read" id="claimNote">Register once per UTC mining day with a Testnet memo. Publish valid proofs with the same wallet. Any eligible mainnet SOL goes to that address. Never send a deposit. <a href="/whitepaper/#money">Rules</a></p>
+        <p id="claimSays" role="status"></p><p class="read">Daily schedule · 00:00 UTC to 23:59 UTC. First eligible day Dec 29, 2026. Settlement from 00:05 UTC the next day. Registration uses test SOL only.</p>
       </div>
       <dl class="facts full">
         <div><dt>In the pot</dt><dd id="inPot">–</dd></div>
@@ -282,7 +282,7 @@ dialog { width:100%; max-width:none; margin:auto 0 0; padding:18px 18px calc(22p
         <div><dt>Previous day estimate</dt><dd id="myWorth">–</dd></div>
       </dl>
       <h3 class="next"><span class="full">Days</span><span class="trial">Finished days</span></h3><div class="scroll"><table><tbody id="dayRows"><tr><td>The first day is still running.</td></tr></tbody></table></div>
-        <div class="full" id="handed"><h3 class="next">Claimed by miners</h3>
+        <div class="full" id="handed"><h3 class="next">Finalized miner payouts</h3>
           <table><thead><tr><th scope="col">Time</th><th scope="col">Wallet</th><th scope="col">Amount</th><th scope="col">Transaction</th></tr></thead><tbody id="handedRows"><tr><td colspan="4">No payouts issued.</td></tr></tbody></table>
           <div class="pager"><button type="button" id="handedBack" disabled>Previous</button><p id="handedAt" role="status">0 / 0</p><button type="button" id="handedOn" disabled>Next</button></div>
         </div></div>
@@ -303,7 +303,7 @@ dialog { width:100%; max-width:none; margin:auto 0 0; padding:18px 18px calc(22p
     <h3 class="next">Recent reserve activity</h3>
     <div class="scroll"><table><thead><tr><th>UTC</th><th>Finalized slot</th><th>Transaction</th></tr></thead><tbody id="poolActivity"></tbody></table></div>
     <h3 class="next">Daily allocation preview</h3>
-    <p class="read">One third of the current reserve, weighted by the previous UTC day's verified mining points. Shares below 0.001 SOL stay in reserve. This is a research estimate, not a payable balance.</p>
+    <p class="read">Daily ceiling of one third of the authorized reserve, including transaction fees. Only wallets registered on the mining day qualify. Net shares below 0.001 SOL and unclaimed shares stay in reserve. Figures are before registration checks and fees. The initial authorization is capped at 0.149988640 SOL in total, including fees.</p>
     <p class="read" id="estimateInfo"></p>
     <div class="tools"><button id="dailyFile" disabled>Download estimate</button><a href="https://github.com/cianmanrun/TestHash/tree/verified-ledger">Review archive</a></div>
     <h2 class="next">Proposed fee distribution</h2>
@@ -311,7 +311,7 @@ dialog { width:100%; max-width:none; margin:auto 0 0; padding:18px 18px calc(22p
     <p class="read" id="flowText">The proposed pool is funded by trading fees, not by other miners. Solid bands are SOL, dotted ones are tokens that get burned. Under this proposal, the creator share would arrive in a project wallet first. We send the miners' share to the pot ourselves. No contract enforces this, but anybody can check it on chain.</p>
     <dl class="grid six" id="sums">
       <div><dt>Paid to miners so far</dt><dd id="sPaid">–</dd></div>
-      <div><dt>Tokens burned so far</dt><dd id="sBurned">–</dd></div>
+      <div><dt>Supply removed</dt><dd id="sBurned">–</dd></div>
       <div><dt>Bought back and burned</dt><dd id="sBack">–</dd></div>
       <div><dt>NFTs minted</dt><dd id="sBlocks">–</dd></div>
     </dl>
@@ -359,9 +359,9 @@ dialog { width:100%; max-width:none; margin:auto 0 0; padding:18px 18px calc(22p
 
   <section class="part full" data-page="analytics">
     <h2>Money</h2>
-    <p class="read">The reserve is read from mainnet. Payments are inactive. Testnet fees and local proofs are excluded.</p>
+    <p class="read">The reserve is read from mainnet. See Payouts for finalized transfers. Testnet fees and local proofs are excluded.</p>
     <dl class="grid six fit">
-      <div><dt>Claimed by miners</dt><dd id="aPaid">–</dd></div><div><dt>Wallets that claimed</dt><dd id="aPaidTo">–</dd></div><div><dt>In the pot</dt><dd id="aPot">–</dd></div><div><dt>Not claimed yet</dt><dd id="aOwed">–</dd></div><div><dt>Spent on buying back</dt><dd id="aSpent">–</dd></div>
+      <div><dt>Finalized miner payouts</dt><dd id="aPaid">–</dd></div><div><dt>Wallets that claimed</dt><dd id="aPaidTo">–</dd></div><div><dt>In the pot</dt><dd id="aPot">–</dd></div><div><dt>Not claimed yet</dt><dd id="aOwed">–</dd></div><div><dt>Spent on buying back</dt><dd id="aSpent">–</dd></div>
     </dl>
     <div class="two"><div><h3>SOL for miners by day</h3><div class="chart" id="gPaid"></div></div><div><h3>Last times bought back and burned</h3><div class="scroll"><table><tbody id="aBacks"><tr><td>Nothing has been bought back yet.</td></tr></tbody></table></div></div></div>
   </section>
@@ -421,7 +421,7 @@ dialog { width:100%; max-width:none; margin:auto 0 0; padding:18px 18px calc(22p
     <div class="bars"><span>Plain</span><i id="barPlain"></i><b id="ratePlain">–</b><span>Fast</span><i id="barFast"></i><b id="rateFast">–</b><span>Graphics card</span><i id="barGpu"></i><b id="rateGpu">–</b></div>
     <button type="button" id="bench">Test the speed</button>
   </section>
-</div></main><footer><div class="in"><p class="read">TestHash points have no cash value. <span data-launch-note>Check Analytics for the mainnet token. Mainnet claims and NFT sales are not enabled.</span> Never send funds to the receipt index.</p><p class="read">Inspired by <a href="https://x.com/toly/status/1779333840101581007">a post by Solana’s co-founder</a>. <a href="/whitepaper/">White paper</a> · <a href="https://x.com/testhashrun">@testhashrun</a> · <a href="https://github.com/cianmanrun/TestHash">Source</a></p></div></footer></div><div class="shell" id="dock">
+</div></main><footer><div class="in"><p class="read">TestHash points have no cash value. <span data-launch-note>Check Analytics for the mainnet token. See Payouts for eligibility.</span> Never send funds to the receipt index.</p><p class="read">Inspired by <a href="https://x.com/toly/status/1779333840101581007">a post by Solana’s co-founder</a>. <a href="/whitepaper/">White paper</a> · <a href="https://x.com/testhashrun">@testhashrun</a> · <a href="https://github.com/cianmanrun/TestHash">Source</a></p></div></footer></div><div class="shell" id="dock">
     <div id="startmenu" class="win" hidden><div class="winbar"><svg aria-hidden="true" width="20" height="20" shape-rendering="crispEdges"><use href="/ui/icons.svg#computer"/></svg>TestHash</div>
     <a href="/"><svg aria-hidden="true" width="20" height="20" shape-rendering="crispEdges"><use href="/ui/icons.svg#computer"/></svg>Desktop</a><a href="/#console"><svg aria-hidden="true" width="20" height="20" shape-rendering="crispEdges"><use href="/ui/icons.svg#computer"/></svg>Mining console</a><a href="/profile/"><svg aria-hidden="true" width="20" height="20" shape-rendering="crispEdges"><use href="/ui/icons.svg#wallet"/></svg>Profile</a><a href="/nfts/"><svg aria-hidden="true" width="20" height="20" shape-rendering="crispEdges"><use href="/ui/icons.svg#desk-1"/></svg>Mining machines</a><a href="/market/"><svg aria-hidden="true" width="20" height="20" shape-rendering="crispEdges"><use href="/ui/icons.svg#folder"/></svg>Market</a><a href="/burn/"><svg aria-hidden="true" width="20" height="20" shape-rendering="crispEdges"><use href="/ui/icons.svg#play"/></svg>Burn</a><a href="/payouts/"><svg aria-hidden="true" width="20" height="20" shape-rendering="crispEdges"><use href="/ui/icons.svg#case"/></svg>Payouts</a><a href="/ranking/"><svg aria-hidden="true" width="20" height="20" shape-rendering="crispEdges"><use href="/ui/icons.svg#trophy"/></svg>Ranking</a><a href="/analytics/"><svg aria-hidden="true" width="20" height="20" shape-rendering="crispEdges"><use href="/ui/icons.svg#graph"/></svg>Analytics</a><a href="/how/"><svg aria-hidden="true" width="20" height="20" shape-rendering="crispEdges"><use href="/ui/icons.svg#guide"/></svg>How it works</a><a href="/whitepaper/"><svg aria-hidden="true" width="20" height="20" shape-rendering="crispEdges"><use href="/ui/icons.svg#file"/></svg>White paper</a><hr><a href="https://x.com/testhashrun" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" shape-rendering="crispEdges"><use href="/ui/icons.svg#history"/></svg>@testhashrun</a></div>
     <button class="key" id="startKey" aria-expanded="false" aria-controls="startmenu"><svg aria-hidden="true" width="24" height="24" shape-rendering="crispEdges"><use href="/ui/icons.svg#computer"/></svg>Start</button><i></i>

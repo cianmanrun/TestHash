@@ -97,9 +97,9 @@ async function sync(){
   if(archive?.slot>h.slot+200)throw Error('Network behind archive')
   const stored=new Set(archive?.proofs.map(q=>q.sig))
   const missing=valid.filter(q=>!cache.has(q.signature)&&!stored.has(q.signature))
-  for(const q of missing.slice(0,12)){
-   try{cache.set(q.signature,await fetchReceipt(q.signature))}
-   catch(e){if(/Not a successful|Invalid|mismatch|Missing/.test(e.message))cache.set(q.signature,[])}
+  for(const q of missing.slice(0,4)){
+   try{cache.set(q.signature,await recent('tx-'+q.signature,()=>fetchReceipt(q.signature)))}
+   catch(e){if(e.message.includes('429'))break;if(/Not a successful|Invalid|mismatch|Missing/.test(e.message))cache.set(q.signature,[])}
   }
   const loaded=valid.filter(q=>cache.has(q.signature)||stored.has(q.signature))
   const contiguous=archive&&(archive.cursor?sigs.some(q=>q.signature===archive.cursor):sigs.length<250)

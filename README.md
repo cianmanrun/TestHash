@@ -2,7 +2,7 @@
 
 [Desktop](https://testhash.xyz/) · [Console](https://testhash.xyz/#console) · [Protocol](https://testhash.xyz/whitepaper/) · [X](https://x.com/testhashrun)
 
-TestHash is a personal browser computing experiment with a Solana Testnet receipt reader. There is no mainnet settlement engine, mainnet token approval, active marketplace or entitlement to rewards. TestHash does not mine SOL. Testnet may reset.
+TestHash is a personal browser computing experiment with a Solana Testnet receipt reader. The standalone operator handles a limited mainnet reward pilot. There is no mainnet token approval, active marketplace or entitlement to rewards. TestHash does not mine SOL. Testnet may reset.
 
 ## Try it
 
@@ -10,7 +10,7 @@ TestHash is a personal browser computing experiment with a Solana Testnet receip
 2. Choose processor threads. Start mining explicitly. Each run stops when hidden, after 20 seconds, or at 12 proofs. The desktop WebGL scene never starts computation.
 3. Export the notebook and open the JSON verifier in How it works. The local notebook holds at most 500 recent proofs across addresses. Do not run concurrent sessions in multiple tabs.
 4. Optional Testnet path: connect a Testnet-capable wallet with free test SOL **before** starting a batch. Publish while the challenge is fresh. Inspect the wallet prompt for a Memo-only transaction. The same blockhash must still be valid. No private key belongs in this app.
-5. Ranking recomputes from recent finalized index entries. A test wallet signature is required for publication. Local proofs do not appear in public scores. Testnet publication is experimental until a funded end-to-end confirmation is recorded.
+5. Ranking recomputes from recent finalized index entries. A test wallet signature is required for publication. Local proofs do not appear in public scores. The public archive contains verified finalized Testnet publications.
 
 ## Code map
 
@@ -53,11 +53,11 @@ The CLI uses the current contents SHA for conflict detection and writes only to 
 
 ## Live operations
 
-The mainnet reader is limited to public data. Browser clients use PublicNode for the mint, associated token account and reserve, and DEX Screener for the SOL pair. Quotes and balances are read about every 30 seconds in visible tabs. The Testnet proof network remains separate. No mainnet spending key is stored on GitHub. The owner must independently fund the reserve and authorize any future payment system.
+The mainnet reader is limited to public data. Browser clients use PublicNode for the mint, associated token account and reserve, and DEX Screener for the SOL pair. Quotes and balances are read about every 30 seconds in visible tabs. The Testnet proof network remains separate. No mainnet spending key is stored on GitHub. The owner funds the reserve separately. Additional funding does not raise the pilot authorization.
 
 The receipts.yml workflow runs on demand and is scheduled every ten minutes, subject to GitHub scheduling delays. It writes only public data to the verified-ledger branch. Check the Actions run and latest.json updated field for liveness. The archive checks the cluster and uses the last finalized signature as a cursor. It stops on gaps or a regressing slot. Investigate resets manually and preserve old records. Reproduce reads using Node 24 with npm dependencies installed and node tools/index.mjs PATH_TO_LEDGER_CHECKOUT. Daily files are stored in days/<UTC day number>.json. The combined export includes only a recent window. Historical data remains in the day files.
 
-The payout view uses one third of the observed reserve and checks that the preceding UTC day is complete before displaying a provisional calculation. It excludes the reserve address itself. It has no operator-exclusion list, automatic fee collector, claim contract, or double-payment protection. Never treat a preview as a signed payment order. The archive is a published server read, not a cryptographic finality proof. Recheck each signature on Testnet. The separate verified-ledger branch does not trigger a Pages deployment.
+The operator is a separate Windows job, independent of the web client. It reads finalized signed receipts directly and requires a same-day Testnet registration for the very same address. It never reads payment instructions from the website, GitHub archive or arbitrary JSON. The pilot includes the first funded deposit only. See operator/README.md. Browser estimates are illustrative. Mainnet receipts remain the authoritative payment record.
 
 Run python -B tests/operations.py to exercise live market, reserve, archive and ranking reads, or add --remote to use the published site.
 

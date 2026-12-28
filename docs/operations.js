@@ -5,9 +5,10 @@ export const MAIN=typeof window==='undefined'?'https://api.mainnet-beta.solana.c
 export const DATA='https://raw.githubusercontent.com/cianmanrun/TestHash/verified-ledger/'
 export const SOL='So11111111111111111111111111111111111111112'
 export const MIN=1000000
+export const EXCLUDED=new Set([POOL,'6PCcvDQ12eSgeX8uCNj4M62ixNnzSazHCiN5LfDMJ3aN','44hq9KPJzxYF2k1KwKAwvrkdSsCRx5k9mrELTcU7FV5x','FVir6qRv2SMwLzFiMcHh2dRMCyi7FUdWtB3Tt2MUMBFf'])
 export const sol=n=>Number.isSafeInteger(n)?(n/1e9).toLocaleString('en-US',{maximumFractionDigits:9})+' SOL':'Unavailable'
 export async function read(method,params){
- if(!['getAccountInfo','getMultipleAccounts','getTokenAccountsByOwner','getBalance','getSignaturesForAddress'].includes(method))throw Error('Unsupported read')
+ if(!['getTransaction','getAccountInfo','getMultipleAccounts','getTokenAccountsByOwner','getBalance','getSignaturesForAddress'].includes(method))throw Error('Unsupported read')
  const r=await fetch(MAIN,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',id:1,method,params}),signal:AbortSignal.timeout(8000)})
  if(!r.ok)throw Error('Mainnet HTTP '+r.status)
  const j=await r.json()
@@ -43,7 +44,7 @@ export async function chain(){
 export function estimate(balance,users,day){
  if(!Number.isSafeInteger(balance)||balance<0)throw Error('Invalid reserve')
  const budget=Math.floor(balance/3)
- const rows=[...users.values()].filter(u=>u.wallet!==POOL&&u.days[day]>0).map(u=>({wallet:u.wallet,points:u.days[day]}))
+ const rows=[...users.values()].filter(u=>!EXCLUDED.has(u.wallet)&&u.days[day]>0).map(u=>({wallet:u.wallet,points:u.days[day]}))
  const total=rows.reduce((sum,u)=>sum+u.points,0)
  let allocated=0
  for(const u of rows){
