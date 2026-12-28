@@ -1,0 +1,40 @@
+name: TestHash verified receipts
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '4,14,24,34,44,54 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: testhash-index
+  cancel-in-progress: false
+jobs:
+  index:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - uses: actions/checkout@v4
+        with:
+          ref: verified-ledger
+          path: archive
+      - name: Read finalized receipts and write verified records
+        run: node tools/index.mjs archive
+      - name: Publish ledger only
+        working-directory: archive
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- state.json latest.json
+          if test -d days; then git add -- days; fi
+          if ! git diff --cached --quiet; then
+            git commit -m 'Index finalized TestHash receipts and reserve readings'
+            git push origin HEAD:verified-ledger
+          fi
