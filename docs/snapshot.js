@@ -1,24 +1,4 @@
-(function(){
-const msg='Archive 2026-12-28 / Read only. No wallet, mining or transaction is active.';
-function inform(){
- const toast=document.createElement('div');
- toast.setAttribute('role','status');toast.textContent=msg;
- toast.style.cssText='position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:2147483647;max-width:90%;padding:12px 18px;border-radius:9px;background:#21232a;color:white;font:14px/1.5 Arial;pointer-events:none';
- (document.querySelector('dialog[open]')||document.body).append(toast);setTimeout(()=>toast.remove(),3500);
-}
-document.addEventListener('click',e=>{
- const el=e.target.closest('#join,#wallets button,[data-w],[data-demo],#startStop,#bench,#jup button,#jup [role="button"]');
- if(el){e.preventDefault();e.stopImmediatePropagation();inform();return}
-},true);
-document.addEventListener('DOMContentLoaded',()=>{
- const tag=document.createElement('span');
- tag.textContent='Archive 2026-12-28  /  Read only';
- tag.style.cssText='position:fixed;right:6px;bottom:4px;pointer-events:none;z-index:99999;opacity:.82;background:#202128;color:#fff;font:11px/1.45 Arial,sans-serif;padding:2px 7px;border-radius:4px';
- if(document.querySelector('#startStop') && innerWidth<760)tag.style.bottom='68px';
- document.body.append(tag);
-});
-})();
-﻿(() => {
+(() => {
   const root = new URL('.', document.currentScript.src);
   const cache = new Map();
   const unavailable = 'This read-only snapshot has no matching public record.';

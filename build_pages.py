@@ -2,6 +2,7 @@
 import json, re
 from pathlib import Path
 import preview as archive
+from desktop import wrap
 
 root=Path(__file__).resolve().parent
 out=root/'docs'
@@ -22,10 +23,7 @@ for group,rows in archive.rank.items():
 for key in archive.items:
     if key.startswith('/api/') and key.split('?')[0][5:] not in archive.rank:
         put('data/'+key.split('?')[0][5:]+'.json',archive.get(key))
-notice=archive.notice.decode().replace('Local archive','Archive 2026-12-28').replace('location.port && ','')
-notice=notice.replace('[data-w],','#join,#wallets button,[data-w],')
-notice=notice[:notice.index(' const a=e.target')] + notice[notice.index('},true);'):]
-put('snapshot.js',notice+'\n'+(root/'snapshot-api.js').read_text('utf8'))
+put('snapshot.js',(root/'snapshot-api.js').read_text('utf-8-sig'))
 csp="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' blob: data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; worker-src 'none'"
 pages=(root/'pages.txt').read_text('utf-8-sig').splitlines()
 for route in pages:
@@ -47,5 +45,6 @@ for route in pages:
     s=s.replace("import { connect, findWallets } from '"+prefix+"wallets.js';","const findWallets=cb=>cb([]);")
     s=s.replace("function openWallets() {", "function openWallets() { return window.archiveNotice();")
     s=s.replace('<meta charset="utf-8">','',1).replace('<head>',"<head><meta charset=\"utf-8\"><script>window.archivePath=p=>'/'+p.slice("+str(len(prefix))+").replace(/\\/?(?:index\\.html)?$/,'');</script>",1)
+    s=wrap(s,route)
     put(route.strip('/')+'/index.html' if route!='/' else 'index.html',s)
 print('Published',len(pages),'routes', {k:len(v) for k,v in archive.rank.items()})

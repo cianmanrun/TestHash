@@ -1,8 +1,14 @@
-﻿# TestHash
+# TestHash
 
-[Open the Solana Testnet Miner archive](https://cianmanrun.github.io/TestHash/)
+[Open the TestHash desktop](https://cianmanrun.github.io/TestHash/)
 
 This is a read-only copy of the public frontend captured on 2026-12-28. Rankings, markets, proof records and payouts are historical snapshots. It has no live backend and cannot connect a wallet, sign transactions or start mining.
+
+## TestHash desktop
+
+The desktop uses the provided Kontora visual reference, its office backdrop, pixel icons and desktop fonts. The custom animated TestHash rigs are drawn on a canvas in docs/ui/rigs.js. These illustrations link to the console, market, ranking and analytics. They never start computation on a visitor's machine. The wallet window looks up public addresses without requesting signatures. Original historical records belong to the archived project. TestHash does not have a published mint.
+
+The desktop and window markup is built by desktop.py. Edit the desktop CSS and client scripts in docs/ui. The raw site and local launcher remain intact. Launch the static desktop locally for review using the test server in test_pages.py or mount docs under /TestHash/.
 
 ## Contents
 
