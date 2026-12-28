@@ -36,6 +36,14 @@ function render(config){
 const source='https://api.github.com/repos/cianmanrun/TestHash/contents/token.json?ref=token-config'
 const topic='https://ntfy.sh/th-cfg-cianmanrun-81a79a358344427ea1a0790f6f03e385'
 let stream,lastHint=0,rerun=false,queued
+const key='TestHash.ca.v1'
+function cached(){
+ try{
+  const rec=JSON.parse(sessionStorage.getItem(key))
+  if(rec&&Date.now()>=rec.at&&Date.now()-rec.at<60000){render(rec.data);return revision>0}
+ }catch{}
+ return false
+}
 async function read(fast=false){
  clearTimeout(timer)
  if(document.hidden)return
@@ -47,7 +55,11 @@ async function read(fast=false){
   const headers=fast?{Accept:'application/vnd.github.raw+json'}:{}
   const r=await fetch(url,{headers,credentials:'omit',cache:'no-store',signal:controller})
   if(!r.ok)throw Error('Configuration unavailable')
-  render(await r.json())
+  const data=await r.json()
+  render(data)
+  if(fast&&data.revision===revision){
+   try{sessionStorage.setItem(key,JSON.stringify({data,at:Date.now()}))}catch{}
+  }
   delay=30000
  }catch{delay=revision?30000:6000;if(!revision&&fast)setTimeout(()=>read(false),150)}
  finally{
@@ -56,7 +68,7 @@ async function read(fast=false){
   if(!document.hidden)timer=setTimeout(()=>read(false),delay)
  }
 }
-function activate(){
+function activate(event){
  stream?.close();clearTimeout(timer)
  if(document.hidden)return
  // Public, untrusted invalidation signal. Neither mint nor URL is taken from it.
@@ -74,10 +86,11 @@ function activate(){
    read(true)
   }catch{}
  }
- read(true)
+ if(!event&&cached())read(false)
+ else read(true)
 }
 window.addEventListener('online',activate)
 window.addEventListener('pagehide',()=>{stream?.close();clearTimeout(timer)})
-window.addEventListener('pageshow',e=>{if(e.persisted)activate()})
+window.addEventListener('pageshow',e=>{if(e.persisted)activate(e)})
 document.addEventListener('visibilitychange',activate)
 activate()

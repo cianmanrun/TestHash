@@ -42,7 +42,7 @@ The preview renderer updates the desktop and mobile screenshots, social card and
 
 ## Public mint configuration
 
-The token-config branch is an independent one-file branch. The site reads only token.json from that branch on the pinned GitHub origin. The address is public. Never put credentials, keys or account data in this branch. The browser reads the GitHub API on load. A public ntfy SSE channel carries only an untrusted cache invalidation signal. Clients reread the pinned GitHub endpoint on a signal, throttle hints and ignore old revisions. Hidden tabs pause. If the relay is unavailable the 30-second raw-file fallback may lag by several minutes due to caching. Visitors connect directly to the GitHub, ntfy and Solana public endpoints. GitHub propagation and networking determine actual latency.
+The token-config branch is an independent one-file branch. The site reads only token.json from that branch on the pinned GitHub origin. The address is public. Never put credentials, keys or account data in this branch. The browser reads the GitHub API on load and reuses a verified-origin response in the same tab for up to a minute. An update hint bypasses this short cache. A public ntfy SSE channel carries only an untrusted cache invalidation signal. Clients reread the pinned GitHub endpoint on a signal, throttle hints and ignore old revisions. Hidden tabs pause. If the relay is unavailable the 30-second raw-file fallback may lag by several minutes due to caching. Visitors connect directly to the GitHub, ntfy and Solana public endpoints. GitHub propagation and networking determine actual latency.
 
 From an authenticated maintainer checkout, verify the intended public mint and run:
 
