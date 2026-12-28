@@ -1,8 +1,9 @@
 import * as T from './three/three.module.min.js'
 
-const bench=document.querySelector('.bench')
-if(bench) try{install()}catch(e){console.warn('Classic desktop active',e.message)}
-function install(){
+for(const bench of document.querySelectorAll('.bench, #sheet')){
+ try{install(bench,bench.id==='sheet')}catch(e){console.warn('Classic desktop active',e.message)}
+}
+function install(bench,solo){
  const canvas=document.createElement('canvas')
  const gl=canvas.getContext('webgl2',{alpha:true,antialias:true})
  if(!gl)return
@@ -74,14 +75,15 @@ function install(){
   }
   bake(g);bake(f)
  }
- const floor=group(scene,0,-2.04)
+ const floor=group(scene,0,solo?-2.12:-2.04)
+ let lamp,rotorSpeed=0,spin=0,lastT=null
  function shadow(parent,x,z,w,d){
   const a=new T.Mesh(new T.CircleGeometry(1,24),new T.MeshBasicMaterial({color:0x2c170d,transparent:true,opacity:.36}))
   a.scale.set(w,d,1);a.rotation.x=-Math.PI/2;a.position.set(x,.001,z);parent.add(a)
  }
- for(let i=0;i<4;i++){
-  const x=[-7.41,-2.49,2.49,7.41][i],accent=colors[i],sign=i<2?-1:1
-  const base=group(floor,x,0,i===1||i===2?-.44:0);base.rotation.y=rotations[i]*.6
+ for(let i=0;i<(solo?1:4);i++){
+  const x=solo?0:[-7.41,-2.49,2.49,7.41][i],accent=colors[i],sign=i<2?-1:1
+  const base=group(floor,x,0,i===1||i===2?-.44:0);base.rotation.y=solo?.47:rotations[i]*.6
   shadow(base,0,0,2.23,1.65)
   for(const s of [-1,1]){
    box(base,dark,s*1.19,.12,0,.51,.24,2.05)
@@ -93,7 +95,11 @@ function install(){
   box(base,trim,0,.46,1.1,2.83,.25,.1)
   for(let j=0;j<12;j++)box(base,black,-1.26+j*.135,.45,1.16,.069,.155,.04)
   label(base,'TH / 0'+(i+1),.88,.456,1.17,.94,.227)
-  for(let j=0;j<5;j++)box(base,j===i?0xadce6c:dark,.72+j*.156,2.137,1.1,.09,.09,.052)
+  if(solo){
+   lamp=new T.Mesh(cube,new T.MeshBasicMaterial({color:0x645548}))
+   base.add(lamp);lamp.position.set(.72,2.137,1.111);lamp.scale.set(.11,.11,.065)
+  }
+  for(let j=solo?1:0;j<5;j++)box(base,j===i?0xadce6c:dark,.72+j*.156,2.137,1.1,.09,.09,.052)
   box(base,accent,-.92,2.15,1.1,.94,.095,.07)
   fan(base,-.702);fan(base,.702)
   box(base,dark,0,2.5,0,1.65,.34,1.28)
@@ -118,7 +124,7 @@ function install(){
   }else box(head,accent,sign*1.09,1.44,1.1,.29,.1,.12)
   bake(head);bake(gaze);bake(base)
  }
- for(let x of [-5.06,0,5.06]){
+ if(!solo)for(let x of [-5.06,0,5.06]){
   const pot=group(floor,x,0,1.09);shadow(pot,0,0,.62,.6)
   box(pot,0x9a5032,0,.28,0,.71,.56,.71);box(pot,0xb8673d,0,.57,0,.83,.133,.83)
   for(let j=0;j<10;j++){
@@ -127,7 +133,7 @@ function install(){
   }
   bake(pot)
  }
- for(let x of [-8.69,8.69]){
+ if(!solo)for(let x of [-8.69,8.69]){
   const mug=group(floor,x,0,2.083);shadow(mug,0,0,.52,.5)
   box(mug,0xbf693e,0,.264,0,.56,.528,.55);box(mug,dark,0,.53,0,.45,.01,.45)
   obj(mug,new T.TorusGeometry(.184,.051,4,8),0xbc653a,Math.sign(x)*.34,.28,0)
@@ -138,16 +144,26 @@ function install(){
  const stations=[...bench.querySelectorAll('.station')]
  function paint(ms){
   const t=ms*.001
+  if(solo){
+   const dt=lastT===null?0:Math.min(.1,Math.max(0,t-lastT))
+   lastT=t
+   const working=bench.classList.contains('working')
+   lamp.material.color.setHex(working?0xaaff7a:0x645548)
+   rotorSpeed+=((working?13:0)-rotorSpeed)*(1-Math.exp(-dt*4))
+   spin+=dt*rotorSpeed
+   const turn=pointer?(pointer.x-.5)*.42:Math.sin(t*.61)*.054
+   floor.rotation.y+=.08*(turn-floor.rotation.y)
+  }
   for(let [i,h] of heads.entries()){
-   const dx=pointer?pointer.x-(i+.5)*.25:0,dy=pointer?pointer.y-.351:0
+   const dx=pointer?(solo?(pointer.x-.50)*.29:pointer.x-(i+.5)*.25):0,dy=pointer?pointer.y-.351:0
    const interest=pointer?Math.max(0,1-Math.abs(dx)*2.94):0
-   h.rotation.y+=.168*(rotations[i]*.54+Math.sin(.87*t+2*i)*.118+interest*dx*4.4-h.rotation.y)
+   h.rotation.y+=.168*((solo?-.18:rotations[i]*.54)+Math.sin(.87*t+2*i)*.118+interest*dx*4.4-h.rotation.y)
    h.rotation.x+=.158*(.036*Math.sin(1.44*t+3*i)+interest*dy*.56-h.rotation.x)
    h.position.y=2.62+.033*Math.sin(t*1.48+i)
    eyes[i].position.x=interest*dx*1.48+.072*Math.sin(t*.97+3*i)
    eyes[i].scale.y=Math.min(1,.1+Math.abs(((t+i*1.68)%(3.8+i*.64))-.35)*10)
   }
-  fans.forEach((f,i)=>f.rotation.z=t*(i%2?-1:1)*(2.05+i*.153))
+  fans.forEach((f,i)=>f.rotation.z=(solo?spin:t*(2.05+i*.153))*(i%2?-1:1))
   engine.render(scene,cam)
  }
  function loop(ms){
@@ -157,12 +173,19 @@ function install(){
  }
  function resume(){cancelAnimationFrame(frame);loop(performance.now())}
  function resize(){
+  if(!bench.clientWidth||!bench.clientHeight)return
+  if(solo){
+   const extent=2.59*bench.clientWidth/bench.clientHeight
+   Object.assign(cam,{left:-extent,right:extent,top:2.59,bottom:-2.59})
+   cam.updateProjectionMatrix()
+  }
   engine.setSize(bench.clientWidth*Math.min(1.6,devicePixelRatio),bench.clientHeight*Math.min(1.6,devicePixelRatio),false)
   paint(reduced.matches?0:performance.now())
  }
- canvas.id='machines3D';canvas.setAttribute('aria-hidden','true')
+ canvas.id=solo?'console3D':'machines3D';canvas.setAttribute('aria-hidden','true')
  canvas.style.cssText='position:absolute;inset:0;width:100%;height:100%;pointer-events:none'
- resize();bench.insertBefore(canvas,stations[0]);bench.classList.add('spatial')
+ resize();bench.insertBefore(canvas,stations[0]||null);bench.classList.add('spatial')
+ if(solo)new MutationObserver(()=>{if(reduced.matches)paint(0)}).observe(bench,{attributeFilter:['class']})
  canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();active=false;bench.classList.remove('spatial');canvas.hidden=true})
  canvas.addEventListener('webglcontextrestored',()=>{active=true;canvas.hidden=false;resize();bench.classList.add('spatial');resume()})
  bench.addEventListener('pointermove',e=>{const b=bench.getBoundingClientRect();pointer={x:(e.clientX-b.x)/b.width,y:(e.clientY-b.y)/b.height}})

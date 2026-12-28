@@ -15,7 +15,7 @@ TestHash is a personal browser computing experiment with a Solana Testnet receip
 ## Code map
 
 - desktop.py, templates and build_pages.py generate ten GitHub Pages routes at /TestHash/. The current deployment source is main /docs. No runtime build service is required.
-- docs/ui/room.js builds four articulated Three.js machines with WebGL2. The 2D desktop fallback stays usable when graphics support is missing. Reduced motion and offscreen suspension are supported.
+- docs/ui/room.js builds four articulated Three.js machines with WebGL2. The console renders the same TH-01 model with driven fans and a thirty-proof indicator. The desktop illustration and prerendered console robot stay usable when graphics support is missing. Reduced motion and offscreen suspension are supported.
 - docs/worker.js, docs/pow.js, docs/hasher.wasm and docs/gpu.js run the local experiment. The CLI docs/miner.mjs uses only Node built-ins, writes a local JSON file and never signs.
 - docs/protocol.js defines the Testnet endpoint, genesis check, target, Memo format, index address, decoder and points. docs/ui/network.js reads recent receipts and activity. docs/ui/console.js handles bounded runs and an explicit Testnet publication action.
 - The public reader displays the latest 250 index entries with a 20-second refresh. Only verified receipts contribute to the displayed window. This is not a full accounting database. The system cannot prevent multiple addresses per participant. Do not use the rolling score for financial settlement.

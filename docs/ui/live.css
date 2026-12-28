@@ -49,3 +49,37 @@ html[data-at=ranking] #board{max-width:860px}
 #desktop .links .ca:disabled{cursor:default}
 @media(max-width:480px){#desktop .links{gap:9px;font-size:13px}#desktop .links .ca{padding:4px 6px}}
 @media(max-width:360px){#desktop .links{gap:6px;font-size:12px}#desktop .links .ca{padding:3px}}
+
+#stage #sheet{display:block;position:relative;width:min(100%,580px);max-width:100%;aspect-ratio:6/5;margin:0 auto}
+#sheet>img{display:block;width:100%;height:auto}
+#sheet.spatial>img{visibility:hidden}
+.workwin #stage figcaption{display:grid;gap:12px;justify-content:stretch;padding:0;margin:12px auto 0;width:min(100%,440px)}
+#proofPanel{background:#302f26;border:4px solid #b2a98d;padding:9px 12px 12px;color:#f4e8cd;box-shadow:var(--sink)}
+.proofHead{display:flex;align-items:center;justify-content:space-between;font-size:16px;line-height:1.3;margin-bottom:8px}
+#lights{display:grid;grid-template-columns:repeat(30,1fr);gap:3px}
+#lights i{display:block;height:13px;background:#595446;border-top:1px solid #201e17}
+#lights .own{background:#83c4f4}
+#lights .ok{background:#8ede89}
+#lights .no{background:#ee764c}
+#sheet.working+figcaption #motor{color:#b6e598}
+#stage .legend{justify-content:center;flex-wrap:wrap;gap:16px}
+#stage .legend .own:before{background:#60a6da}
+#stage .legend .ok:before{background:#5eaa5d}
+#stage .legend .no:before{background:#db6846}
+@media(max-width:860px){.workwin #stage #sheet{width:min(100%,280px)}#stage .legend{font-size:13px;gap:11px}.workwin #stage figcaption{gap:7px;margin-top:2px}#proofPanel{padding:5px 8px 7px}.proofHead{font-size:13px;margin-bottom:5px}#lights i{height:8px}#lights{gap:2px}}
+@media(max-width:540px){.workwin #stage #sheet{width:min(100%,216px)}.workwin #stage{width:100%;margin-top:4px}.workwin #stage .legend{display:flex;gap:10px}}
+
+@media(min-width:861px){
+ .workwin #stage{align-self:start;justify-self:center;margin-top:0}
+ .workwin #stage #sheet{width:min(100%,clamp(395px,calc(100svh - 325px),580px))}
+}
+@media(max-width:540px){
+ .workwin .hero .in{padding-top:10px}
+ .workwin #payout{min-height:38px;height:38px}
+ .workwin #mineForm{margin-top:9px}
+ .workwin #wallets{margin:7px 0}
+ .workwin #startStop{height:44px;min-height:44px;margin-top:7px}
+ .workwin #purpose{font-size:14px;margin:6px 0}
+ .workwin #stage #sheet{width:min(100%,210px)}
+ .workwin .hero h1{font-size:32px}
+}

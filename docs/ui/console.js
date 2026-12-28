@@ -2,7 +2,7 @@ import {Block} from '../block.js'
 import {BITS,CAP,ROUND,DAY,bytes,challenge,check,rpc,head,receiptTx,hex} from '../protocol.js'
 import {$,text,show,get,save,fmt,short,speed,row,table,utc,now,el,link,explorer} from './common.js'
 import {user,setKey,openWallet} from './live.js'
-const W=window.solanaWeb3,block=new Block($('sheet'),()=>{})
+const W=window.solanaWeb3,block=new Block($('sheet'))
 let records=get('proofs',[]),limit=8,current=get('challenge',null),session=null,threads=1,useGPU=false,busy=false,failures=0
 const mine=()=>records.filter(p=>p.wallet===user.key)
 function fresh(p){return p.blockhash===current?.blockhash&&now()-current.started<45&&!p.sig&&!p.pending}
@@ -14,8 +14,8 @@ function refreshPublish(){
 }
 function render(){
  const ps=mine(),count=ps.length,from=Math.max(0,Math.floor((count-1)/30)*30)
- text('nGood',count);text('myProofs',count);text('nBad',failures);block.own(user.key)
- block.set({id:'notebook.'+user.key+'.'+from,from:0,rows:ps.slice(from).map(p=>[1,p.sig,p.time,p.wallet])})
+ text('nGood',count);text('myProofs',count);text('nBad',failures);
+ block.set(ps.slice(from),failures)
  show('done',from>0);$('doneList').replaceChildren(...Array.from({length:from/30},(_,i)=>el('li','Block '+(i+1)+' · 30 local proofs')))
  table('localRows',ps.slice(-limit).reverse().map(p=>row(utc(p.time),short(p.hash),p.sig?explorer(p.sig):p.pending?'Checking':fresh(p)&&user.key!==get('practice',null)?'Ready':'Local only')),'Start mining to save your first proof on this device.')
  show('older',count>limit);$('export').disabled=!count
