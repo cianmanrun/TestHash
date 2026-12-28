@@ -1,7 +1,7 @@
 // All values are public. No wallet signing or fund transfers in this module.
 export const POOL='HEcDSL63epBbUX2DC3sQWXxeYA7gTvBXN5vVYyv8AqNN'
 export const MINT='2Q8iv73uaYzwYa9zuDtK7KmfSdfdWxyb32AVWx1ppump'
-export const MAIN='https://api.mainnet-beta.solana.com'
+export const MAIN=typeof window==='undefined'?'https://api.mainnet-beta.solana.com':'https://solana-rpc.publicnode.com'
 export const DATA='https://raw.githubusercontent.com/cianmanrun/TestHash/verified-ledger/'
 export const SOL='So11111111111111111111111111111111111111112'
 export const MIN=1000000

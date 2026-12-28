@@ -1,3 +1,21 @@
+.workwin .longKey{overflow-wrap:anywhere;word-break:break-all;max-width:100%;font:15px/1.55 Consolas,monospace}
+.workwin #tokenDesk .grid{grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr))}
+.workwin #tokenDesk .tools,.workwin #board .tools,.workwin #flow .tools{gap:16px}
+.workwin #flow .next{margin-top:32px}
+.workwin [data-read],.workwin #archiveState{color:var(--soft);font-size:14px;margin:9px 0}
+.workwin [data-page=analytics] .grid.fit,.workwin #tokenDesk .grid,.workwin #sums{display:grid;grid-auto-flow:row;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr));gap:18px 24px}
+.workwin [data-page=analytics] .grid.fit div,.workwin #sums div,.workwin #tokenDesk .grid div{min-width:0;text-align:left}
+.workwin .grid dd,.workwin .grid dt,.workwin .facts dd,.workwin .facts dt,.workwin #claimDue,.workwin a.longKey{white-space:normal;word-break:normal;overflow-wrap:anywhere;min-width:0}
+.workwin [data-page=analytics] .grid.fit dd,.workwin #sums dd{font-size:23px}
+.workwin #flow .tools,.workwin #flow p,.workwin [data-page=analytics] p,.workwin #flow a,.workwin #board a,.workwin #board p{white-space:normal;overflow-wrap:anywhere;min-width:0}
+.workwin #flow .tools a.longKey{display:block;word-break:break-all;width:100%}
+.workwin #claimDue{font-size:clamp(25px,7vw,36px)}
+@media(max-width:620px){
+ .workwin [data-page=analytics] .grid.fit,.workwin #sums,.workwin #tokenDesk .grid{grid-template-columns:1fr;gap:10px}
+ .workwin [data-page=analytics] .grid.fit div,.workwin #sums div,.workwin #tokenDesk .grid div{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px;justify-content:space-between}
+ .workwin [data-page=analytics] .grid.fit dd,.workwin #sums dd,.workwin #tokenDesk dd{font-size:19px}
+}
+.paperwin a,.paperwin td,.paperwin p{overflow-wrap:anywhere;min-width:0}
 #choices{display:grid;gap:8px;margin-bottom:10px}
 #choices .key{width:100%;justify-content:flex-start}
 #walletInfo .inside{max-height:72vh;overflow:auto}

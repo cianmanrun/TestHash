@@ -18,7 +18,7 @@ TestHash is a personal browser computing experiment with a Solana Testnet receip
 - docs/ui/room.js builds four articulated Three.js machines with WebGL2. The console renders the same TH-01 model with driven fans and a thirty-proof indicator. The desktop illustration and prerendered console robot stay usable when graphics support is missing. Reduced motion and offscreen suspension are supported.
 - docs/worker.js, docs/pow.js, docs/hasher.wasm and docs/gpu.js run the local experiment. The CLI docs/miner.mjs uses only Node built-ins, writes a local JSON file and never signs.
 - docs/protocol.js defines the Testnet endpoint, genesis check, target, Memo format, index address, decoder and points. docs/ui/network.js reads recent receipts and activity. docs/ui/console.js handles bounded runs and an explicit Testnet publication action.
-- The public reader displays the latest 250 index entries with a 20-second refresh. Only verified receipts contribute to the displayed window. This is not a full accounting database. The system cannot prevent multiple addresses per participant. Do not use the rolling score for financial settlement.
+- The public reader merges the latest 250 index entries with the verified-ledger branch on a 20-second cycle. Only verified receipts contribute to the displayed window. This is not a full accounting database. The system cannot prevent multiple addresses per participant. Do not use the rolling score for financial settlement.
 - docs/nft is the illustrative design catalog. Its images are not issued assets. The release does not load a predecessor's token, machine owners, balances, claims, payout snapshots or ranking.
 
 ## Run and check
@@ -42,14 +42,24 @@ The preview renderer updates the desktop and mobile screenshots, social card and
 
 ## Public mint configuration
 
-The token-config branch is an independent one-file branch. The site reads only token.json from that branch on the pinned GitHub origin. The address is public. Never put credentials, keys or account data in this branch. The browser reads the GitHub API on load and reuses a verified-origin response in the same tab for up to a minute. An update hint bypasses this short cache. A public ntfy SSE channel carries only an untrusted cache invalidation signal. Clients reread the pinned GitHub endpoint on a signal, throttle hints and ignore old revisions. Hidden tabs pause. Transient notification failures trigger bounded retries. The reader checks GitHub raw every 30 seconds and rechecks the API every third poll when visible. Rate limits or stale CDN responses can still delay updates. Visitors connect directly to the GitHub, ntfy and Solana public endpoints. GitHub propagation and networking determine actual latency.
+The token-config branch is an independent one-file branch. The site reads token.json from that branch on the pinned GitHub origin. The address is public. Never put credentials, keys or account data in this branch. The browser reads the GitHub API on load and reuses a verified-origin response in the same tab for up to a minute. An update hint bypasses this short cache. A public ntfy SSE channel carries only an untrusted cache invalidation signal. Clients reread the pinned GitHub endpoint on a signal, throttle hints and ignore old revisions. Hidden tabs pause. Transient notification failures trigger bounded retries. The reader checks GitHub raw every 30 seconds and rechecks the API every third poll when visible. Rate limits or stale CDN responses can still delay updates. Visitors connect directly to the GitHub, ntfy and Solana public endpoints. GitHub propagation and networking determine actual latency.
 
 From an authenticated maintainer checkout, verify the intended public mint and run:
 
     node tools/set-ca.mjs PUBLIC_MINT
     node tools/set-ca.mjs TBA
 
-The CLI uses the current contents SHA for conflict detection and writes only to token-config via GitHub CLI. No GitHub token is stored in the client. Publication only changes the address, copy action, analytics mint and Pump.fun destination. It does not launch a token or enable money movement. The static HTML initially displays TBA until a valid revision arrives. Do not delete or reset the revision history.
+The CLI uses the current contents SHA for conflict detection and writes only to token-config via GitHub CLI. No GitHub token is stored in the client. Publication changes the address, copy action, analytics mint and Pump.fun destination. Read-only reserve and market figures are pinned to the deployed mainnet mint and stop when it changes. It does not launch a token or enable money movement. The static HTML initially displays TBA until a valid revision arrives. Do not delete or reset the revision history.
+
+## Live operations
+
+The mainnet reader is limited to public data. Browser clients use PublicNode for the mint, associated token account and reserve, and DEX Screener for the SOL pair. Quotes and balances are read about every 30 seconds in visible tabs. The Testnet proof network remains separate. No mainnet spending key is stored on GitHub. The owner must independently fund the reserve and authorize any future payment system.
+
+The receipts.yml workflow runs on demand and is scheduled every ten minutes, subject to GitHub scheduling delays. It writes only public data to the verified-ledger branch. Check the Actions run and latest.json updated field for liveness. The archive checks the cluster and uses the last finalized signature as a cursor. It stops on gaps or a regressing slot. Investigate resets manually and preserve old records. Reproduce reads using Node 24 with npm dependencies installed and node tools/index.mjs PATH_TO_LEDGER_CHECKOUT. Daily files are stored in days/<UTC day number>.json. The combined export includes only a recent window. Historical data remains in the day files.
+
+The payout view uses one third of the observed reserve and checks that the preceding UTC day is complete before displaying a provisional calculation. It excludes the reserve address itself. It has no operator-exclusion list, automatic fee collector, claim contract, or double-payment protection. Never treat a preview as a signed payment order. The archive is a published server read, not a cryptographic finality proof. Recheck each signature on Testnet. The separate verified-ledger branch does not trigger a Pages deployment.
+
+Run python -B tests/operations.py to exercise live market, reserve, archive and ranking reads, or add --remote to use the published site.
 
 ## Release limits
 

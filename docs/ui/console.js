@@ -80,6 +80,7 @@ async function start(){
 }
 async function publish(){
  if(!user.connected)return openWallet()
+ if(!user.connected.supportsTestnet)return text('publishStatus','Switch to a Solana Testnet account first.')
  const batch=mine().filter(fresh).slice(0,CAP)
  if(!batch.length||busy||session)return
  const {connected:wallet,key:k}=user
@@ -98,23 +99,35 @@ async function publish(){
   const out=W.VersionedTransaction.deserialize(signed)
   if(user.connected!==wallet||!fresh(batch[0])||hex(out.message.serialize())!==hex(msg))throw Error('Expired or modified transaction. Nothing sent.')
   const sig=await rpc('sendTransaction',[btoa(String.fromCharCode(...signed)),{encoding:'base64',preflightCommitment:'confirmed',maxRetries:2}])
-  for(const p of batch)p.pending=sig
+  for(const p of batch){p.pending=sig;p.submittedAt=now()}
   save('proofs',records);text('publishStatus','Submitted. Waiting for finalization.');$('publishStatus').append(' ',explorer(sig))
  }catch(e){text('publishStatus','Publication not confirmed. '+e.message)}
  finally{busy=false;controls();render()}
+}
+let walletRead=0
+async function eligibility(){
+ const id=++walletRead,k=user.key
+ if(!user.connected){text('eligibility','Practice IDs cannot publish. Connect a Testnet wallet before starting a public batch.');return}
+ if(!user.connected.supportsTestnet){text('eligibility','This wallet does not advertise Solana Testnet. Switch networks or use a compatible wallet before mining.');return}
+ try{
+  const b=await rpc('getBalance',[k,{commitment:'confirmed'}])
+  if(id!==walletRead)return
+  text('eligibility',b.value?'Testnet balance '+fmt(b.value)+' lamports. Exact fee checked at publication.':'No test SOL. Request free Testnet SOL before mining. Mainnet SOL cannot pay this fee.')
+ }catch{if(id===walletRead)text('eligibility','Testnet balance unavailable. Check the wallet before mining.')}
 }
 function tick(){
  if(!session&&current&&now()-current.started>=45){current=null;render()}
  const remaining=n=>new Date((n-now()%n)*1000).toISOString().slice(n===ROUND?14:11,19)
  text('left',remaining(ROUND));text('payIn',remaining(DAY));refreshPublish()
 }
+document.addEventListener('account',eligibility);eligibility()
 document.addEventListener('account',()=>{stop('Address changed. Stopped.');controls();render()})
 document.addEventListener('verified',e=>{
  const ids=new Map(e.detail.map(p=>[p.hash,p.sig]))
  let changed=false
  for(const p of records){
   if(ids.has(p.hash)&&!p.sig){p.sig=ids.get(p.hash);delete p.pending;changed=true}
-  if(p.pending&&now()-p.time>180){delete p.pending;changed=true}
+  if(p.pending&&now()-(p.submittedAt||p.time)>180){delete p.pending;changed=true}
  }
  if(changed){save('proofs',records);render();text('publishStatus','Notebook updated. Check Explorer for each receipt.')}
 })

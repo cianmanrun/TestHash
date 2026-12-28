@@ -52,7 +52,7 @@ dialog.querySelector('[data-shut]').onclick=()=>dialog.close()
 $('manual').onsubmit=e=>{e.preventDefault();try{setKey($('walletSearch').value.trim());dialog.close()}catch(e){text('feedback',e.message)}}
 updateKeys()
 if($('sheet')){
- Promise.all([import('./console.js'),import('./network.js'),import('./panels.js')]).catch(e=>{
+ Promise.all([import('./console.js'),import('./network.js'),import('./panels.js'),import('./reserve.js')]).catch(e=>{
   text('connection','Could not initialize console. Reload to retry.');console.error(e)
  })
 }

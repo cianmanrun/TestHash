@@ -29,8 +29,10 @@ function render(config){
  }
  for(const a of document.querySelectorAll('[data-pump]'))a.href=mint?'https://pump.fun/coin/'+mint:'https://pump.fun/'
  for(const n of document.querySelectorAll('[data-mint]'))n.textContent=mint||'TBA'
- for(const n of document.querySelectorAll('[data-launch-note]'))n.textContent=mint?'No funded mainnet payouts or NFT sale are active.':'No mainnet token, NFT sale or funded payout pool is active.'
+ for(const n of document.querySelectorAll('[data-launch-note]'))n.textContent=mint?'Scores are on Testnet. Mainnet claims and NFT sales are not enabled.':'No mainnet token, NFT sale or funded payout pool is active.'
  text('yMint',mint||'TBA')
+ document.documentElement.dataset.publicMint=mint||''
+ document.dispatchEvent(new Event('mint-ready'))
 }
 
 const source='https://api.github.com/repos/cianmanrun/TestHash/contents/token.json?ref=token-config'

@@ -19,7 +19,7 @@ for route,title in names.items():
     elif route!='/':
         s=s.replace('<title>TestHash</title>',f'<title>{title} · TestHash</title>').replace('https://testhash.xyz/"','https://testhash.xyz'+route+'/"')
     s=s.replace('@@BAR@@',bar).replace('@@DESKTOP@@',desk() if route=='/' else '').replace('@@EXTRA@@',extra)
-    s=s.replace("worker-src 'none'","worker-src 'self'").replace("script-src 'self'","script-src 'self' 'wasm-unsafe-eval'").replace("connect-src 'self'","connect-src 'self' https://api.testnet.solana.com https://api.github.com/repos/cianmanrun/TestHash/contents/token.json https://ntfy.sh/th-cfg-cianmanrun-81a79a358344427ea1a0790f6f03e385/sse https://raw.githubusercontent.com/cianmanrun/TestHash/token-config/")
+    s=s.replace("worker-src 'none'","worker-src 'self'").replace("script-src 'self'","script-src 'self' 'wasm-unsafe-eval'").replace("connect-src 'self'","connect-src 'self' https://api.testnet.solana.com https://solana-rpc.publicnode.com https://api.dexscreener.com https://raw.githubusercontent.com/cianmanrun/TestHash/verified-ledger/ https://api.github.com/repos/cianmanrun/TestHash/contents/token.json https://ntfy.sh/th-cfg-cianmanrun-81a79a358344427ea1a0790f6f03e385/sse https://raw.githubusercontent.com/cianmanrun/TestHash/token-config/")
     s=s.replace('</head>','<link rel="stylesheet" href="/ui/live.css"></head>')
     target=base+route.strip('/')+'/' if route!='/' else base+'#console'
     s=s.replace('href="'+target+'">','href="'+target+'" aria-current="page">')

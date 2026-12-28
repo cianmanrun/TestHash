@@ -23,7 +23,7 @@ export async function connect(W, wallet, { silent = false, onChange = () => {} }
   if (!account) return null;
   const off = wallet.features['standard:events']?.on('change', (c) => { if (c.accounts) onChange(c.accounts.find((a) => a.chains.some((x) => x.startsWith('solana:')))?.address ?? null); });
   return {
-    name: wallet.name, key: new W.PublicKey(account.address),
+    name: wallet.name, key: new W.PublicKey(account.address), supportsTestnet:account.chains.includes('solana:testnet'),
     async sign(tx) {
       if (!account.chains.includes('solana:testnet')) throw Error('Select a wallet account that supports Solana Testnet.');
       const transaction = tx.serialize();

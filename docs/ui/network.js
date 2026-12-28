@@ -50,6 +50,34 @@ function renderNetwork(){
  table('latest',proofs.slice(-25).reverse().map(receiptRow),'No verified TestHash receipts found in the current window.')
 }
 const cache=new Map()
+let archive=null,checked=0,lastReport
+async function archiveRead(){
+ if(now()-checked<120)return
+ checked=now()
+ try{
+  const {DATA,MINT,POOL}=await import('../operations.js')
+  const {GENESIS}=await import('../protocol.js')
+  const r=await fetch(DATA+'latest.json',{cache:'no-store',signal:AbortSignal.timeout(7500)})
+  if(!r.ok)return
+  const v=await r.json()
+  if(v.genesis!==GENESIS||v.index!==INDEX||v.mint!==MINT||v.pool!==POOL||!Array.isArray(v.proofs)||!Number.isSafeInteger(v.updated)||v.updated>now()+90||v.updated<(archive?.updated||0))return
+  archive=v
+ }catch{}
+}
+function announce(complete,slot){
+ const state=archive?'Archive updated '+utc(archive.updated)+(now()-archive.updated>2100?' (delayed)':''):'No archive available'
+ text('archiveState',state+(complete?' · finalized receipts through slot '+fmt(slot):' · partial view'))
+ $('scoreFile').disabled=!seen
+ $('scoreFile').onclick=()=>{
+  const report={source:'Solana Testnet',readAt:now(),slot,complete,archiveAt:archive?.updated,proofs:ledger.proofs,scores:Array.from(ledger.users.values(),u=>({wallet:u.wallet,points:u.days[Math.floor(now()/DAY)]||0,rounds:u.rounds}))}
+  const a=el('a','Export');a.href=URL.createObjectURL(new Blob([JSON.stringify(report)],{type:'application/json'}))
+  a.download='TestHash-scores-'+now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+ }
+ lastReport={archive,value:ledger,complete,slot}
+ document.dispatchEvent(new CustomEvent('ledger',{detail:lastReport}))
+}
+document.addEventListener('ledger-request',()=>{if(lastReport)document.dispatchEvent(new CustomEvent('ledger',{detail:lastReport}))})
+
 let syncing=false
 async function recent(name,reader){
  let entry
@@ -63,28 +91,37 @@ async function sync(){
  if(syncing||document.hidden)return
  syncing=true
  try{
-  const h=await recent('head',head)
+  const [h]=await Promise.all([recent('head',head),archiveRead()])
   const sigs=await recent('index',()=>rpc('getSignaturesForAddress',[INDEX,{limit:250,commitment:'finalized'}]))
   const valid=sigs.filter(q=>!q.err&&q.memo?.includes('TestHash/1/'))
-  const missing=valid.filter(q=>!cache.has(q.signature))
+  if(archive?.slot>h.slot+200)throw Error('Network behind archive')
+  const stored=new Set(archive?.proofs.map(q=>q.sig))
+  const missing=valid.filter(q=>!cache.has(q.signature)&&!stored.has(q.signature))
   for(const q of missing.slice(0,12)){
    try{cache.set(q.signature,await fetchReceipt(q.signature))}
    catch(e){if(/Not a successful|Invalid|mismatch|Missing/.test(e.message))cache.set(q.signature,[])}
   }
-  const loaded=valid.filter(q=>cache.has(q.signature))
+  const loaded=valid.filter(q=>cache.has(q.signature)||stored.has(q.signature))
+  const contiguous=archive&&(archive.cursor?sigs.some(q=>q.signature===archive.cursor):sigs.length<250)
+  const complete=!!contiguous&&loaded.length===valid.length&&now()-archive.updated<2100
   const keep=new Set(valid.map(q=>q.signature))
   for(const k of cache.keys())if(!keep.has(k))cache.delete(k)
-  ledger=score(loaded.flatMap(q=>cache.get(q.signature)));seen=true
+  ledger=score([...(archive?.proofs||[]),...loaded.flatMap(q=>cache.get(q.signature)||[])]);seen=true
+  announce(complete,h.slot)
   document.dispatchEvent(new CustomEvent('verified',{detail:ledger.proofs}))
-  text('connection','Solana Testnet · finalized slot '+fmt(h.slot)+' · '+ledger.proofs.length+' verified proofs · latest 250 index entries'+(loaded.length<valid.length?' · partial read':''))
-  text('ySlotNow',fmt(h.slot));text('yUp',utc(now()).slice(6));text('yPages',loaded.filter(q=>cache.get(q.signature).length).length)
+  text('connection','Solana Testnet · finalized slot '+fmt(h.slot)+' · '+ledger.proofs.length+' verified proofs · '+(complete?'archive + live':'partial read'))
+  text('ySlotNow',fmt(h.slot));text('yUp',utc(now()).slice(6));text('yPages',new Set(ledger.proofs.map(q=>q.sig)).size)
   text('yCounted',Math.floor(now()/ROUND));text('yKeeper','Browser verification')
   renderNetwork();personal()
   if(mode==='analytics'){
    const sample=(await recent('samples',()=>rpc('getRecentPerformanceSamples',[1])))[0]
    if(sample){text('yTps',fmt(sample.numTransactions/sample.samplePeriodSecs));text('ySlot',fmt(sample.samplePeriodSecs*1000/sample.numSlots)+' ms')}
   }
- }catch(e){text('connection','Testnet read interrupted · '+e.message+' · automatic retry in 20s')}
+ }catch(e){
+  if(!seen&&archive){ledger=score(archive.proofs);seen=true;renderNetwork();personal()}
+  announce(false,archive?.slot)
+  text('connection','Testnet read interrupted · '+(seen?'last read only':'no data')+' · '+e.message+' · retry in 20s')
+ }
  finally{syncing=false}
 }
 $('seek').onsubmit=e=>e.preventDefault()
