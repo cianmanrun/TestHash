@@ -31,12 +31,22 @@ function authenticated(ps){
 const now=Math.floor(Date.now()/1000),today=Math.floor(now/DAY)
 const state=load('state.json',{genesis:GENESIS,index:INDEX,cursor:null,started:now,days:[]})
 if(state.genesis!==GENESIS||state.index!==INDEX)throw Error('Different receipt network')
-const timing=await head()
+const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms))
+async function readWithBackoff(read){
+ for(let attempt=0;;attempt++){
+  try{return await read()}
+  catch(err){
+   if(attempt>=4||!/HTTP (429|5\d\d)|fetch failed|timed out|Too many requests/i.test(err.message))throw err
+   await delay(2500*2**attempt+Math.random()*500)
+  }
+ }
+}
+const timing=await readWithBackoff(head)
 if(state.slot>timing.slot)throw Error('Testnet head went backwards. Check cluster history.')
 const rows=[]
 let before,complete=false
 for(let batch=0;batch<60;batch++){
- const hits=await rpc('getSignaturesForAddress',[INDEX,{limit:500,commitment:'finalized',...(before?{before}:{})}])
+ const hits=await readWithBackoff(()=>rpc('getSignaturesForAddress',[INDEX,{limit:500,commitment:'finalized',...(before?{before}:{})}]))
  const cutoff=hits.findIndex(e=>e.signature===state.cursor)
  if(cutoff>=0){rows.push(...hits.slice(0,cutoff));complete=true;break}
  rows.push(...hits)
@@ -45,11 +55,12 @@ for(let batch=0;batch<60;batch++){
 }
 if(!complete)throw Error('Missing index cursor. Preserve the previous archive and investigate.')
 const changed=new Map()
-for(const e of rows.reverse()){
+const batch=rows.reverse().slice(0,300)
+for(const e of batch){
  if(e.err||!e.memo?.includes('TestHash/1/'))continue
  let ps
- await new Promise(resolve=>setTimeout(resolve,315))
- try{ps=await fetchReceipt(e.signature)}
+ await delay(560)
+ try{ps=await readWithBackoff(()=>fetchReceipt(e.signature))}
  catch(error){
   if(/Not a successful|Invalid batch|Missing TestHash|Invalid proof|Proof mismatch/.test(error.message))continue
   throw error
@@ -62,15 +73,15 @@ for(const e of rows.reverse()){
 }
 for(const [day,ps] of changed)write('days/'+day+'.json',ps)
 state.days=[...new Set([...state.days,...changed.keys()])].sort((a,b)=>a-b)
-state.cursor=rows.at(-1)?.signature??state.cursor
+state.cursor=batch.at(-1)?.signature??state.cursor
 state.slot=timing.slot
 state.updated=now
 const recent=state.days.filter(d=>d>=today-8).flatMap(d=>load('days/'+d+'.json',[]))
 const ledger=score(recent)
-const live={...state,proofs:ledger.proofs,mint:MINT,pool:POOL}
+const live={...state,unprocessed:rows.length-batch.length,proofs:ledger.proofs,mint:MINT,pool:POOL}
 try{live.funds=await chain()}catch(e){console.warn('Reserve snapshot missing:',e.message)}
 try{live.market=await market(MINT)}catch(e){console.warn('Market snapshot missing:',e.message)}
 if(live.funds)live.preview=estimate(live.funds.balance,ledger.users,today-1)
 write('state.json',state)
 write('latest.json',live)
-console.log('Testnet slot',timing.slot,'New entries',rows.length,'Verified proofs in window',ledger.proofs.length,'Reserve read',!!live.funds,'Market read',!!live.market)
+console.log('Testnet slot',timing.slot,'New entries',batch.length,'Verified proofs in window',ledger.proofs.length,'Reserve read',!!live.funds,'Market read',!!live.market)
