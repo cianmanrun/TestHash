@@ -1,0 +1,10 @@
+/
+/analytics
+/burn
+/how
+/market
+/nfts
+/payouts
+/profile
+/ranking
+/whitepaper

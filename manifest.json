@@ -1,0 +1,2586 @@
+{
+ "/": {
+  "at": "2026-12-27T21:43:39.477659+00:00",
+  "path": "index.html",
+  "sha256": "6fb091946c623c636a8cc259095d98cba956addc6b7a50a4be6203a87bde3707",
+  "size": 218968,
+  "source": "https://solanatestnetminer.tech/",
+  "type": "text/html; charset=utf-8"
+ },
+ "/_previous/_data/api/analytics.json": {
+  "at": "2026-12-27T21:44:05.796736+00:00",
+  "path": "_data/api/analytics.json",
+  "sha256": "ad5afa4432c520aea58db956ecae3a2276d77f836a0c835b6fea89f61a95d0f9",
+  "size": 15113,
+  "source": "https://solanatestnetminer.tech/api/analytics",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-1-52128a9358.json": {
+  "at": "2026-12-27T21:51:43.672239+00:00",
+  "path": "_data/api/board-page-1-52128a9358.json",
+  "sha256": "52128a9358ba57c4d93306c1d452a9b426a4142e4750b3f45312a13107f4f28f",
+  "size": 799,
+  "source": "https://solanatestnetminer.tech/api/board?page=1",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-1.json": {
+  "at": "2026-12-27T21:44:05.578153+00:00",
+  "path": "_data/api/board-page-1.json",
+  "sha256": "3efa56db00b7e26952c628e3646422ba34b499421703e56eb07a2dc9597afa64",
+  "size": 798,
+  "source": "https://solanatestnetminer.tech/api/board?page=1",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-10.json": {
+  "at": "2026-12-27T21:44:23.952454+00:00",
+  "path": "_data/api/board-page-10.json",
+  "sha256": "1adf8f4125f378ce95bb571206311afc68358d9bd5b461346eb5d030a97ca4f5",
+  "size": 794,
+  "source": "https://solanatestnetminer.tech/api/board?page=10",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-11.json": {
+  "at": "2026-12-27T21:44:23.947477+00:00",
+  "path": "_data/api/board-page-11.json",
+  "sha256": "d6f4c8be2f6bc0f4f72abb3dfcfbf50b6cf65e21f26d909c766efde84d1bc609",
+  "size": 802,
+  "source": "https://solanatestnetminer.tech/api/board?page=11",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-12.json": {
+  "at": "2026-12-27T21:44:23.957195+00:00",
+  "path": "_data/api/board-page-12.json",
+  "sha256": "dcb5ff570c5d89624a3a82e7512519134afef20f7e6c333979f31ba18f8ed1f7",
+  "size": 798,
+  "source": "https://solanatestnetminer.tech/api/board?page=12",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-13.json": {
+  "at": "2026-12-27T21:44:24.331744+00:00",
+  "path": "_data/api/board-page-13.json",
+  "sha256": "544fcf9401cc8e9871b80022cda5409cb14b9901416ff0c46aa7c25c8bb67dbb",
+  "size": 784,
+  "source": "https://solanatestnetminer.tech/api/board?page=13",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-14.json": {
+  "at": "2026-12-27T21:44:24.370779+00:00",
+  "path": "_data/api/board-page-14.json",
+  "sha256": "9068ab1a00c0d358d5b84f0ec2b054e6535c927d04aef63c8135e3e3626cb907",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=14",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-15.json": {
+  "at": "2026-12-27T21:44:25.031153+00:00",
+  "path": "_data/api/board-page-15.json",
+  "sha256": "31a539bece9710a4523dad3dafea36ed23a416e10ed066292298d89eeac43d5a",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=15",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-16.json": {
+  "at": "2026-12-27T21:44:25.041445+00:00",
+  "path": "_data/api/board-page-16.json",
+  "sha256": "3910a581bbf0215a757005bc47991836500bc97eafef68187a8c6548aef07c6d",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=16",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-17.json": {
+  "at": "2026-12-27T21:44:24.991855+00:00",
+  "path": "_data/api/board-page-17.json",
+  "sha256": "6f4ce9ffb37a4e4aacefeb7d27414da6eaa51d33ce034fb58404634638b7a325",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=17",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-18.json": {
+  "at": "2026-12-27T21:44:25.366882+00:00",
+  "path": "_data/api/board-page-18.json",
+  "sha256": "edda9b725ff25c14aad9b0c28160c1e70af5ea1ca8cb39712179b5f02b754369",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=18",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-19.json": {
+  "at": "2026-12-27T21:44:25.376769+00:00",
+  "path": "_data/api/board-page-19.json",
+  "sha256": "a2a00fc8fb8d17cd429fb9c97427d58bcfa2a53cfb4a839db3e3d8dd02bb9c50",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=19",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-2.json": {
+  "at": "2026-12-27T21:44:21.820229+00:00",
+  "path": "_data/api/board-page-2.json",
+  "sha256": "323081e162587851623a4ffeb697ca239486c2266bc8c7e19fb1a10584be806e",
+  "size": 805,
+  "source": "https://solanatestnetminer.tech/api/board?page=2",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-20.json": {
+  "at": "2026-12-27T21:44:25.949900+00:00",
+  "path": "_data/api/board-page-20.json",
+  "sha256": "1f7f002e8672299ed118858c31dbf1e0a17b9bfdebd6ee4456ab688a2934abc1",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=20",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-21.json": {
+  "at": "2026-12-27T21:44:25.978790+00:00",
+  "path": "_data/api/board-page-21.json",
+  "sha256": "a294cc49d0ac18cb27f9635d070f96aca2df6998e4e4ae52e362e5800216d9a7",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=21",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-22.json": {
+  "at": "2026-12-27T21:44:26.023727+00:00",
+  "path": "_data/api/board-page-22.json",
+  "sha256": "3645bab8b774dee8e87e171a1d15085aa18678df3e7894d35d09b2330de88243",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=22",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-23.json": {
+  "at": "2026-12-27T21:44:27.190961+00:00",
+  "path": "_data/api/board-page-23.json",
+  "sha256": "09ed364ae5b76a52c2af7e81fe0aad5a3adeced07cce61d25fe8af4926ec34ea",
+  "size": 781,
+  "source": "https://solanatestnetminer.tech/api/board?page=23",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-24.json": {
+  "at": "2026-12-27T21:44:27.170663+00:00",
+  "path": "_data/api/board-page-24.json",
+  "sha256": "503fde8f4d44a055d620a5f48ef7b0de797703ffaf675ec71219a111ccdbfab2",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=24",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-25.json": {
+  "at": "2026-12-27T21:44:27.303210+00:00",
+  "path": "_data/api/board-page-25.json",
+  "sha256": "c4fc99b2412ebe363d522bf517f3fd8541606fa41210b925be6f47711ae8169f",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=25",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-26.json": {
+  "at": "2026-12-27T21:44:27.319689+00:00",
+  "path": "_data/api/board-page-26.json",
+  "sha256": "35fa5c6b082900f3714a767e6a1d0f6c40340e1e6da1efe86159c0abe8088f3e",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=26",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-27.json": {
+  "at": "2026-12-27T21:44:27.306701+00:00",
+  "path": "_data/api/board-page-27.json",
+  "sha256": "619f1e5d5d28c3bf72db94f9294bb4e27cfbeeabd41853cc3172cf2d070b05f8",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=27",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-28.json": {
+  "at": "2026-12-27T21:44:28.208014+00:00",
+  "path": "_data/api/board-page-28.json",
+  "sha256": "27f51f7ac3319949560e26c78c6ce729703fa39c13a7da1a42608425fb4243b5",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=28",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-29.json": {
+  "at": "2026-12-27T21:44:28.226327+00:00",
+  "path": "_data/api/board-page-29.json",
+  "sha256": "556d83052c9845f009d54d33b233491af8f25d4a7aeca173629b0547f0994327",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=29",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-3.json": {
+  "at": "2026-12-27T21:44:22.439437+00:00",
+  "path": "_data/api/board-page-3.json",
+  "sha256": "3fb20b60d0e11e65e3ed2623f9742e955cabb9fa78c2a17ca0c88c6ace65f8e9",
+  "size": 792,
+  "source": "https://solanatestnetminer.tech/api/board?page=3",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-30.json": {
+  "at": "2026-12-27T21:44:28.382774+00:00",
+  "path": "_data/api/board-page-30.json",
+  "sha256": "8b340427e4f9a3115d073396a0ea64f91fedda40b418617ceddb6f4eab139f5a",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=30",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-31.json": {
+  "at": "2026-12-27T21:44:28.358599+00:00",
+  "path": "_data/api/board-page-31.json",
+  "sha256": "3adca85ff16f936be404bc7705cf3f67751efb56d936984fc14722b2d95fb907",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=31",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-32.json": {
+  "at": "2026-12-27T21:44:28.403834+00:00",
+  "path": "_data/api/board-page-32.json",
+  "sha256": "993786bc6c97d53dabe33336d852a1fa72ba804c629b551a50285cf98d566496",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=32",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-33.json": {
+  "at": "2026-12-27T21:44:29.297796+00:00",
+  "path": "_data/api/board-page-33.json",
+  "sha256": "f3b5a73c8a6844f778a8e4ed1c3441dadd19fdfca3dec38914943b1ada72d52f",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=33",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-34.json": {
+  "at": "2026-12-27T21:44:29.298009+00:00",
+  "path": "_data/api/board-page-34.json",
+  "sha256": "198dff5f79e4db541a6863139520dd33765e430eb32de83b5e11d2094e9f23d4",
+  "size": 780,
+  "source": "https://solanatestnetminer.tech/api/board?page=34",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-35.json": {
+  "at": "2026-12-27T21:44:29.412525+00:00",
+  "path": "_data/api/board-page-35.json",
+  "sha256": "1aa80a8422e5c6ae1c335f02304a7b8ed4ce7682f3d7c9bd956b9e6739654c14",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=35",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-36.json": {
+  "at": "2026-12-27T21:44:29.437345+00:00",
+  "path": "_data/api/board-page-36.json",
+  "sha256": "7f37a9168d7da9aa9df7d64c07440d157074eb671caba6b1a96a00d3a8bdd5fc",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=36",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-37.json": {
+  "at": "2026-12-27T21:44:29.479299+00:00",
+  "path": "_data/api/board-page-37.json",
+  "sha256": "373d8d44b1f8049131e51eeededb7240f59b35a2a32ccf4a255ff8cb360bde5b",
+  "size": 781,
+  "source": "https://solanatestnetminer.tech/api/board?page=37",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-38.json": {
+  "at": "2026-12-27T21:44:30.377959+00:00",
+  "path": "_data/api/board-page-38.json",
+  "sha256": "1ac180db8d5954cbdc322af130f59cf7ecd22a8b326d3dff7969ef0ab69fe3c8",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=38",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-39.json": {
+  "at": "2026-12-27T21:44:30.384455+00:00",
+  "path": "_data/api/board-page-39.json",
+  "sha256": "d85e6f87d347a1f10bfcb020951ba8c339cc14d8d725a6e243c8d7ab06937b7b",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=39",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-4.json": {
+  "at": "2026-12-27T21:44:22.486211+00:00",
+  "path": "_data/api/board-page-4.json",
+  "sha256": "94f86f0a46dfee65a5fe26b255ed9d20141450387bd262b29eb963954dddf8d1",
+  "size": 791,
+  "source": "https://solanatestnetminer.tech/api/board?page=4",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-40.json": {
+  "at": "2026-12-27T21:44:30.473120+00:00",
+  "path": "_data/api/board-page-40.json",
+  "sha256": "900aee18e7afb1378cb2d053565c3f8f506f8eb77217a6893285171212d85d19",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=40",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-41.json": {
+  "at": "2026-12-27T21:44:30.480511+00:00",
+  "path": "_data/api/board-page-41.json",
+  "sha256": "cf3e9b0c5c863e53ae15744400bd58a31016aab465788e9abcff739b2b07ec68",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=41",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-42.json": {
+  "at": "2026-12-27T21:44:30.482525+00:00",
+  "path": "_data/api/board-page-42.json",
+  "sha256": "359f390487a73e252a7ba33b7c78b392c99de22e202e416ad0d04747f851cbeb",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=42",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-43.json": {
+  "at": "2026-12-27T21:44:42.149108+00:00",
+  "path": "_data/api/board-page-43.json",
+  "sha256": "22235b336636c075bbb6a8cdc715beb6bdb96ebd838693a78047c29c7e2fd71d",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=43",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-44.json": {
+  "at": "2026-12-27T21:44:42.161926+00:00",
+  "path": "_data/api/board-page-44.json",
+  "sha256": "cea62483669c69bfc3ec447160698199d0eec8e4fbc7af1bd8cefa8adb7f2deb",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=44",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-45.json": {
+  "at": "2026-12-27T21:44:42.154996+00:00",
+  "path": "_data/api/board-page-45.json",
+  "sha256": "481d3579dd56cc988b8f46776ccb65912d5916e7d5ddba5139fde6a2973a97a2",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=45",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-46.json": {
+  "at": "2026-12-27T21:44:42.151231+00:00",
+  "path": "_data/api/board-page-46.json",
+  "sha256": "a4027056961a9c543bcc8360e406bc22993d397b35f57fa6175a8a6a98f8a644",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=46",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-47.json": {
+  "at": "2026-12-27T21:44:42.143847+00:00",
+  "path": "_data/api/board-page-47.json",
+  "sha256": "904b5c399b43a415d3e3d7f0f35991f3add5e950a4db993450cb7e4f2981703a",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=47",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-48.json": {
+  "at": "2026-12-27T21:44:43.230693+00:00",
+  "path": "_data/api/board-page-48.json",
+  "sha256": "85c44db13c01b06b9fd5171cb6da6d6162d811c93d31a6dc0272e37c95b36d27",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=48",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-49.json": {
+  "at": "2026-12-27T21:44:43.235838+00:00",
+  "path": "_data/api/board-page-49.json",
+  "sha256": "51f248cbb6e87a7ec03e2964e7de21fea627bf4968a8274527f2ec795e9cdda7",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=49",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-5.json": {
+  "at": "2026-12-27T21:44:22.763342+00:00",
+  "path": "_data/api/board-page-5.json",
+  "sha256": "ad3f02af2f04c81c17751ea6a1ac7bfcdfcef266bf81f5fb2c2af4ede25275e7",
+  "size": 790,
+  "source": "https://solanatestnetminer.tech/api/board?page=5",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-50.json": {
+  "at": "2026-12-27T21:44:43.226555+00:00",
+  "path": "_data/api/board-page-50.json",
+  "sha256": "19e194538085a00a6b9b6235c0a80df94aa94305612f9642fd1e6f01520c6296",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=50",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-51.json": {
+  "at": "2026-12-27T21:44:43.219138+00:00",
+  "path": "_data/api/board-page-51.json",
+  "sha256": "66374a0a4a540449171b3195c914b9936e7c7691457fba3924503c7e2241c23d",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=51",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-52.json": {
+  "at": "2026-12-27T21:44:43.227281+00:00",
+  "path": "_data/api/board-page-52.json",
+  "sha256": "7c3d1b5efd77199b1db94ea40d4e4a033900294d2ec10a047aafb64b231b10c1",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=52",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-53.json": {
+  "at": "2026-12-27T21:44:56.131177+00:00",
+  "path": "_data/api/board-page-53.json",
+  "sha256": "cefabc99417a7ca9a9b6d4cd6bd215752bfb493df07152fa6436192ba79e72af",
+  "size": 776,
+  "source": "https://solanatestnetminer.tech/api/board?page=53",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-54.json": {
+  "at": "2026-12-27T21:44:56.141933+00:00",
+  "path": "_data/api/board-page-54.json",
+  "sha256": "f9fb6334bd7c1e9fdc3d4fc33e7d4f0cc9e519cea777121ee1e700fa4f0cb2ae",
+  "size": 772,
+  "source": "https://solanatestnetminer.tech/api/board?page=54",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-55.json": {
+  "at": "2026-12-27T21:44:56.133088+00:00",
+  "path": "_data/api/board-page-55.json",
+  "sha256": "12771b2bde121d70bbe1697bcb1f3c9a6b5ddbd1bd46b97baef414dd09ddf5e4",
+  "size": 772,
+  "source": "https://solanatestnetminer.tech/api/board?page=55",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-56.json": {
+  "at": "2026-12-27T21:44:56.126124+00:00",
+  "path": "_data/api/board-page-56.json",
+  "sha256": "3551abdc1fd82bc05c0fd4e1f99419078428573eed728608eb072bd87592dee6",
+  "size": 773,
+  "source": "https://solanatestnetminer.tech/api/board?page=56",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-57.json": {
+  "at": "2026-12-27T21:44:56.132945+00:00",
+  "path": "_data/api/board-page-57.json",
+  "sha256": "ac41796b56e64eb1733b0db0724d531270425f8edbf85d006602616811641a58",
+  "size": 773,
+  "source": "https://solanatestnetminer.tech/api/board?page=57",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-58.json": {
+  "at": "2026-12-27T21:44:57.691591+00:00",
+  "path": "_data/api/board-page-58.json",
+  "sha256": "69ee00cecb8c7e694fae84d3d0cda7d81861a781e6e9d83f76e49296a5f35e52",
+  "size": 773,
+  "source": "https://solanatestnetminer.tech/api/board?page=58",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-59.json": {
+  "at": "2026-12-27T21:44:57.770863+00:00",
+  "path": "_data/api/board-page-59.json",
+  "sha256": "369a057ee62e39876dbef4b4f4383de3a8e3557e6f2c3d0bef9cc2a25c9bad9e",
+  "size": 770,
+  "source": "https://solanatestnetminer.tech/api/board?page=59",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-6.json": {
+  "at": "2026-12-27T21:44:22.768856+00:00",
+  "path": "_data/api/board-page-6.json",
+  "sha256": "43c31c7a7f25bbf8c684994277f53016fef501fe8fcbbb72f2979fd0be5c22c2",
+  "size": 791,
+  "source": "https://solanatestnetminer.tech/api/board?page=6",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-60.json": {
+  "at": "2026-12-27T21:44:57.718765+00:00",
+  "path": "_data/api/board-page-60.json",
+  "sha256": "28099b50ea6ceef84cc11e304c49f28dfb65cc11c87557f206f9c3e114e77102",
+  "size": 762,
+  "source": "https://solanatestnetminer.tech/api/board?page=60",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-61.json": {
+  "at": "2026-12-27T21:44:57.727247+00:00",
+  "path": "_data/api/board-page-61.json",
+  "sha256": "4a8935a23b67c6e719a085fd0335fc5b17118ca28195bd142f57f9466930e580",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=61",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-62.json": {
+  "at": "2026-12-27T21:44:57.747633+00:00",
+  "path": "_data/api/board-page-62.json",
+  "sha256": "220d5aa853472e615df15dbf70a471ff9d0ad8c9e24d92c67e1c530714fa7853",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=62",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-63.json": {
+  "at": "2026-12-27T21:44:58.784564+00:00",
+  "path": "_data/api/board-page-63.json",
+  "sha256": "c12c0758e4ea0cf1230481647268a8cc90e6b8d1a4d4286f9237aed757f035c0",
+  "size": 762,
+  "source": "https://solanatestnetminer.tech/api/board?page=63",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-64.json": {
+  "at": "2026-12-27T21:44:58.760853+00:00",
+  "path": "_data/api/board-page-64.json",
+  "sha256": "1fedb5651021be13ba15151447b64a38b10320819b9a7cb3ad0e4328e2ba0b41",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=64",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-65.json": {
+  "at": "2026-12-27T21:44:58.755068+00:00",
+  "path": "_data/api/board-page-65.json",
+  "sha256": "353919fe6c37ca3b59d435dee58e93377e499ae6edaaabbaa9681ac61e598cca",
+  "size": 762,
+  "source": "https://solanatestnetminer.tech/api/board?page=65",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-66.json": {
+  "at": "2026-12-27T21:44:58.784810+00:00",
+  "path": "_data/api/board-page-66.json",
+  "sha256": "1ac2b8227e1ed386776b769dcd61f5cef60ebd4371ed5b805b36891969628d3e",
+  "size": 762,
+  "source": "https://solanatestnetminer.tech/api/board?page=66",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-67.json": {
+  "at": "2026-12-27T21:44:58.821613+00:00",
+  "path": "_data/api/board-page-67.json",
+  "sha256": "016e83d85f318e60a156f3a26b3551ce269260853fa32643f323ed65ed439eb0",
+  "size": 761,
+  "source": "https://solanatestnetminer.tech/api/board?page=67",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-68.json": {
+  "at": "2026-12-27T21:45:10.716915+00:00",
+  "path": "_data/api/board-page-68.json",
+  "sha256": "a0984ec926e181813ee92c90f9ccfca7b8adab6ed0dafca377b27267a4bd7c3c",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=68",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-69.json": {
+  "at": "2026-12-27T21:45:10.710608+00:00",
+  "path": "_data/api/board-page-69.json",
+  "sha256": "e5d50f37fce54a9e37666dc7377319b5529b4cab9cdb57e88738213a25bdaba1",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=69",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-7.json": {
+  "at": "2026-12-27T21:44:22.760217+00:00",
+  "path": "_data/api/board-page-7.json",
+  "sha256": "adeb5e461a9ba818d0a0f3826308be26a92d0a15124420ec56aba3a15f4be409",
+  "size": 792,
+  "source": "https://solanatestnetminer.tech/api/board?page=7",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-70-21f7d156be.json": {
+  "at": "2026-12-27T21:51:45.320155+00:00",
+  "path": "_data/api/board-page-70-21f7d156be.json",
+  "sha256": "21f7d156be68605006caf05d1aa2d51b37bc6d211b332560dd33b0385a41004f",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=70",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-70.json": {
+  "at": "2026-12-27T21:48:55.182714+00:00",
+  "path": "_data/api/board-page-70.json",
+  "sha256": "3822ac58d654d7d34abe37afbbbec8e7f346dc5ac01de4010115a2ebfde70eda",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=70",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-71-f3a1a91ccc.json": {
+  "at": "2026-12-27T21:51:46.267847+00:00",
+  "path": "_data/api/board-page-71-f3a1a91ccc.json",
+  "sha256": "f3a1a91ccc34ea7d79c3ed36470319cd403f59c51bcc9d7bf822355d41b50f75",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=71",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-71.json": {
+  "at": "2026-12-27T21:48:55.163088+00:00",
+  "path": "_data/api/board-page-71.json",
+  "sha256": "0188609866e87fa8c46fb529decd057ac47748a179e6532fe40ee9d9573cd857",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=71",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-72-37356c79de.json": {
+  "at": "2026-12-27T21:51:47.201999+00:00",
+  "path": "_data/api/board-page-72-37356c79de.json",
+  "sha256": "37356c79de89d7183e718346898439e735dfe0e4bfa77521783c1e7ab14a1778",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=72",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-72.json": {
+  "at": "2026-12-27T21:48:55.179506+00:00",
+  "path": "_data/api/board-page-72.json",
+  "sha256": "ad0aa9de15ee5b6e3b358031735bdc599e143450d71e96df36e5cc0ca90fcbe9",
+  "size": 762,
+  "source": "https://solanatestnetminer.tech/api/board?page=72",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-73.json": {
+  "at": "2026-12-27T21:52:19.391174+00:00",
+  "path": "_data/api/board-page-73.json",
+  "sha256": "ae094a093225cf368bccd9f9449b7be3efe6d1ad55e43a09f883d907bb94826b",
+  "size": 762,
+  "source": "https://solanatestnetminer.tech/api/board?page=73",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-74.json": {
+  "at": "2026-12-27T21:52:19.628320+00:00",
+  "path": "_data/api/board-page-74.json",
+  "sha256": "5eb45c061c697915927ab90097e096afa092dfe3982eb9c422ed55ff0920aa0c",
+  "size": 682,
+  "source": "https://solanatestnetminer.tech/api/board?page=74",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-8.json": {
+  "at": "2026-12-27T21:44:23.421286+00:00",
+  "path": "_data/api/board-page-8.json",
+  "sha256": "b8796f0571b69399605600ba3e0bc37a24af7f416e1f2bfebc2b0a62949d6366",
+  "size": 791,
+  "source": "https://solanatestnetminer.tech/api/board?page=8",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/board-page-9.json": {
+  "at": "2026-12-27T21:44:23.430732+00:00",
+  "path": "_data/api/board-page-9.json",
+  "sha256": "f71984e75ed723c6ef70c1f864ed332f813c2a1274ddfef8a23b9af5bb04d627",
+  "size": 791,
+  "source": "https://solanatestnetminer.tech/api/board?page=9",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/claims-page-1.json": {
+  "at": "2026-12-27T21:44:00.487953+00:00",
+  "path": "_data/api/claims-page-1.json",
+  "sha256": "548c7c3bdcb6d79519f830536058159bf8345c13506ceb6b24ff6d7474769401",
+  "size": 1668,
+  "source": "https://solanatestnetminer.tech/api/claims?page=1",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/claims-page-2.json": {
+  "at": "2026-12-27T21:44:59.930428+00:00",
+  "path": "_data/api/claims-page-2.json",
+  "sha256": "948c912da20b9393a2af74b873ef4f7ad952560593647efa73996d532d6a3eaf",
+  "size": 1669,
+  "source": "https://solanatestnetminer.tech/api/claims?page=2",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/claims-page-3.json": {
+  "at": "2026-12-27T21:44:59.896104+00:00",
+  "path": "_data/api/claims-page-3.json",
+  "sha256": "56b348fbc9be74b2886a8271dd66e01cc3398bd4968763526e0ed1568b2fa299",
+  "size": 1672,
+  "source": "https://solanatestnetminer.tech/api/claims?page=3",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/claims-page-4.json": {
+  "at": "2026-12-27T21:44:59.932303+00:00",
+  "path": "_data/api/claims-page-4.json",
+  "sha256": "01f81514b3c59f14657d1ffed858bfc3381e291c2125170086915dd9733151c1",
+  "size": 1672,
+  "source": "https://solanatestnetminer.tech/api/claims?page=4",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/market.json": {
+  "at": "2026-12-27T21:43:59.500982+00:00",
+  "path": "_data/api/market.json",
+  "sha256": "85ea440ff7fd337c1d364e289c8607997d56691cfa3feafb60f97d615b54dbae",
+  "size": 1009,
+  "source": "https://solanatestnetminer.tech/api/market",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/net.json": {
+  "at": "2026-12-27T21:44:05.534988+00:00",
+  "path": "_data/api/net.json",
+  "sha256": "d5cc4de2b19cbee7cf519fbed17f2ecb18307e1b7c58e8fdf200090e3bc0032a",
+  "size": 5007,
+  "source": "https://solanatestnetminer.tech/api/net",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/proofs-after-0.json": {
+  "at": "2026-12-27T21:44:03.872878+00:00",
+  "path": "_data/api/proofs-after-0.json",
+  "sha256": "755818c3e2057fb13dfe36049451fa7885c7a4726264c4c55e3e865f65aa4131",
+  "size": 10468,
+  "source": "https://solanatestnetminer.tech/api/proofs?after=0",
+  "type": "application/json"
+ },
+ "/_previous/_data/api/state.json": {
+  "at": "2026-12-27T21:44:05.531002+00:00",
+  "path": "_data/api/state.json",
+  "sha256": "cf2a68ff1f051ee0407c7dd060320c8677e050640e0b8b51ed630fd981574056",
+  "size": 3042,
+  "source": "https://solanatestnetminer.tech/api/state",
+  "type": "application/json"
+ },
+ "/_roster/79oGQp67kPWL24WwyXLHNuQ3sgr1qZr6HDGi27w9kocm.json": {
+  "at": "2026-12-27T21:54:01.614567+00:00",
+  "path": "_roster/79oGQp67kPWL24WwyXLHNuQ3sgr1qZr6HDGi27w9kocm.json",
+  "sha256": "ee44e25cfad00ba2283b5b4417436818557251d0abd1ea53509055afc698b063",
+  "size": 131,
+  "source": "https://solanatestnetminer.tech/api/board?page=1&find=79oGQp67kPWL24WwyXLHNuQ3sgr1qZr6HDGi27w9kocm",
+  "type": "application/json"
+ },
+ "/_roster/7UoArrFJLJTyzJSyYu82tMMhAS1Z6CqgeHuJmbq8GAU7.json": {
+  "at": "2026-12-27T21:54:01.561675+00:00",
+  "path": "_roster/7UoArrFJLJTyzJSyYu82tMMhAS1Z6CqgeHuJmbq8GAU7.json",
+  "sha256": "7b06af5d3e2f56c179a2816242dfd76e41c1076e5470b926cb32c4e1e2051d19",
+  "size": 131,
+  "source": "https://solanatestnetminer.tech/api/board?page=1&find=7UoArrFJLJTyzJSyYu82tMMhAS1Z6CqgeHuJmbq8GAU7",
+  "type": "application/json"
+ },
+ "/_roster/9ZEQdHdeY57qqa65Z5b8SmxfntDHLXWH6xMpwE6Q4F8E.json": {
+  "at": "2026-12-27T21:54:01.601184+00:00",
+  "path": "_roster/9ZEQdHdeY57qqa65Z5b8SmxfntDHLXWH6xMpwE6Q4F8E.json",
+  "sha256": "1ac51e79e87df1cc8ccf5947d0de582c099a57e46401e0bdf356776968e7408b",
+  "size": 131,
+  "source": "https://solanatestnetminer.tech/api/board?page=1&find=9ZEQdHdeY57qqa65Z5b8SmxfntDHLXWH6xMpwE6Q4F8E",
+  "type": "application/json"
+ },
+ "/_roster/Eq1azW3c4k3bwcXsCdXk3dFDdvCehKfyha9UgoKdWyRN.json": {
+  "at": "2026-12-27T21:54:01.584277+00:00",
+  "path": "_roster/Eq1azW3c4k3bwcXsCdXk3dFDdvCehKfyha9UgoKdWyRN.json",
+  "sha256": "9a2d2b9601143c53de1e582486fd9258fe5d67a48a3b6eb65137c55e18b0b88c",
+  "size": 131,
+  "source": "https://solanatestnetminer.tech/api/board?page=1&find=Eq1azW3c4k3bwcXsCdXk3dFDdvCehKfyha9UgoKdWyRN",
+  "type": "application/json"
+ },
+ "/analytics": {
+  "at": "2026-12-27T21:44:10.068237+00:00",
+  "path": "analytics/index.html",
+  "sha256": "6fb091946c623c636a8cc259095d98cba956addc6b7a50a4be6203a87bde3707",
+  "size": 218968,
+  "source": "https://solanatestnetminer.tech/analytics",
+  "type": "text/html; charset=utf-8"
+ },
+ "/api/analytics": {
+  "at": "2026-12-27T21:51:43.418563+00:00",
+  "path": "_data/api/analytics-273ebcfb2f.json",
+  "sha256": "273ebcfb2fc69b36c43d0f696b7fa8d330adb3705698f7ce8507b0f8055efc96",
+  "size": 15195,
+  "source": "https://solanatestnetminer.tech/api/analytics",
+  "type": "application/json"
+ },
+ "/api/board?page=1": {
+  "at": "2026-12-27T21:52:53.656159+00:00",
+  "path": "_data/api/board-page-1-8a4e367ff9.json",
+  "sha256": "8a4e367ff91cb2ba65bf8c40d694dff72f7da6c3a84331c4fc70369f4213f254",
+  "size": 799,
+  "source": "https://solanatestnetminer.tech/api/board?page=1",
+  "type": "application/json"
+ },
+ "/api/board?page=10": {
+  "at": "2026-12-27T21:52:55.707396+00:00",
+  "path": "_data/api/board-page-10-d8a89c241e.json",
+  "sha256": "d8a89c241e6262a283ff9513efbe560850b350f0c4427b90e3f267da4b89425b",
+  "size": 794,
+  "source": "https://solanatestnetminer.tech/api/board?page=10",
+  "type": "application/json"
+ },
+ "/api/board?page=11": {
+  "at": "2026-12-27T21:52:55.769722+00:00",
+  "path": "_data/api/board-page-11-ba010549d7.json",
+  "sha256": "ba010549d75edceeba8eccaeda948fe1ea2e133e6ae3468c8e5c928bee026db1",
+  "size": 802,
+  "source": "https://solanatestnetminer.tech/api/board?page=11",
+  "type": "application/json"
+ },
+ "/api/board?page=12": {
+  "at": "2026-12-27T21:52:56.710887+00:00",
+  "path": "_data/api/board-page-12-dad8bcb61e.json",
+  "sha256": "dad8bcb61e04f5b3667add8e661df150698a39a0187c1f89e7bf85f0b79c4308",
+  "size": 801,
+  "source": "https://solanatestnetminer.tech/api/board?page=12",
+  "type": "application/json"
+ },
+ "/api/board?page=13": {
+  "at": "2026-12-27T21:52:56.681151+00:00",
+  "path": "_data/api/board-page-13-d21b70708c.json",
+  "sha256": "d21b70708c09b30e296af82c64fa5f32d200c9242bdf85b56f1dbe41b444c162",
+  "size": 787,
+  "source": "https://solanatestnetminer.tech/api/board?page=13",
+  "type": "application/json"
+ },
+ "/api/board?page=14": {
+  "at": "2026-12-27T21:52:56.736837+00:00",
+  "path": "_data/api/board-page-14-c40df5a0f7.json",
+  "sha256": "c40df5a0f7391cc201b4db4ef8a87ccaa55ed9b7584e7b1e55cd168852953d76",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=14",
+  "type": "application/json"
+ },
+ "/api/board?page=15": {
+  "at": "2026-12-27T21:52:56.773393+00:00",
+  "path": "_data/api/board-page-15-8dcda40beb.json",
+  "sha256": "8dcda40beb2f4be895640e1c31b544665cc3425f2d4d435255b52135b7fd7717",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=15",
+  "type": "application/json"
+ },
+ "/api/board?page=16": {
+  "at": "2026-12-27T21:52:56.769473+00:00",
+  "path": "_data/api/board-page-16-c049bc3c20.json",
+  "sha256": "c049bc3c2093f3fef8685694e77e3e2a63d9224e5c2e6a78b3bd780df4b5f551",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=16",
+  "type": "application/json"
+ },
+ "/api/board?page=17": {
+  "at": "2026-12-27T21:52:57.653318+00:00",
+  "path": "_data/api/board-page-17-2640e7dcc6.json",
+  "sha256": "2640e7dcc68688283507e7b2053d54c2b351857edf8aa2bf815964fb2e04658d",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=17",
+  "type": "application/json"
+ },
+ "/api/board?page=18": {
+  "at": "2026-12-27T21:52:57.682715+00:00",
+  "path": "_data/api/board-page-18-238df06047.json",
+  "sha256": "238df060479b95dc17030bf0f675cf4b861c526685fdf9a0745e4a267676dde8",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=18",
+  "type": "application/json"
+ },
+ "/api/board?page=19": {
+  "at": "2026-12-27T21:52:57.717228+00:00",
+  "path": "_data/api/board-page-19-cd42545f1b.json",
+  "sha256": "cd42545f1b5e243d6eece118d07760b0ea22679ca98506e8577101fcb42b3ba2",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=19",
+  "type": "application/json"
+ },
+ "/api/board?page=2": {
+  "at": "2026-12-27T21:52:54.716498+00:00",
+  "path": "_data/api/board-page-2-eddf8c7369.json",
+  "sha256": "eddf8c7369fe908f4a2c53486f82ebcedaaf1e0274094cc19ceac77a37fb71de",
+  "size": 807,
+  "source": "https://solanatestnetminer.tech/api/board?page=2",
+  "type": "application/json"
+ },
+ "/api/board?page=20": {
+  "at": "2026-12-27T21:52:58.082293+00:00",
+  "path": "_data/api/board-page-20-fe1e8e7fff.json",
+  "sha256": "fe1e8e7fff662f0dde1f51d0dc894978f17155e907f1c5207ab09b552f903fc6",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=20",
+  "type": "application/json"
+ },
+ "/api/board?page=21": {
+  "at": "2026-12-27T21:52:57.734175+00:00",
+  "path": "_data/api/board-page-21-103bc4281d.json",
+  "sha256": "103bc4281dfab96074230e01dc680be8efddce530462c7998d112884ca7cacd7",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=21",
+  "type": "application/json"
+ },
+ "/api/board?page=22": {
+  "at": "2026-12-27T21:52:58.618114+00:00",
+  "path": "_data/api/board-page-22-fbfe88c8f1.json",
+  "sha256": "fbfe88c8f18b7577e73d195ae1290e6b84582fcd1d85f70f029676978c2b2ba8",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=22",
+  "type": "application/json"
+ },
+ "/api/board?page=23": {
+  "at": "2026-12-27T21:52:58.606437+00:00",
+  "path": "_data/api/board-page-23-0c54c845f9.json",
+  "sha256": "0c54c845f94c1b89a61ceca221f9868af6b1da0036fdc45245279bcd851f349a",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=23",
+  "type": "application/json"
+ },
+ "/api/board?page=24": {
+  "at": "2026-12-27T21:52:58.803787+00:00",
+  "path": "_data/api/board-page-24-f0d1008e38.json",
+  "sha256": "f0d1008e3885aede2e6a589b063275e209d619564d17e19f32f8f2edaffd6625",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=24",
+  "type": "application/json"
+ },
+ "/api/board?page=25": {
+  "at": "2026-12-27T21:52:58.796095+00:00",
+  "path": "_data/api/board-page-25-173b9d5b2b.json",
+  "sha256": "173b9d5b2b83c58c89395ff5c0d0c97fa30618d39730ce8e8f00d6c880cdc83c",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=25",
+  "type": "application/json"
+ },
+ "/api/board?page=26": {
+  "at": "2026-12-27T21:52:59.041150+00:00",
+  "path": "_data/api/board-page-26-e7dc5bbced.json",
+  "sha256": "e7dc5bbcedc45b5125b089f6145c667e37af94925b760d0c7fe724bdf62c968f",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=26",
+  "type": "application/json"
+ },
+ "/api/board?page=27": {
+  "at": "2026-12-27T21:52:59.538888+00:00",
+  "path": "_data/api/board-page-27-e8b395d7dc.json",
+  "sha256": "e8b395d7dc58b17b92232d3bdc4f393efcef6edf8ce4a5bd09b5cdc9c26885e0",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=27",
+  "type": "application/json"
+ },
+ "/api/board?page=28": {
+  "at": "2026-12-27T21:52:59.553186+00:00",
+  "path": "_data/api/board-page-28-c341e2826d.json",
+  "sha256": "c341e2826da7374185bd0bb2626464503b8320ae57d1e5f63a153992f9388de1",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=28",
+  "type": "application/json"
+ },
+ "/api/board?page=29": {
+  "at": "2026-12-27T21:52:59.734183+00:00",
+  "path": "_data/api/board-page-29-b923a27c77.json",
+  "sha256": "b923a27c7748459db247b4155a41e37686bbbbbf27480725dfcbfbd825f09b18",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=29",
+  "type": "application/json"
+ },
+ "/api/board?page=3": {
+  "at": "2026-12-27T21:52:54.726418+00:00",
+  "path": "_data/api/board-page-3-b1368e1b29.json",
+  "sha256": "b1368e1b2956ee1b16d72a71912588e9f032f74da505dcf86786b3f227f4f249",
+  "size": 792,
+  "source": "https://solanatestnetminer.tech/api/board?page=3",
+  "type": "application/json"
+ },
+ "/api/board?page=30": {
+  "at": "2026-12-27T21:52:59.780978+00:00",
+  "path": "_data/api/board-page-30-1080ca1927.json",
+  "sha256": "1080ca1927bc689bb4f0b9d0c109fd4482ff003285bed76bd8d61d2d307bdcc1",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=30",
+  "type": "application/json"
+ },
+ "/api/board?page=31": {
+  "at": "2026-12-27T21:52:59.982259+00:00",
+  "path": "_data/api/board-page-31-d3a28aa203.json",
+  "sha256": "d3a28aa2037f4f79eeadd92ee8603481e39b5915399b615bf9527bfb87f69067",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=31",
+  "type": "application/json"
+ },
+ "/api/board?page=32": {
+  "at": "2026-12-27T21:53:00.603056+00:00",
+  "path": "_data/api/board-page-32-aeb4543c84.json",
+  "sha256": "aeb4543c846d173e02e44a03f2e629e9fad5e1ceb78e85de78ffb1a0ae046684",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=32",
+  "type": "application/json"
+ },
+ "/api/board?page=33": {
+  "at": "2026-12-27T21:53:00.582313+00:00",
+  "path": "_data/api/board-page-33-573f55d6a3.json",
+  "sha256": "573f55d6a3e3f3635fe8e8dda4efbf4bd1eafd719a73ab906dead8efac979937",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=33",
+  "type": "application/json"
+ },
+ "/api/board?page=34": {
+  "at": "2026-12-27T21:53:00.712527+00:00",
+  "path": "_data/api/board-page-34-8d9dd54c17.json",
+  "sha256": "8d9dd54c179a51d9e64d1b9a4f6d7e5d30d5437e71bc402ca5b614b6dbed6332",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=34",
+  "type": "application/json"
+ },
+ "/api/board?page=35": {
+  "at": "2026-12-27T21:53:00.751457+00:00",
+  "path": "_data/api/board-page-35-18a624ceba.json",
+  "sha256": "18a624cebaca741c8694d94dc2983f16114ee189b8ec21333b7176effc8aad7d",
+  "size": 781,
+  "source": "https://solanatestnetminer.tech/api/board?page=35",
+  "type": "application/json"
+ },
+ "/api/board?page=36": {
+  "at": "2026-12-27T21:53:01.091863+00:00",
+  "path": "_data/api/board-page-36-0e74e528b1.json",
+  "sha256": "0e74e528b17c02bd5404c5ecf9acb8279c6238010294cb4b3a85e3e48d16b289",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=36",
+  "type": "application/json"
+ },
+ "/api/board?page=37": {
+  "at": "2026-12-27T21:53:01.542608+00:00",
+  "path": "_data/api/board-page-37-d6b632dd2d.json",
+  "sha256": "d6b632dd2d0f7a7338380c4482646aae8060da1271d776cfd5a7c879913cb113",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=37",
+  "type": "application/json"
+ },
+ "/api/board?page=38": {
+  "at": "2026-12-27T21:53:01.578889+00:00",
+  "path": "_data/api/board-page-38-153e783752.json",
+  "sha256": "153e78375226504cc65dc6388579dd1904a43be6d80f463ddf7acb2c7c3e8bb1",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=38",
+  "type": "application/json"
+ },
+ "/api/board?page=39": {
+  "at": "2026-12-27T21:53:01.692338+00:00",
+  "path": "_data/api/board-page-39-b9ce13da16.json",
+  "sha256": "b9ce13da16ecfe8c1c922971e5edbdae2c39f2efcd79c96d707a27a52c4543f6",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=39",
+  "type": "application/json"
+ },
+ "/api/board?page=4": {
+  "at": "2026-12-27T21:52:54.693849+00:00",
+  "path": "_data/api/board-page-4-d5a9bd7665.json",
+  "sha256": "d5a9bd7665f72d13d178d3be500dd08e3449e7bb8b68d9a85daf6c96df11a751",
+  "size": 791,
+  "source": "https://solanatestnetminer.tech/api/board?page=4",
+  "type": "application/json"
+ },
+ "/api/board?page=40": {
+  "at": "2026-12-27T21:53:01.738894+00:00",
+  "path": "_data/api/board-page-40-e0f7ff3b4d.json",
+  "sha256": "e0f7ff3b4dbaccb1a36e33a7752a9718170be9112117c882ad20091dfa332fb7",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=40",
+  "type": "application/json"
+ },
+ "/api/board?page=41": {
+  "at": "2026-12-27T21:53:02.048197+00:00",
+  "path": "_data/api/board-page-41-d8dc8896bb.json",
+  "sha256": "d8dc8896bb7ff1e9ee4ac4471a4adfa1dfd112f7dfc264246ced5774019f761e",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=41",
+  "type": "application/json"
+ },
+ "/api/board?page=42": {
+  "at": "2026-12-27T21:53:02.624776+00:00",
+  "path": "_data/api/board-page-42-ca8bb76187.json",
+  "sha256": "ca8bb76187a29acab17509278a981a27467cba9ac88b2d36d641e5c3a62d878b",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=42",
+  "type": "application/json"
+ },
+ "/api/board?page=43": {
+  "at": "2026-12-27T21:53:02.593805+00:00",
+  "path": "_data/api/board-page-43-7affd5a679.json",
+  "sha256": "7affd5a6793102f056b225f93b0f57f10bc53b912e801078c9657e8cd57af6a8",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=43",
+  "type": "application/json"
+ },
+ "/api/board?page=44": {
+  "at": "2026-12-27T21:53:02.677798+00:00",
+  "path": "_data/api/board-page-44-9c938878e7.json",
+  "sha256": "9c938878e72cb005d11867e1df75e46abf9818b8dd122661cc5dcbdca2f15978",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=44",
+  "type": "application/json"
+ },
+ "/api/board?page=45": {
+  "at": "2026-12-27T21:53:02.667753+00:00",
+  "path": "_data/api/board-page-45-ce416b8741.json",
+  "sha256": "ce416b8741722035baec86ec7b2000ccd73f6c46c103d513178a6a0acf57f3ef",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=45",
+  "type": "application/json"
+ },
+ "/api/board?page=46": {
+  "at": "2026-12-27T21:53:02.986697+00:00",
+  "path": "_data/api/board-page-46-806f65ac59.json",
+  "sha256": "806f65ac59057d09f873f51fd7a623c49c0cf99df123acbe835383c0d2fe1d22",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=46",
+  "type": "application/json"
+ },
+ "/api/board?page=47": {
+  "at": "2026-12-27T21:53:03.775186+00:00",
+  "path": "_data/api/board-page-47-0782f23180.json",
+  "sha256": "0782f23180c4d01e1d0ebaa8847c5e5cfab7875ab230e8f3205fa0e96e7e144a",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=47",
+  "type": "application/json"
+ },
+ "/api/board?page=48": {
+  "at": "2026-12-27T21:53:03.782528+00:00",
+  "path": "_data/api/board-page-48-d3dd8ca6b0.json",
+  "sha256": "d3dd8ca6b0ff640dde4905329145130114486221c82a1e00709b856bfc5aa393",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=48",
+  "type": "application/json"
+ },
+ "/api/board?page=49": {
+  "at": "2026-12-27T21:53:03.778868+00:00",
+  "path": "_data/api/board-page-49-431cfe6671.json",
+  "sha256": "431cfe667183a0cb813810dfefb9cc851f5130f456347b6ae39f11269ce34da3",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=49",
+  "type": "application/json"
+ },
+ "/api/board?page=5": {
+  "at": "2026-12-27T21:52:54.753081+00:00",
+  "path": "_data/api/board-page-5-65230d69cb.json",
+  "sha256": "65230d69cb975b46dc6951a9ff615ea869e1360b6569aefc4f6ed94ed6cb9682",
+  "size": 790,
+  "source": "https://solanatestnetminer.tech/api/board?page=5",
+  "type": "application/json"
+ },
+ "/api/board?page=50": {
+  "at": "2026-12-27T21:53:03.783307+00:00",
+  "path": "_data/api/board-page-50-43b1cf4115.json",
+  "sha256": "43b1cf4115dda22ab6555f7a338be4c1f1449b27a14e63d8fdaa1f8e658b38c1",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=50",
+  "type": "application/json"
+ },
+ "/api/board?page=51": {
+  "at": "2026-12-27T21:53:03.946165+00:00",
+  "path": "_data/api/board-page-51-bffde81204.json",
+  "sha256": "bffde8120451b21bb26d87ffdfbc4d0e5cc9ffd0f8cfea8d5606e9721b450122",
+  "size": 782,
+  "source": "https://solanatestnetminer.tech/api/board?page=51",
+  "type": "application/json"
+ },
+ "/api/board?page=52": {
+  "at": "2026-12-27T21:53:04.803455+00:00",
+  "path": "_data/api/board-page-52-ff5f05e52c.json",
+  "sha256": "ff5f05e52c565ab3e16f2774604b453f56bf6afc2e35f0092ba9218930930022",
+  "size": 783,
+  "source": "https://solanatestnetminer.tech/api/board?page=52",
+  "type": "application/json"
+ },
+ "/api/board?page=53": {
+  "at": "2026-12-27T21:53:04.789912+00:00",
+  "path": "_data/api/board-page-53-f46347e3fa.json",
+  "sha256": "f46347e3faeb177b48d5c7585c53f1b7277757da8bcffada7cf5fd92e2ce433c",
+  "size": 780,
+  "source": "https://solanatestnetminer.tech/api/board?page=53",
+  "type": "application/json"
+ },
+ "/api/board?page=54": {
+  "at": "2026-12-27T21:53:04.777566+00:00",
+  "path": "_data/api/board-page-54-0333a44dc5.json",
+  "sha256": "0333a44dc5a42cfac540986185c5e5c707e768f4800875ecee8a09ac8ae567fa",
+  "size": 772,
+  "source": "https://solanatestnetminer.tech/api/board?page=54",
+  "type": "application/json"
+ },
+ "/api/board?page=55": {
+  "at": "2026-12-27T21:53:04.793349+00:00",
+  "path": "_data/api/board-page-55-6d148b0fbc.json",
+  "sha256": "6d148b0fbc032fe263874400a1448a9773ffa5a46ea2862feab0d1c66abc4ddd",
+  "size": 772,
+  "source": "https://solanatestnetminer.tech/api/board?page=55",
+  "type": "application/json"
+ },
+ "/api/board?page=56": {
+  "at": "2026-12-27T21:53:04.869133+00:00",
+  "path": "_data/api/board-page-56-100630bc27.json",
+  "sha256": "100630bc27ee535c3b8b325152284336df2453dbfe0a0b88243f9738ebcb046d",
+  "size": 773,
+  "source": "https://solanatestnetminer.tech/api/board?page=56",
+  "type": "application/json"
+ },
+ "/api/board?page=57": {
+  "at": "2026-12-27T21:53:05.836996+00:00",
+  "path": "_data/api/board-page-57-24d5ad56cd.json",
+  "sha256": "24d5ad56cd3cd575c7a427c0a938f313b54b87bd4194b9dc558eccb10a5f49dc",
+  "size": 773,
+  "source": "https://solanatestnetminer.tech/api/board?page=57",
+  "type": "application/json"
+ },
+ "/api/board?page=58": {
+  "at": "2026-12-27T21:53:05.894453+00:00",
+  "path": "_data/api/board-page-58-c177a1fcf1.json",
+  "sha256": "c177a1fcf1ea61e21f712549094e9d1717dd19bda264455e3135ca9ea1802cfe",
+  "size": 773,
+  "source": "https://solanatestnetminer.tech/api/board?page=58",
+  "type": "application/json"
+ },
+ "/api/board?page=59": {
+  "at": "2026-12-27T21:53:05.877568+00:00",
+  "path": "_data/api/board-page-59-dc5b531c23.json",
+  "sha256": "dc5b531c23694d2488e129f3e5f4a83f8b6c599301740d7551bcdc58517f8368",
+  "size": 772,
+  "source": "https://solanatestnetminer.tech/api/board?page=59",
+  "type": "application/json"
+ },
+ "/api/board?page=6": {
+  "at": "2026-12-27T21:52:54.716756+00:00",
+  "path": "_data/api/board-page-6-ea9897c4aa.json",
+  "sha256": "ea9897c4aaf8ed911f553e500d2ea6d8aaf3b977ff8afc687afbe7e3400792e3",
+  "size": 791,
+  "source": "https://solanatestnetminer.tech/api/board?page=6",
+  "type": "application/json"
+ },
+ "/api/board?page=60": {
+  "at": "2026-12-27T21:53:05.875712+00:00",
+  "path": "_data/api/board-page-60-b03c711275.json",
+  "sha256": "b03c711275874c85e0d77690e41492e8fa8457e44c8ef9124ef74f29188ab203",
+  "size": 762,
+  "source": "https://solanatestnetminer.tech/api/board?page=60",
+  "type": "application/json"
+ },
+ "/api/board?page=61": {
+  "at": "2026-12-27T21:53:05.907675+00:00",
+  "path": "_data/api/board-page-61-be4d15571f.json",
+  "sha256": "be4d15571fc148812b7396935e282da82ff1e880192804aed45e1ddff2caeb16",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=61",
+  "type": "application/json"
+ },
+ "/api/board?page=62": {
+  "at": "2026-12-27T21:53:06.833094+00:00",
+  "path": "_data/api/board-page-62-50a776eead.json",
+  "sha256": "50a776eead9e3516cd10d20799d37f430fd7feb28cd0ba93cafca9f32b9d5e8b",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=62",
+  "type": "application/json"
+ },
+ "/api/board?page=63": {
+  "at": "2026-12-27T21:53:06.863104+00:00",
+  "path": "_data/api/board-page-63-e1429a007e.json",
+  "sha256": "e1429a007ea15ebd4544ec18d216e59a0db7de0d81e6acffbca7877140343d5b",
+  "size": 762,
+  "source": "https://solanatestnetminer.tech/api/board?page=63",
+  "type": "application/json"
+ },
+ "/api/board?page=64": {
+  "at": "2026-12-27T21:53:06.890682+00:00",
+  "path": "_data/api/board-page-64-9f39885b76.json",
+  "sha256": "9f39885b7626a31bea627c6529d4c0f5663d78f60543bc8d9921416f45ade260",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=64",
+  "type": "application/json"
+ },
+ "/api/board?page=65": {
+  "at": "2026-12-27T21:53:06.871863+00:00",
+  "path": "_data/api/board-page-65-97eadd9166.json",
+  "sha256": "97eadd91661b97d140aed1b66b77875108eed6e5bb10c0fdb778f0ef60778de2",
+  "size": 761,
+  "source": "https://solanatestnetminer.tech/api/board?page=65",
+  "type": "application/json"
+ },
+ "/api/board?page=66": {
+  "at": "2026-12-27T21:53:06.911700+00:00",
+  "path": "_data/api/board-page-66-1108a530cd.json",
+  "sha256": "1108a530cdcfa90c18d26ab12040699dddddb5f2b5f33df4d1e337fb8fda1303",
+  "size": 762,
+  "source": "https://solanatestnetminer.tech/api/board?page=66",
+  "type": "application/json"
+ },
+ "/api/board?page=67": {
+  "at": "2026-12-27T21:53:07.872576+00:00",
+  "path": "_data/api/board-page-67-075963e8c9.json",
+  "sha256": "075963e8c92b02b6547d20e01e0571160ade847e258e6c634caee530d16c14e0",
+  "size": 762,
+  "source": "https://solanatestnetminer.tech/api/board?page=67",
+  "type": "application/json"
+ },
+ "/api/board?page=68": {
+  "at": "2026-12-27T21:53:07.912423+00:00",
+  "path": "_data/api/board-page-68-03a61ccd52.json",
+  "sha256": "03a61ccd52351fe23d913c434964a126c85498563a9d8d6ab70a551f1b3145e7",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=68",
+  "type": "application/json"
+ },
+ "/api/board?page=69": {
+  "at": "2026-12-27T21:53:07.887954+00:00",
+  "path": "_data/api/board-page-69-b992fb819d.json",
+  "sha256": "b992fb819dd3684ff94023b4731f70bf412d931323430dfa34ce1c9cd2eb112a",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=69",
+  "type": "application/json"
+ },
+ "/api/board?page=7": {
+  "at": "2026-12-27T21:52:55.724328+00:00",
+  "path": "_data/api/board-page-7-54c72e35a4.json",
+  "sha256": "54c72e35a4791e2ecc7683b067f11185a07ff87b5e26bf6f3ff2a596b5daae54",
+  "size": 792,
+  "source": "https://solanatestnetminer.tech/api/board?page=7",
+  "type": "application/json"
+ },
+ "/api/board?page=70": {
+  "at": "2026-12-27T21:53:07.886152+00:00",
+  "path": "_data/api/board-page-70-a75f7d76b8.json",
+  "sha256": "a75f7d76b8dab6fd52e676e531edb989fe3d554cae3adbccf86a83bb24399c62",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=70",
+  "type": "application/json"
+ },
+ "/api/board?page=71": {
+  "at": "2026-12-27T21:53:07.928715+00:00",
+  "path": "_data/api/board-page-71-954e06397b.json",
+  "sha256": "954e06397b86cdb123acc0f6fa3533f6e99d1453810264516c69ac66f633f3d5",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=71",
+  "type": "application/json"
+ },
+ "/api/board?page=72": {
+  "at": "2026-12-27T21:53:08.827779+00:00",
+  "path": "_data/api/board-page-72-58d5a202c5.json",
+  "sha256": "58d5a202c5ed2756aea41cabd5e7eb9569bdd0d77fd7fc6af4205b9baafaead0",
+  "size": 763,
+  "source": "https://solanatestnetminer.tech/api/board?page=72",
+  "type": "application/json"
+ },
+ "/api/board?page=73": {
+  "at": "2026-12-27T21:53:08.835559+00:00",
+  "path": "_data/api/board-page-73-729d0ed577.json",
+  "sha256": "729d0ed577900c9bdf678e121c2ba8f1cf64117c296ae0ec0a99daa4ccc20367",
+  "size": 762,
+  "source": "https://solanatestnetminer.tech/api/board?page=73",
+  "type": "application/json"
+ },
+ "/api/board?page=74": {
+  "at": "2026-12-27T21:53:08.814833+00:00",
+  "path": "_data/api/board-page-74-e8635e19e3.json",
+  "sha256": "e8635e19e3c462256b1406db69c3551cb3b65d4cb45c0427fe67076f589a9dd5",
+  "size": 682,
+  "source": "https://solanatestnetminer.tech/api/board?page=74",
+  "type": "application/json"
+ },
+ "/api/board?page=8": {
+  "at": "2026-12-27T21:52:55.692580+00:00",
+  "path": "_data/api/board-page-8-eca8d264ef.json",
+  "sha256": "eca8d264ef6c7aa290e79067a27df851bb045969193e0d4023f76caeec555735",
+  "size": 790,
+  "source": "https://solanatestnetminer.tech/api/board?page=8",
+  "type": "application/json"
+ },
+ "/api/board?page=9": {
+  "at": "2026-12-27T21:52:55.757894+00:00",
+  "path": "_data/api/board-page-9-91d7c63afd.json",
+  "sha256": "91d7c63afdd90f89d6b685e0c30b9959f671ec2dc986e33c410cd5cf8b6816ad",
+  "size": 792,
+  "source": "https://solanatestnetminer.tech/api/board?page=9",
+  "type": "application/json"
+ },
+ "/api/claims?page=1": {
+  "at": "2026-12-27T21:51:44.353404+00:00",
+  "path": "_data/api/claims-page-1-f0b8a4f251.json",
+  "sha256": "f0b8a4f251fa8aff64726db85e551c6d4f6a9d97b55e9536667857d51c847f4a",
+  "size": 1667,
+  "source": "https://solanatestnetminer.tech/api/claims?page=1",
+  "type": "application/json"
+ },
+ "/api/claims?page=10": {
+  "at": "2026-12-27T21:51:55.709212+00:00",
+  "path": "_data/api/claims-page-10.json",
+  "sha256": "acc383bd1fe667d7ad2bcead7e9999a2abf1cfeb43574aff980a46ff88072e1d",
+  "size": 1662,
+  "source": "https://solanatestnetminer.tech/api/claims?page=10",
+  "type": "application/json"
+ },
+ "/api/claims?page=11": {
+  "at": "2026-12-27T21:51:56.611140+00:00",
+  "path": "_data/api/claims-page-11.json",
+  "sha256": "1985fb2096b754b52316de2fc1b15076e35d0245dd4ac5e18f992b4db85d88f7",
+  "size": 1656,
+  "source": "https://solanatestnetminer.tech/api/claims?page=11",
+  "type": "application/json"
+ },
+ "/api/claims?page=12": {
+  "at": "2026-12-27T21:51:57.677925+00:00",
+  "path": "_data/api/claims-page-12.json",
+  "sha256": "9833ce65888bf4491b1d4c5043e3b1ac72b0654006d89e7ffec64210d391331b",
+  "size": 1660,
+  "source": "https://solanatestnetminer.tech/api/claims?page=12",
+  "type": "application/json"
+ },
+ "/api/claims?page=13": {
+  "at": "2026-12-27T21:51:58.652213+00:00",
+  "path": "_data/api/claims-page-13.json",
+  "sha256": "78913e4029ef3ac169c4ad8b50c864640c396e6ba32292aeb15f1474d5fe106b",
+  "size": 1663,
+  "source": "https://solanatestnetminer.tech/api/claims?page=13",
+  "type": "application/json"
+ },
+ "/api/claims?page=14": {
+  "at": "2026-12-27T21:51:59.621929+00:00",
+  "path": "_data/api/claims-page-14.json",
+  "sha256": "56d7697ba127c2bd2d7468f51c5ae3d95bc20e889127422757cbdbedcb8f43f0",
+  "size": 1663,
+  "source": "https://solanatestnetminer.tech/api/claims?page=14",
+  "type": "application/json"
+ },
+ "/api/claims?page=15": {
+  "at": "2026-12-27T21:52:00.591152+00:00",
+  "path": "_data/api/claims-page-15.json",
+  "sha256": "5789f41422029033df67c9ab1b9bba8367d17dde17e74249d99282a640d657d3",
+  "size": 1660,
+  "source": "https://solanatestnetminer.tech/api/claims?page=15",
+  "type": "application/json"
+ },
+ "/api/claims?page=16": {
+  "at": "2026-12-27T21:52:01.518187+00:00",
+  "path": "_data/api/claims-page-16.json",
+  "sha256": "8cc18dd442e8fcabe5910f9e28f01e9663f97f0ac2b5d267ea7ba760cadb5fe0",
+  "size": 1659,
+  "source": "https://solanatestnetminer.tech/api/claims?page=16",
+  "type": "application/json"
+ },
+ "/api/claims?page=17": {
+  "at": "2026-12-27T21:52:02.477006+00:00",
+  "path": "_data/api/claims-page-17.json",
+  "sha256": "c43ad307e58561c1adafe652d5c60aec5e371344785d56d4f39cdb62c8e0ba05",
+  "size": 1660,
+  "source": "https://solanatestnetminer.tech/api/claims?page=17",
+  "type": "application/json"
+ },
+ "/api/claims?page=18": {
+  "at": "2026-12-27T21:52:03.440807+00:00",
+  "path": "_data/api/claims-page-18.json",
+  "sha256": "6f7928e7ff534ab3b8f9c170df84ef0186749af152a6c62c60d851d7d3cb2b38",
+  "size": 1659,
+  "source": "https://solanatestnetminer.tech/api/claims?page=18",
+  "type": "application/json"
+ },
+ "/api/claims?page=19": {
+  "at": "2026-12-27T21:52:04.395818+00:00",
+  "path": "_data/api/claims-page-19.json",
+  "sha256": "cce3fadbb74d1ca394bd19a7a94f983b0d7a15bc24d9b5d2dcbdd7a9bab4d608",
+  "size": 1658,
+  "source": "https://solanatestnetminer.tech/api/claims?page=19",
+  "type": "application/json"
+ },
+ "/api/claims?page=2": {
+  "at": "2026-12-27T21:51:48.128241+00:00",
+  "path": "_data/api/claims-page-2-55444c88ea.json",
+  "sha256": "55444c88ea57aa71f11d5441decd79fdc85ba00f87279305695888fac4a7188d",
+  "size": 1669,
+  "source": "https://solanatestnetminer.tech/api/claims?page=2",
+  "type": "application/json"
+ },
+ "/api/claims?page=20": {
+  "at": "2026-12-27T21:52:05.380201+00:00",
+  "path": "_data/api/claims-page-20.json",
+  "sha256": "205bcbdde081e0dd5f5afe8ec0ca567539949432eda4ef535ca8f9b6a5da5c04",
+  "size": 1661,
+  "source": "https://solanatestnetminer.tech/api/claims?page=20",
+  "type": "application/json"
+ },
+ "/api/claims?page=21": {
+  "at": "2026-12-27T21:52:06.325810+00:00",
+  "path": "_data/api/claims-page-21.json",
+  "sha256": "bbf00dcebfb71026aa49b474db9a8b197898370639aedaef4668a764293ba872",
+  "size": 1663,
+  "source": "https://solanatestnetminer.tech/api/claims?page=21",
+  "type": "application/json"
+ },
+ "/api/claims?page=22": {
+  "at": "2026-12-27T21:52:07.271161+00:00",
+  "path": "_data/api/claims-page-22.json",
+  "sha256": "2677a23ebd8c238369590c5bbdda02c996b1610884597ce91555a14d7159a313",
+  "size": 1661,
+  "source": "https://solanatestnetminer.tech/api/claims?page=22",
+  "type": "application/json"
+ },
+ "/api/claims?page=23": {
+  "at": "2026-12-27T21:52:08.233552+00:00",
+  "path": "_data/api/claims-page-23.json",
+  "sha256": "4ae679b10fd2f92e4b83fcb121b293fff991354874b3b5a073d7a51d851c386b",
+  "size": 1664,
+  "source": "https://solanatestnetminer.tech/api/claims?page=23",
+  "type": "application/json"
+ },
+ "/api/claims?page=24": {
+  "at": "2026-12-27T21:52:09.187217+00:00",
+  "path": "_data/api/claims-page-24.json",
+  "sha256": "12a619787f1a0ebbdfe08b4cd800db61abe244313b2d0a4af130ae75100ef642",
+  "size": 1663,
+  "source": "https://solanatestnetminer.tech/api/claims?page=24",
+  "type": "application/json"
+ },
+ "/api/claims?page=25": {
+  "at": "2026-12-27T21:52:10.173149+00:00",
+  "path": "_data/api/claims-page-25.json",
+  "sha256": "186f42c7357f73a202a773ac3f92bd043698efa29b5936f2eba5c072c386d72e",
+  "size": 1660,
+  "source": "https://solanatestnetminer.tech/api/claims?page=25",
+  "type": "application/json"
+ },
+ "/api/claims?page=26": {
+  "at": "2026-12-27T21:52:11.139098+00:00",
+  "path": "_data/api/claims-page-26.json",
+  "sha256": "456d24a1414218796e5de70fe87abf55e26730177d0ce18ba581fdf2f6ef59e9",
+  "size": 1663,
+  "source": "https://solanatestnetminer.tech/api/claims?page=26",
+  "type": "application/json"
+ },
+ "/api/claims?page=27": {
+  "at": "2026-12-27T21:52:12.076107+00:00",
+  "path": "_data/api/claims-page-27.json",
+  "sha256": "6858e805c66c4e83ca2455c7d8690231eb60b309c5b2479d84ea4def6e7a2ba3",
+  "size": 1660,
+  "source": "https://solanatestnetminer.tech/api/claims?page=27",
+  "type": "application/json"
+ },
+ "/api/claims?page=28": {
+  "at": "2026-12-27T21:52:13.112476+00:00",
+  "path": "_data/api/claims-page-28.json",
+  "sha256": "375164889c640fb6727d41134293cbe07117866b6bc250baa8892c95361dc3d1",
+  "size": 1661,
+  "source": "https://solanatestnetminer.tech/api/claims?page=28",
+  "type": "application/json"
+ },
+ "/api/claims?page=29": {
+  "at": "2026-12-27T21:52:14.068733+00:00",
+  "path": "_data/api/claims-page-29.json",
+  "sha256": "f44caa344f29af48a0147408dccfe07082337a07ac0357d6b402b1b30d31c9a9",
+  "size": 1661,
+  "source": "https://solanatestnetminer.tech/api/claims?page=29",
+  "type": "application/json"
+ },
+ "/api/claims?page=3": {
+  "at": "2026-12-27T21:51:49.073111+00:00",
+  "path": "_data/api/claims-page-3-6103b47d91.json",
+  "sha256": "6103b47d91858d72c47ef7c9c337848a4ada4b8db3ce4313e25824008fbe2772",
+  "size": 1672,
+  "source": "https://solanatestnetminer.tech/api/claims?page=3",
+  "type": "application/json"
+ },
+ "/api/claims?page=30": {
+  "at": "2026-12-27T21:52:15.070047+00:00",
+  "path": "_data/api/claims-page-30.json",
+  "sha256": "44a21c891552ff5fafc3410baf80f13883439d214830e9c4b388a810b76ea58f",
+  "size": 1670,
+  "source": "https://solanatestnetminer.tech/api/claims?page=30",
+  "type": "application/json"
+ },
+ "/api/claims?page=31": {
+  "at": "2026-12-27T21:52:16.009994+00:00",
+  "path": "_data/api/claims-page-31.json",
+  "sha256": "e3760f06fbe91c8e2e732c972c48d3baadbcbbbaf78ef7297f6ddf52fc614dae",
+  "size": 1667,
+  "source": "https://solanatestnetminer.tech/api/claims?page=31",
+  "type": "application/json"
+ },
+ "/api/claims?page=32": {
+  "at": "2026-12-27T21:52:16.957366+00:00",
+  "path": "_data/api/claims-page-32.json",
+  "sha256": "4873627b72dc3f88cad3a2f9a4ff483d016bf27606b06f7e9bc015a65ff5463e",
+  "size": 1021,
+  "source": "https://solanatestnetminer.tech/api/claims?page=32",
+  "type": "application/json"
+ },
+ "/api/claims?page=4": {
+  "at": "2026-12-27T21:51:49.991868+00:00",
+  "path": "_data/api/claims-page-4-ea4d39b4ba.json",
+  "sha256": "ea4d39b4ba475f5b13891a2f00772857abee59016b471e2775720315aa05fbfc",
+  "size": 1672,
+  "source": "https://solanatestnetminer.tech/api/claims?page=4",
+  "type": "application/json"
+ },
+ "/api/claims?page=5": {
+  "at": "2026-12-27T21:51:50.967065+00:00",
+  "path": "_data/api/claims-page-5.json",
+  "sha256": "345010b3676507579a5b2c81b0ef6140e454f86b46adece5cebd79171eaa8407",
+  "size": 1670,
+  "source": "https://solanatestnetminer.tech/api/claims?page=5",
+  "type": "application/json"
+ },
+ "/api/claims?page=6": {
+  "at": "2026-12-27T21:51:51.958032+00:00",
+  "path": "_data/api/claims-page-6.json",
+  "sha256": "631ce143ec35bebed54d77c787d502fe0fa11719ea401e60dcec83fa9c64311a",
+  "size": 1667,
+  "source": "https://solanatestnetminer.tech/api/claims?page=6",
+  "type": "application/json"
+ },
+ "/api/claims?page=7": {
+  "at": "2026-12-27T21:51:52.906721+00:00",
+  "path": "_data/api/claims-page-7.json",
+  "sha256": "8d8c0160da1b703925521b00e6c9a2e5a0e3bde241aa2a27b7d54a08473691f4",
+  "size": 1664,
+  "source": "https://solanatestnetminer.tech/api/claims?page=7",
+  "type": "application/json"
+ },
+ "/api/claims?page=8": {
+  "at": "2026-12-27T21:51:53.842049+00:00",
+  "path": "_data/api/claims-page-8.json",
+  "sha256": "bedf31bdc2afed822631012345ec465c5e901fc6acef3b42bf6d7bf70fa14ab6",
+  "size": 1666,
+  "source": "https://solanatestnetminer.tech/api/claims?page=8",
+  "type": "application/json"
+ },
+ "/api/claims?page=9": {
+  "at": "2026-12-27T21:51:54.747777+00:00",
+  "path": "_data/api/claims-page-9.json",
+  "sha256": "d8af6f7ce316f932a5e26db46e0131ab67b108e64e48323ec875e4b275be9045",
+  "size": 1665,
+  "source": "https://solanatestnetminer.tech/api/claims?page=9",
+  "type": "application/json"
+ },
+ "/api/market": {
+  "at": "2026-12-27T21:51:43.622994+00:00",
+  "path": "_data/api/market-616138b9bc.json",
+  "sha256": "616138b9bc28a8bc1a95e0e5e6a696f2893ff432cd2d8a85826e63324f5a2749",
+  "size": 1119,
+  "source": "https://solanatestnetminer.tech/api/market",
+  "type": "application/json"
+ },
+ "/api/mint/quote": {
+  "at": "2026-12-27T21:46:24.988591+00:00",
+  "path": "_data/api/mint/quote.json",
+  "sha256": "54825f82f68f54e09f97a6853d1ef103e5f22c644f3623033009926f2c613fca",
+  "size": 75,
+  "source": "https://solanatestnetminer.tech/api/mint/quote",
+  "type": "application/json"
+ },
+ "/api/net": {
+  "at": "2026-12-27T21:51:43.378385+00:00",
+  "path": "_data/api/net-0b5daba657.json",
+  "sha256": "0b5daba657df4723aa23fcbd214487d24f266121855afbb0fdfbeb824069f317",
+  "size": 5044,
+  "source": "https://solanatestnetminer.tech/api/net",
+  "type": "application/json"
+ },
+ "/api/proofs?after=0": {
+  "at": "2026-12-27T21:51:43.441134+00:00",
+  "path": "_data/api/proofs-after-0-76ab60f208.json",
+  "sha256": "76ab60f208b86a7038190793a57574db665872f7f16f224f12be31db6944a7f2",
+  "size": 8358,
+  "source": "https://solanatestnetminer.tech/api/proofs?after=0",
+  "type": "application/json"
+ },
+ "/api/state": {
+  "at": "2026-12-27T21:51:42.714522+00:00",
+  "path": "_data/api/state-beb12bc978.json",
+  "sha256": "beb12bc9789287d2f1d2a141e8819c94afad48e9d4c58b8be20d8f591f842640",
+  "size": 3041,
+  "source": "https://solanatestnetminer.tech/api/state",
+  "type": "application/json"
+ },
+ "/archivo.woff2": {
+  "at": "2026-12-27T21:43:56.779357+00:00",
+  "path": "archivo.woff2",
+  "sha256": "6c58bb2f5c83b7401539d55ea88328eaf37f6cbe0d29286424c0458e6dc3a581",
+  "size": 92600,
+  "source": "https://solanatestnetminer.tech/archivo.woff2",
+  "type": "font/woff2"
+ },
+ "/block.js": {
+  "at": "2026-12-27T21:45:25.636982+00:00",
+  "path": "block.js",
+  "sha256": "ff19317af8fbe320fd74fc9a69f126383b61b2776fa01bd4ce08937185710f33",
+  "size": 3769,
+  "source": "https://solanatestnetminer.tech/block.js",
+  "type": "text/javascript"
+ },
+ "/burn": {
+  "at": "2026-12-27T21:44:09.017267+00:00",
+  "path": "burn/index.html",
+  "sha256": "6fb091946c623c636a8cc259095d98cba956addc6b7a50a4be6203a87bde3707",
+  "size": 218968,
+  "source": "https://solanatestnetminer.tech/burn",
+  "type": "text/html; charset=utf-8"
+ },
+ "/gpu.js": {
+  "at": "2026-12-27T21:44:06.759026+00:00",
+  "path": "gpu.js",
+  "sha256": "c995a2d061b8f54f178bc91a44ffaf77fef21da055200206881976896d257222",
+  "size": 6075,
+  "source": "https://solanatestnetminer.tech/gpu.js",
+  "type": "text/javascript"
+ },
+ "/hasher.wasm": {
+  "at": "2026-12-27T21:44:07.757989+00:00",
+  "path": "hasher.wasm",
+  "sha256": "fa0f1b43e786c4c5afde3a98e524810c5fc9a76c2e8980e78a3ac2a00612a624",
+  "size": 31070,
+  "source": "https://solanatestnetminer.tech/hasher.wasm",
+  "type": "application/wasm"
+ },
+ "/how": {
+  "at": "2026-12-27T21:44:10.267707+00:00",
+  "path": "how/index.html",
+  "sha256": "6fb091946c623c636a8cc259095d98cba956addc6b7a50a4be6203a87bde3707",
+  "size": 218968,
+  "source": "https://solanatestnetminer.tech/how",
+  "type": "text/html; charset=utf-8"
+ },
+ "/icon.svg": {
+  "at": "2026-12-27T21:43:56.360590+00:00",
+  "path": "icon.svg",
+  "sha256": "1d8c0101784a6c8def31aedd1b029fda94002c71384f0258a9ad7fa9050bc9fa",
+  "size": 1475,
+  "source": "https://solanatestnetminer.tech/icon.svg",
+  "type": "image/svg+xml"
+ },
+ "/layout.js": {
+  "at": "2026-12-27T21:46:24.133077+00:00",
+  "path": "layout.js",
+  "sha256": "402934deacd333434c29ca2d4391f5c648f381b079a9000f9b5f9203c19f148e",
+  "size": 2115,
+  "source": "https://solanatestnetminer.tech/layout.js",
+  "type": "text/javascript"
+ },
+ "/lights.js": {
+  "at": "2026-12-27T21:45:25.661242+00:00",
+  "path": "lights.js",
+  "sha256": "6fc049f79ad42e364a3a56b21122f5409fb1a7885b1c21c12797389ef121a652",
+  "size": 437,
+  "source": "https://solanatestnetminer.tech/lights.js",
+  "type": "text/javascript"
+ },
+ "/logo.svg": {
+  "at": "2026-12-27T21:43:56.654800+00:00",
+  "path": "logo.svg",
+  "sha256": "2140734ec07e00f18031deb5155b2603c96376ab2089b27721201f3c42af0712",
+  "size": 8431,
+  "source": "https://solanatestnetminer.tech/logo.svg",
+  "type": "image/svg+xml"
+ },
+ "/market": {
+  "at": "2026-12-27T21:44:08.859477+00:00",
+  "path": "market/index.html",
+  "sha256": "6fb091946c623c636a8cc259095d98cba956addc6b7a50a4be6203a87bde3707",
+  "size": 218968,
+  "source": "https://solanatestnetminer.tech/market",
+  "type": "text/html; charset=utf-8"
+ },
+ "/miner.js": {
+  "at": "2026-12-27T21:45:25.653130+00:00",
+  "path": "miner.js",
+  "sha256": "f1801fafc7fa14d6b80b1046ddf0b59b3c1145f59d5d9d6a31144929500bba4a",
+  "size": 7521,
+  "source": "https://solanatestnetminer.tech/miner.js",
+  "type": "text/javascript"
+ },
+ "/miner.mjs": {
+  "at": "2026-12-27T21:44:07.183953+00:00",
+  "path": "miner.mjs",
+  "sha256": "62e1d779fd49c9fd8cf7ad0fc79c202a39e3a6638e0168c002f7047c19967562",
+  "size": 74770,
+  "source": "https://solanatestnetminer.tech/miner.mjs",
+  "type": "text/javascript"
+ },
+ "/nft/1.json": {
+  "at": "2026-12-27T21:44:09.981381+00:00",
+  "path": "nft/1.json",
+  "sha256": "cb7c1397f5e4103931f97ba13c55de382934634a9592853de428eba22c1fece4",
+  "size": 3463,
+  "source": "https://solanatestnetminer.tech/nft/1.json",
+  "type": "application/json"
+ },
+ "/nft/1.png": {
+  "at": "2026-12-27T21:45:26.294761+00:00",
+  "path": "nft/1.png",
+  "sha256": "9adb69d0cb7af73c5063f11a3d62b83bc1e0712d71186f6aed7685538286a3f6",
+  "size": 2560,
+  "source": "https://solanatestnetminer.tech/nft/1.png",
+  "type": "image/png"
+ },
+ "/nft/1.svg": {
+  "at": "2026-12-27T21:44:10.587397+00:00",
+  "path": "nft/1.svg",
+  "sha256": "2a26c915f2ef8f58abf95b3147f4b2d5558a06cdca784d228242e9cf50ccbd73",
+  "size": 3701,
+  "source": "https://solanatestnetminer.tech/nft/1.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/10.json": {
+  "at": "2026-12-27T21:44:13.918130+00:00",
+  "path": "nft/10.json",
+  "sha256": "d5a4495194f8a9518fc87998502414a1b6002e054855f42a64fef76f23d1754e",
+  "size": 1826,
+  "source": "https://solanatestnetminer.tech/nft/10.json",
+  "type": "application/json"
+ },
+ "/nft/10.png": {
+  "at": "2026-12-27T21:45:26.327045+00:00",
+  "path": "nft/10.png",
+  "sha256": "68b09c656d5094c35f62ce78892577d4e3cf019f07dae476b280b02630cc3c59",
+  "size": 2539,
+  "source": "https://solanatestnetminer.tech/nft/10.png",
+  "type": "image/png"
+ },
+ "/nft/10.svg": {
+  "at": "2026-12-27T21:44:13.908829+00:00",
+  "path": "nft/10.svg",
+  "sha256": "e7709f3fbfccf6b761760c67ac4078ec213319b42f4bafda23c85ecd82dcfa3d",
+  "size": 3606,
+  "source": "https://solanatestnetminer.tech/nft/10.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/11.json": {
+  "at": "2026-12-27T21:44:14.042119+00:00",
+  "path": "nft/11.json",
+  "sha256": "2dd938b4d28a0f41db48967df824745d3a3724f6ca7d84e07edd00819c105eb2",
+  "size": 1870,
+  "source": "https://solanatestnetminer.tech/nft/11.json",
+  "type": "application/json"
+ },
+ "/nft/11.png": {
+  "at": "2026-12-27T21:45:28.349780+00:00",
+  "path": "nft/11.png",
+  "sha256": "f26aaec8490f7705a1c8f590962f885d90a5c42e38dbde142e72ba2a611486cc",
+  "size": 2807,
+  "source": "https://solanatestnetminer.tech/nft/11.png",
+  "type": "image/png"
+ },
+ "/nft/11.svg": {
+  "at": "2026-12-27T21:44:14.471628+00:00",
+  "path": "nft/11.svg",
+  "sha256": "15421bd703f9158ab12877729acb0217188684a506c22142f45e81db21b24ba5",
+  "size": 6652,
+  "source": "https://solanatestnetminer.tech/nft/11.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/12.json": {
+  "at": "2026-12-27T21:44:14.877474+00:00",
+  "path": "nft/12.json",
+  "sha256": "8d95437656e3eee0c22cbda0363c4542965177475b1f4f76b4734b66ee1b8770",
+  "size": 1830,
+  "source": "https://solanatestnetminer.tech/nft/12.json",
+  "type": "application/json"
+ },
+ "/nft/12.png": {
+  "at": "2026-12-27T21:45:28.839000+00:00",
+  "path": "nft/12.png",
+  "sha256": "d25a756166b6aabf4ef631b4bc23a56420cc9575b25c4115176ab1560ec42b0a",
+  "size": 2794,
+  "source": "https://solanatestnetminer.tech/nft/12.png",
+  "type": "image/png"
+ },
+ "/nft/12.svg": {
+  "at": "2026-12-27T21:44:14.882645+00:00",
+  "path": "nft/12.svg",
+  "sha256": "bf0eee7e89d3c7d90bdb42dc84d96bfcd8f37cc9c8cb07092c26e3f323057a13",
+  "size": 6171,
+  "source": "https://solanatestnetminer.tech/nft/12.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/13.json": {
+  "at": "2026-12-27T21:44:14.887030+00:00",
+  "path": "nft/13.json",
+  "sha256": "42f385cde31c27e76f486239146de263aaf28d3ef4b1fb518f82eff21de8c5b6",
+  "size": 1834,
+  "source": "https://solanatestnetminer.tech/nft/13.json",
+  "type": "application/json"
+ },
+ "/nft/13.png": {
+  "at": "2026-12-27T21:45:26.684343+00:00",
+  "path": "nft/13.png",
+  "sha256": "67815a3fcdc01939020ce076ce0bfd9a5837ea82f68c39ed3bae0df8576944f0",
+  "size": 2527,
+  "source": "https://solanatestnetminer.tech/nft/13.png",
+  "type": "image/png"
+ },
+ "/nft/13.svg": {
+  "at": "2026-12-27T21:44:15.034595+00:00",
+  "path": "nft/13.svg",
+  "sha256": "dd78940df0ef2b690917e2b1988daa2e9bf53dbeaa9566a0c801c0094a26f19f",
+  "size": 3565,
+  "source": "https://solanatestnetminer.tech/nft/13.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/14.json": {
+  "at": "2026-12-27T21:44:15.465750+00:00",
+  "path": "nft/14.json",
+  "sha256": "f6a1c7647402ba4ad862f09b01f76d29dc9c56419006b0de9ccd2904dcc145a5",
+  "size": 1830,
+  "source": "https://solanatestnetminer.tech/nft/14.json",
+  "type": "application/json"
+ },
+ "/nft/14.png": {
+  "at": "2026-12-27T21:45:28.078160+00:00",
+  "path": "nft/14.png",
+  "sha256": "af1abcf9100634987dc049ff9d54eca3ba2c29d38dee4998d87ffca071a668b1",
+  "size": 2545,
+  "source": "https://solanatestnetminer.tech/nft/14.png",
+  "type": "image/png"
+ },
+ "/nft/14.svg": {
+  "at": "2026-12-27T21:44:15.887499+00:00",
+  "path": "nft/14.svg",
+  "sha256": "03d57db6a8228707846d5f221c06319c5326e8d2124f79bf1e896b2b9942bf2e",
+  "size": 3648,
+  "source": "https://solanatestnetminer.tech/nft/14.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/15.json": {
+  "at": "2026-12-27T21:44:15.875729+00:00",
+  "path": "nft/15.json",
+  "sha256": "1886acb5872921eec5889affedf9299f3652fd9d5fa2880c05944d1c2c851eec",
+  "size": 1869,
+  "source": "https://solanatestnetminer.tech/nft/15.json",
+  "type": "application/json"
+ },
+ "/nft/15.png": {
+  "at": "2026-12-27T21:45:28.087821+00:00",
+  "path": "nft/15.png",
+  "sha256": "e4c6c5b087d0750bacd91108db33c2c48caa98b751c63d1772e87d79e87196b8",
+  "size": 2762,
+  "source": "https://solanatestnetminer.tech/nft/15.png",
+  "type": "image/png"
+ },
+ "/nft/15.svg": {
+  "at": "2026-12-27T21:44:15.869036+00:00",
+  "path": "nft/15.svg",
+  "sha256": "dae376736253fff3e2809f52966a914c6611d9b595cbd3f72f53a66b264911ec",
+  "size": 6313,
+  "source": "https://solanatestnetminer.tech/nft/15.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/16.json": {
+  "at": "2026-12-27T21:44:15.970827+00:00",
+  "path": "nft/16.json",
+  "sha256": "b113e16130f2f0e53693eb886dc4639ff3458d33de78e0fc46bcdac17caa3a0d",
+  "size": 1836,
+  "source": "https://solanatestnetminer.tech/nft/16.json",
+  "type": "application/json"
+ },
+ "/nft/16.png": {
+  "at": "2026-12-27T21:45:28.099732+00:00",
+  "path": "nft/16.png",
+  "sha256": "5f654f13ba5d8e9cf01805c64085bdb672a65a5aed83561e5693e847f57406a8",
+  "size": 2542,
+  "source": "https://solanatestnetminer.tech/nft/16.png",
+  "type": "image/png"
+ },
+ "/nft/16.svg": {
+  "at": "2026-12-27T21:44:16.410425+00:00",
+  "path": "nft/16.svg",
+  "sha256": "38f3f7c5589434a4ce6df7da3356f8c0d358aee3b11b54ceddaf1d4421c51403",
+  "size": 3689,
+  "source": "https://solanatestnetminer.tech/nft/16.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/17.json": {
+  "at": "2026-12-27T21:44:16.899780+00:00",
+  "path": "nft/17.json",
+  "sha256": "153ae30d2473ce76c044a7c1bcb09a978a57dca1a3baa0a2a25925177014aa0c",
+  "size": 1874,
+  "source": "https://solanatestnetminer.tech/nft/17.json",
+  "type": "application/json"
+ },
+ "/nft/17.png": {
+  "at": "2026-12-27T21:45:29.145955+00:00",
+  "path": "nft/17.png",
+  "sha256": "490545eff8c271213e085f28837b9d47c6de3f6d81344b1cfa78af8102fd3df7",
+  "size": 2757,
+  "source": "https://solanatestnetminer.tech/nft/17.png",
+  "type": "image/png"
+ },
+ "/nft/17.svg": {
+  "at": "2026-12-27T21:44:16.887416+00:00",
+  "path": "nft/17.svg",
+  "sha256": "d7769c0becc97bc3c919a203e837f7cda9a95544e3889c70ae788171da97b207",
+  "size": 6230,
+  "source": "https://solanatestnetminer.tech/nft/17.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/18.json": {
+  "at": "2026-12-27T21:44:16.869360+00:00",
+  "path": "nft/18.json",
+  "sha256": "91b0f0335c1c5c4ce79a7ff318e82d2f69376ed72c886d6af2aedefccfa39752",
+  "size": 1831,
+  "source": "https://solanatestnetminer.tech/nft/18.json",
+  "type": "application/json"
+ },
+ "/nft/18.png": {
+  "at": "2026-12-27T21:45:29.128210+00:00",
+  "path": "nft/18.png",
+  "sha256": "002cfc2f67b6c294c48e4dee503b173a676f15f0ccc8f8202a12bc08e1ca2586",
+  "size": 2527,
+  "source": "https://solanatestnetminer.tech/nft/18.png",
+  "type": "image/png"
+ },
+ "/nft/18.svg": {
+  "at": "2026-12-27T21:44:16.912927+00:00",
+  "path": "nft/18.svg",
+  "sha256": "6b69b82c595d1eb80cca94c28ff21e6ccc1dc3090c16316cca9ac2f13a9fd82c",
+  "size": 3578,
+  "source": "https://solanatestnetminer.tech/nft/18.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/19.json": {
+  "at": "2026-12-27T21:44:17.355426+00:00",
+  "path": "nft/19.json",
+  "sha256": "5a0c1eacbbb83de9990a9566bc1d637734549cc57df8894fb16c4e60b163c709",
+  "size": 1829,
+  "source": "https://solanatestnetminer.tech/nft/19.json",
+  "type": "application/json"
+ },
+ "/nft/19.png": {
+  "at": "2026-12-27T21:45:29.141651+00:00",
+  "path": "nft/19.png",
+  "sha256": "3a7373327a0694fb8893d7d8937e3afb3d80678f6b42028b527600179eeb2e99",
+  "size": 2503,
+  "source": "https://solanatestnetminer.tech/nft/19.png",
+  "type": "image/png"
+ },
+ "/nft/19.svg": {
+  "at": "2026-12-27T21:44:17.868749+00:00",
+  "path": "nft/19.svg",
+  "sha256": "d325efc0c58b35c27e939912102a1cc638f4044831b196d0bb7b0a467a487d63",
+  "size": 3397,
+  "source": "https://solanatestnetminer.tech/nft/19.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/2.json": {
+  "at": "2026-12-27T21:44:10.966555+00:00",
+  "path": "nft/2.json",
+  "sha256": "8c413a4bc0bd4a2413d342a3e83bee1062f76f66b1314e8dc2eb8113e54f2233",
+  "size": 3464,
+  "source": "https://solanatestnetminer.tech/nft/2.json",
+  "type": "application/json"
+ },
+ "/nft/2.png": {
+  "at": "2026-12-27T21:45:29.290091+00:00",
+  "path": "nft/2.png",
+  "sha256": "223b0ce610ea49051f0c494cda2ec4e896617cbbaa5727a0f2d9b494c5333bb4",
+  "size": 2533,
+  "source": "https://solanatestnetminer.tech/nft/2.png",
+  "type": "image/png"
+ },
+ "/nft/2.svg": {
+  "at": "2026-12-27T21:44:11.015640+00:00",
+  "path": "nft/2.svg",
+  "sha256": "b68c09da319e85a4e0522b4e86ec6f7a10896f7e803d0371283e03d7a40a26e8",
+  "size": 3550,
+  "source": "https://solanatestnetminer.tech/nft/2.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/20.json": {
+  "at": "2026-12-27T21:44:17.933156+00:00",
+  "path": "nft/20.json",
+  "sha256": "89b55b5b276fcd55dfd5f70d5c2d044e03c958d4f2db8e6ada7f2367ab4e7a42",
+  "size": 1832,
+  "source": "https://solanatestnetminer.tech/nft/20.json",
+  "type": "application/json"
+ },
+ "/nft/20.png": {
+  "at": "2026-12-27T21:45:29.984198+00:00",
+  "path": "nft/20.png",
+  "sha256": "0e5d1a9cfd57c1b6ecc5b8b7dd435d797af15c9e6f35ed9f9cb50230b2c8f702",
+  "size": 2480,
+  "source": "https://solanatestnetminer.tech/nft/20.png",
+  "type": "image/png"
+ },
+ "/nft/20.svg": {
+  "at": "2026-12-27T21:44:17.912381+00:00",
+  "path": "nft/20.svg",
+  "sha256": "ccd78be75f322c0539a58985c1fcfa6dcefc3908fe9ecbcddbbdcca2f9939d91",
+  "size": 3232,
+  "source": "https://solanatestnetminer.tech/nft/20.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/21.json": {
+  "at": "2026-12-27T21:44:17.877564+00:00",
+  "path": "nft/21.json",
+  "sha256": "c9bc6cb20dba0c1c7de14d9238e486aa910e27aa2b2e33e2b7057c7f8cc983e7",
+  "size": 1870,
+  "source": "https://solanatestnetminer.tech/nft/21.json",
+  "type": "application/json"
+ },
+ "/nft/21.png": {
+  "at": "2026-12-27T21:45:30.126759+00:00",
+  "path": "nft/21.png",
+  "sha256": "ad9ce7a0d40538570dc06109718db4af4895fa091ff41a0edfd60068f1333ea1",
+  "size": 2757,
+  "source": "https://solanatestnetminer.tech/nft/21.png",
+  "type": "image/png"
+ },
+ "/nft/21.svg": {
+  "at": "2026-12-27T21:44:18.296928+00:00",
+  "path": "nft/21.svg",
+  "sha256": "9d82da52e839f383404f806c0584fe990717ab369142ff29df5ad8bb5bb6e36d",
+  "size": 6227,
+  "source": "https://solanatestnetminer.tech/nft/21.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/22.json": {
+  "at": "2026-12-27T21:44:20.487676+00:00",
+  "path": "nft/22.json",
+  "sha256": "b1c545a1ccd975ad947723471d9f35911d37b5a693735ca2c598136cb99be6f2",
+  "size": 1830,
+  "source": "https://solanatestnetminer.tech/nft/22.json",
+  "type": "application/json"
+ },
+ "/nft/22.png": {
+  "at": "2026-12-27T21:45:30.116121+00:00",
+  "path": "nft/22.png",
+  "sha256": "503427a77459be41724433754d3cb324d18cad05916e28adf747b5b3e8a5453f",
+  "size": 2512,
+  "source": "https://solanatestnetminer.tech/nft/22.png",
+  "type": "image/png"
+ },
+ "/nft/22.svg": {
+  "at": "2026-12-27T21:44:20.443403+00:00",
+  "path": "nft/22.svg",
+  "sha256": "9b117ea6ce24733a628b38f578cb0c43b730f35f10e4dbb922d5142cfe69e7e0",
+  "size": 3383,
+  "source": "https://solanatestnetminer.tech/nft/22.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/23.json": {
+  "at": "2026-12-27T21:44:19.714796+00:00",
+  "path": "nft/23.json",
+  "sha256": "2753000cb7e3335548396e01674235d9d4e3ddb55cfff60a9c93af83f33d814d",
+  "size": 1870,
+  "source": "https://solanatestnetminer.tech/nft/23.json",
+  "type": "application/json"
+ },
+ "/nft/23.png": {
+  "at": "2026-12-27T21:45:30.110941+00:00",
+  "path": "nft/23.png",
+  "sha256": "135eecfe2b3c4704aa8a4ab13e91caded5e8780b0bf33237641d62bcd9831c72",
+  "size": 2763,
+  "source": "https://solanatestnetminer.tech/nft/23.png",
+  "type": "image/png"
+ },
+ "/nft/23.svg": {
+  "at": "2026-12-27T21:44:19.719021+00:00",
+  "path": "nft/23.svg",
+  "sha256": "71efdaa39088f5c0b72f3fee6426454e90a0424a81597695cec711846a85c85a",
+  "size": 6313,
+  "source": "https://solanatestnetminer.tech/nft/23.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/24.json": {
+  "at": "2026-12-27T21:44:19.886418+00:00",
+  "path": "nft/24.json",
+  "sha256": "5c9a544fcacb822aae3e90de0d0a45d80017670c320cb229fc7d42e58343905d",
+  "size": 1873,
+  "source": "https://solanatestnetminer.tech/nft/24.json",
+  "type": "application/json"
+ },
+ "/nft/24.png": {
+  "at": "2026-12-27T21:45:30.266115+00:00",
+  "path": "nft/24.png",
+  "sha256": "b531e323eb7624ee128dc3d8ed06e967e0cea9a482d8f4e8c43d25ea41b7d1db",
+  "size": 2741,
+  "source": "https://solanatestnetminer.tech/nft/24.png",
+  "type": "image/png"
+ },
+ "/nft/24.svg": {
+  "at": "2026-12-27T21:44:20.645624+00:00",
+  "path": "nft/24.svg",
+  "sha256": "acd33afaf6a5af132d315f5801cd782138cb2f8c3ad2dc299dafabae8edc2084",
+  "size": 6102,
+  "source": "https://solanatestnetminer.tech/nft/24.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/25.json": {
+  "at": "2026-12-27T21:44:20.650908+00:00",
+  "path": "nft/25.json",
+  "sha256": "b4f0fa99e9d9cbf9bccef11eab258a33759791a03238a1cb806f05cdccf00590",
+  "size": 1831,
+  "source": "https://solanatestnetminer.tech/nft/25.json",
+  "type": "application/json"
+ },
+ "/nft/25.png": {
+  "at": "2026-12-27T21:45:30.964504+00:00",
+  "path": "nft/25.png",
+  "sha256": "f0e62efdb15ef3981041cd208da20a54f774be9b29ff10771d66053b401b6ec7",
+  "size": 2453,
+  "source": "https://solanatestnetminer.tech/nft/25.png",
+  "type": "image/png"
+ },
+ "/nft/25.svg": {
+  "at": "2026-12-27T21:44:20.816465+00:00",
+  "path": "nft/25.svg",
+  "sha256": "cd10d741eee0efadd684a122e5853ae9975ca9015c756e508396ce6c553b01f5",
+  "size": 3050,
+  "source": "https://solanatestnetminer.tech/nft/25.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/26.json": {
+  "at": "2026-12-27T21:44:21.446726+00:00",
+  "path": "nft/26.json",
+  "sha256": "b903a0a1e28488a98f0dc63f781a09061f4da4fdc28b3a6d9d7a10628bc5db1a",
+  "size": 1827,
+  "source": "https://solanatestnetminer.tech/nft/26.json",
+  "type": "application/json"
+ },
+ "/nft/26.png": {
+  "at": "2026-12-27T21:45:31.068222+00:00",
+  "path": "nft/26.png",
+  "sha256": "0d3290306dbad0cdc61564c92b87eaa611bcb5d35f4c81cc64eb34a2b9ecfcc1",
+  "size": 2550,
+  "source": "https://solanatestnetminer.tech/nft/26.png",
+  "type": "image/png"
+ },
+ "/nft/26.svg": {
+  "at": "2026-12-27T21:44:21.473187+00:00",
+  "path": "nft/26.svg",
+  "sha256": "2443d30041293b0f14e2ab561db779a0ec1498aa0a41f5e2c55b9974e52e603e",
+  "size": 3696,
+  "source": "https://solanatestnetminer.tech/nft/26.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/27.json": {
+  "at": "2026-12-27T21:44:21.812485+00:00",
+  "path": "nft/27.json",
+  "sha256": "92d962e20c444c834e22317ff01e0a861a260a2bc0cb036524b6512d99350df2",
+  "size": 1872,
+  "source": "https://solanatestnetminer.tech/nft/27.json",
+  "type": "application/json"
+ },
+ "/nft/27.png": {
+  "at": "2026-12-27T21:45:31.082271+00:00",
+  "path": "nft/27.png",
+  "sha256": "1207a61b5e62fcbf7392432430f0b18cbc98c488f1c1a6e2b2c476a868cad158",
+  "size": 2757,
+  "source": "https://solanatestnetminer.tech/nft/27.png",
+  "type": "image/png"
+ },
+ "/nft/27.svg": {
+  "at": "2026-12-27T21:44:21.827729+00:00",
+  "path": "nft/27.svg",
+  "sha256": "587cfd815ecc6dd2c269482b6bada5f5b9aa047f2e4aec786e77bfd2c9088017",
+  "size": 6183,
+  "source": "https://solanatestnetminer.tech/nft/27.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/28.json": {
+  "at": "2026-12-27T21:52:19.319852+00:00",
+  "path": "nft/28.json",
+  "sha256": "f014a8dea0c1cc6f4b3c3c8343ea171e2c5bc35c8b3be98e32370337f73a94af",
+  "size": 1840,
+  "source": "https://solanatestnetminer.tech/nft/28.json",
+  "type": "application/json"
+ },
+ "/nft/28.png": {
+  "at": "2026-12-27T21:52:19.320018+00:00",
+  "path": "nft/28.png",
+  "sha256": "fe880bd71d3d89a41c83780687a0ba7865fa037b15ff484fb52d8090ac782aa1",
+  "size": 2521,
+  "source": "https://solanatestnetminer.tech/nft/28.png",
+  "type": "image/png"
+ },
+ "/nft/28.svg": {
+  "at": "2026-12-27T21:52:19.342097+00:00",
+  "path": "nft/28.svg",
+  "sha256": "7e7551d71f2cdd29af1e7ca96df23bd107915980d9b6dca6d45b9e917b304fec",
+  "size": 3494,
+  "source": "https://solanatestnetminer.tech/nft/28.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/3.json": {
+  "at": "2026-12-27T21:44:11.026789+00:00",
+  "path": "nft/3.json",
+  "sha256": "921678f73aadb142de61d697262041d7f3e189cc2dcf6d20249960ca60ee27b2",
+  "size": 3464,
+  "source": "https://solanatestnetminer.tech/nft/3.json",
+  "type": "application/json"
+ },
+ "/nft/3.png": {
+  "at": "2026-12-27T21:45:31.125048+00:00",
+  "path": "nft/3.png",
+  "sha256": "48638b824ae16b8b43c252b806e889306b8ec2680c963328528465f58959ac3d",
+  "size": 2557,
+  "source": "https://solanatestnetminer.tech/nft/3.png",
+  "type": "image/png"
+ },
+ "/nft/3.svg": {
+  "at": "2026-12-27T21:44:11.234852+00:00",
+  "path": "nft/3.svg",
+  "sha256": "e09d492e9c89dd43989759c191e9d383d74d546115e92c6278294b8fc669e59a",
+  "size": 3729,
+  "source": "https://solanatestnetminer.tech/nft/3.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/4.json": {
+  "at": "2026-12-27T21:44:11.515548+00:00",
+  "path": "nft/4.json",
+  "sha256": "d816fa3711af57abd2b3cd21efee40ec0a6e7af6228bd6edf7b74c7a36c519f6",
+  "size": 3465,
+  "source": "https://solanatestnetminer.tech/nft/4.json",
+  "type": "application/json"
+ },
+ "/nft/4.png": {
+  "at": "2026-12-27T21:45:31.230898+00:00",
+  "path": "nft/4.png",
+  "sha256": "9b8e9ba3bbbc32dc25d33c6f3fdbae89c193fd072928bf11a1b08f69c8910efa",
+  "size": 2518,
+  "source": "https://solanatestnetminer.tech/nft/4.png",
+  "type": "image/png"
+ },
+ "/nft/4.svg": {
+  "at": "2026-12-27T21:44:11.948291+00:00",
+  "path": "nft/4.svg",
+  "sha256": "b0cfda59fcb114acf25fbe57b2ed011e05428dc908c00eb74340c2486246e3a4",
+  "size": 3465,
+  "source": "https://solanatestnetminer.tech/nft/4.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/5.json": {
+  "at": "2026-12-27T21:44:11.940624+00:00",
+  "path": "nft/5.json",
+  "sha256": "efd70f097a7db58a4a0166f5ccbdbc42a5bd3230a736f7f238bf3980b368e40b",
+  "size": 1832,
+  "source": "https://solanatestnetminer.tech/nft/5.json",
+  "type": "application/json"
+ },
+ "/nft/5.png": {
+  "at": "2026-12-27T21:45:31.882995+00:00",
+  "path": "nft/5.png",
+  "sha256": "face80a3021cf8c3090e33075ef0f2c13cec9fef0563c7e612e5c92938abc942",
+  "size": 2482,
+  "source": "https://solanatestnetminer.tech/nft/5.png",
+  "type": "image/png"
+ },
+ "/nft/5.svg": {
+  "at": "2026-12-27T21:44:11.961493+00:00",
+  "path": "nft/5.svg",
+  "sha256": "ce99a917fad088519b3e389b2bd8e8ee5c82e82e04752a740fea9ba0c8e8ef75",
+  "size": 3245,
+  "source": "https://solanatestnetminer.tech/nft/5.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/6.json": {
+  "at": "2026-12-27T21:44:12.187237+00:00",
+  "path": "nft/6.json",
+  "sha256": "6bcd03f77cee9cdafd5057ec11705a6803dfd49325d7d6da936b589abff2fc83",
+  "size": 1865,
+  "source": "https://solanatestnetminer.tech/nft/6.json",
+  "type": "application/json"
+ },
+ "/nft/6.png": {
+  "at": "2026-12-27T21:45:32.004086+00:00",
+  "path": "nft/6.png",
+  "sha256": "6151eb5953aac2d422f4ffac3a6ff59316c866ca6bdede9a6feda344a2fb1327",
+  "size": 2754,
+  "source": "https://solanatestnetminer.tech/nft/6.png",
+  "type": "image/png"
+ },
+ "/nft/6.svg": {
+  "at": "2026-12-27T21:44:12.494960+00:00",
+  "path": "nft/6.svg",
+  "sha256": "6df473e7d8eb5210b8f794327ff56bea64c7c516b8b71b1829f8b5be1d825b64",
+  "size": 6172,
+  "source": "https://solanatestnetminer.tech/nft/6.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/7.json": {
+  "at": "2026-12-27T21:44:12.892132+00:00",
+  "path": "nft/7.json",
+  "sha256": "f0413b16658f59a8f0b2a75a63189e5a4ed8ab4bf46c5800e2fd6bad0be2bedc",
+  "size": 1824,
+  "source": "https://solanatestnetminer.tech/nft/7.json",
+  "type": "application/json"
+ },
+ "/nft/7.png": {
+  "at": "2026-12-27T21:45:32.089576+00:00",
+  "path": "nft/7.png",
+  "sha256": "372638177186affde27eec75a515b3b68b07e6168d16cd964a79c5ff96b7b21d",
+  "size": 2515,
+  "source": "https://solanatestnetminer.tech/nft/7.png",
+  "type": "image/png"
+ },
+ "/nft/7.svg": {
+  "at": "2026-12-27T21:44:12.887377+00:00",
+  "path": "nft/7.svg",
+  "sha256": "48775fe1df8616fb50bcb91ac33334a4bb40994f10098ee52b5a9aa434daf951",
+  "size": 3508,
+  "source": "https://solanatestnetminer.tech/nft/7.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/8.json": {
+  "at": "2026-12-27T21:44:12.891970+00:00",
+  "path": "nft/8.json",
+  "sha256": "a58998fb6a4d1c560327e1cca2b95530ad5163c51d50cd08e43230a75dd0e082",
+  "size": 1831,
+  "source": "https://solanatestnetminer.tech/nft/8.json",
+  "type": "application/json"
+ },
+ "/nft/8.png": {
+  "at": "2026-12-27T21:45:32.051917+00:00",
+  "path": "nft/8.png",
+  "sha256": "862d1ef76bff65c100d53a580fe3ae226f99617b81ceaa5ecff43d6358074ddf",
+  "size": 2529,
+  "source": "https://solanatestnetminer.tech/nft/8.png",
+  "type": "image/png"
+ },
+ "/nft/8.svg": {
+  "at": "2026-12-27T21:44:13.123442+00:00",
+  "path": "nft/8.svg",
+  "sha256": "8f770b1a6864c4d8c10485991374d8f887995eacb5daaa523ede3ed5072f17e0",
+  "size": 3550,
+  "source": "https://solanatestnetminer.tech/nft/8.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/9.json": {
+  "at": "2026-12-27T21:44:13.513347+00:00",
+  "path": "nft/9.json",
+  "sha256": "ae897aab1bb1a9e3756bffeddbcd2e91ad22415738ed358ea8c3ac61e1aad88c",
+  "size": 1868,
+  "source": "https://solanatestnetminer.tech/nft/9.json",
+  "type": "application/json"
+ },
+ "/nft/9.png": {
+  "at": "2026-12-27T21:45:32.214387+00:00",
+  "path": "nft/9.png",
+  "sha256": "d439be7bcc6a6c63c94ee27e929b3213e38308b0d58ee9fcc6b1a0870944c6de",
+  "size": 2811,
+  "source": "https://solanatestnetminer.tech/nft/9.png",
+  "type": "image/png"
+ },
+ "/nft/9.svg": {
+  "at": "2026-12-27T21:44:13.893797+00:00",
+  "path": "nft/9.svg",
+  "sha256": "496dd19b87b855b5d9599154551bec14ba5f07e8844bd321d6f22d9d4d111bd8",
+  "size": 6754,
+  "source": "https://solanatestnetminer.tech/nft/9.svg",
+  "type": "image/svg+xml"
+ },
+ "/nft/kind0.svg?v=449b2fd9": {
+  "at": "2026-12-27T21:43:57.359814+00:00",
+  "path": "nft/kind0.svg",
+  "sha256": "449b2fd9242dba717b72b44e71ce003451b2ce8e3a46716d018fb16fcad32491",
+  "size": 3799,
+  "source": "https://solanatestnetminer.tech/nft/kind0.svg?v=449b2fd9",
+  "type": "image/svg+xml"
+ },
+ "/nft/kind1.svg?v=b526b9e8": {
+  "at": "2026-12-27T21:43:57.365881+00:00",
+  "path": "nft/kind1.svg",
+  "sha256": "b526b9e82430db2205ddd30dacf3ac934d3531d5c9836fd04e03964184059d63",
+  "size": 6789,
+  "source": "https://solanatestnetminer.tech/nft/kind1.svg?v=b526b9e8",
+  "type": "image/svg+xml"
+ },
+ "/nft/kind2.svg?v=b54b79e1": {
+  "at": "2026-12-27T21:43:56.782977+00:00",
+  "path": "nft/kind2.svg",
+  "sha256": "b54b79e1fc32b5336f8da4c960792b3b69d2389fa82fafef20575e14bd40e07d",
+  "size": 6225,
+  "source": "https://solanatestnetminer.tech/nft/kind2.svg?v=b54b79e1",
+  "type": "image/svg+xml"
+ },
+ "/nft/kind3.svg?v=d7ab50b9": {
+  "at": "2026-12-27T21:43:57.759563+00:00",
+  "path": "nft/kind3.svg",
+  "sha256": "d7ab50b940e50feef98cb7927f9c31e3326631065cbf67e8a561458bd8d953ff",
+  "size": 3757,
+  "source": "https://solanatestnetminer.tech/nft/kind3.svg?v=d7ab50b9",
+  "type": "image/svg+xml"
+ },
+ "/nft/kind4.svg?v=92c21a7a": {
+  "at": "2026-12-27T21:43:57.926414+00:00",
+  "path": "nft/kind4.svg",
+  "sha256": "92c21a7ae4a6f14d3679b94b6b8163ca0cceb28fffed9d5b60d07f4f4ff61aa0",
+  "size": 3736,
+  "source": "https://solanatestnetminer.tech/nft/kind4.svg?v=92c21a7a",
+  "type": "image/svg+xml"
+ },
+ "/nft/kind5.svg?v=ee9fc741": {
+  "at": "2026-12-27T21:43:57.919703+00:00",
+  "path": "nft/kind5.svg",
+  "sha256": "ee9fc74117892e5bb14d071ff8466f57f0530120ced3e2694af96b83357d3e37",
+  "size": 6718,
+  "source": "https://solanatestnetminer.tech/nft/kind5.svg?v=ee9fc741",
+  "type": "image/svg+xml"
+ },
+ "/nft/kind6.svg?v=78f31a57": {
+  "at": "2026-12-27T21:43:58.455639+00:00",
+  "path": "nft/kind6.svg",
+  "sha256": "78f31a57c33b754e23a5663936269ab50f15a7090573c998514f6f6cbe76179e",
+  "size": 5735,
+  "source": "https://solanatestnetminer.tech/nft/kind6.svg?v=78f31a57",
+  "type": "image/svg+xml"
+ },
+ "/nft/kind7.svg?v=3ca712e5": {
+  "at": "2026-12-27T21:43:58.421995+00:00",
+  "path": "nft/kind7.svg",
+  "sha256": "3ca712e502bd230816a4583cf450790fdaa775dee8b8b604baebde9c29008948",
+  "size": 3575,
+  "source": "https://solanatestnetminer.tech/nft/kind7.svg?v=3ca712e5",
+  "type": "image/svg+xml"
+ },
+ "/nft/kind8.svg?v=970132e5": {
+  "at": "2026-12-27T21:43:58.833673+00:00",
+  "path": "nft/kind8.svg",
+  "sha256": "970132e5a664c92d2bc0ef3944eb0b17fdd4f1cdf355bf6a1b1fa92965e604e9",
+  "size": 6792,
+  "source": "https://solanatestnetminer.tech/nft/kind8.svg?v=970132e5",
+  "type": "image/svg+xml"
+ },
+ "/nfts": {
+  "at": "2026-12-27T21:44:08.531908+00:00",
+  "path": "nfts/index.html",
+  "sha256": "6fb091946c623c636a8cc259095d98cba956addc6b7a50a4be6203a87bde3707",
+  "size": 218968,
+  "source": "https://solanatestnetminer.tech/nfts",
+  "type": "text/html; charset=utf-8"
+ },
+ "/payouts": {
+  "at": "2026-12-27T21:44:09.638589+00:00",
+  "path": "payouts/index.html",
+  "sha256": "6fb091946c623c636a8cc259095d98cba956addc6b7a50a4be6203a87bde3707",
+  "size": 218968,
+  "source": "https://solanatestnetminer.tech/payouts",
+  "type": "text/html; charset=utf-8"
+ },
+ "/pow.js": {
+  "at": "2026-12-27T21:44:07.525426+00:00",
+  "path": "pow.js",
+  "sha256": "8a5333d62d6e507034eb36beaa7169669756a5c239397461d8e96a2095c53368",
+  "size": 3790,
+  "source": "https://solanatestnetminer.tech/pow.js",
+  "type": "text/javascript"
+ },
+ "/profile": {
+  "at": "2026-12-27T21:44:08.295990+00:00",
+  "path": "profile/index.html",
+  "sha256": "6fb091946c623c636a8cc259095d98cba956addc6b7a50a4be6203a87bde3707",
+  "size": 218968,
+  "source": "https://solanatestnetminer.tech/profile",
+  "type": "text/html; charset=utf-8"
+ },
+ "/public/keeper.json": {
+  "at": "2026-12-27T21:44:07.041311+00:00",
+  "path": "public/keeper.json",
+  "sha256": "edabb72b72d8a3210bf805144ce00edd3a22e048a07656701ff1480f0148205b",
+  "size": 208229,
+  "source": "https://solanatestnetminer.tech/public/keeper.json",
+  "type": "application/json"
+ },
+ "/ranking": {
+  "at": "2026-12-27T21:44:10.037556+00:00",
+  "path": "ranking/index.html",
+  "sha256": "6fb091946c623c636a8cc259095d98cba956addc6b7a50a4be6203a87bde3707",
+  "size": 218968,
+  "source": "https://solanatestnetminer.tech/ranking",
+  "type": "text/html; charset=utf-8"
+ },
+ "/share.png": {
+  "at": "2026-12-27T21:43:56.325383+00:00",
+  "path": "share.png",
+  "sha256": "e063b44ca68c08a76cd6372a336979fe370bab902bfee2ddc99d255d0d404d36",
+  "size": 31704,
+  "source": "https://solanatestnetminer.tech/share.png",
+  "type": "image/png"
+ },
+ "/wallets.js": {
+  "at": "2026-12-27T21:44:06.831144+00:00",
+  "path": "wallets.js",
+  "sha256": "362c7997e0de4ab0a30313cc323de5717ddcdbe018df67a7ad2147ab98542920",
+  "size": 2352,
+  "source": "https://solanatestnetminer.tech/wallets.js",
+  "type": "text/javascript"
+ },
+ "/web3.js": {
+  "at": "2026-12-27T21:43:59.398636+00:00",
+  "path": "web3.js",
+  "sha256": "ecfdbe556175b8e7598c7b4189c5abd5b37858671bbb115799fa2b7c0b3715f4",
+  "size": 484077,
+  "source": "https://solanatestnetminer.tech/web3.js",
+  "type": "text/javascript"
+ },
+ "/whitepaper": {
+  "at": "2026-12-27T21:44:05.320202+00:00",
+  "path": "whitepaper/index.html",
+  "sha256": "713ebd0dc4b49839fafc4a8f7774e5e4368bee5a5a07f46a72fcbb67c301b7fb",
+  "size": 81893,
+  "source": "https://solanatestnetminer.tech/whitepaper",
+  "type": "text/html; charset=utf-8"
+ },
+ "/whitepaper.pdf": {
+  "at": "2026-12-27T21:44:08.768462+00:00",
+  "path": "whitepaper.pdf",
+  "sha256": "68f7cfd685d0208a8d5dfbb94e6f59d62a3165071debf22d7e306c208026ddcc",
+  "size": 1586071,
+  "source": "https://solanatestnetminer.tech/whitepaper.pdf",
+  "type": "application/pdf"
+ },
+ "/worker.js": {
+  "at": "2026-12-27T21:44:06.571922+00:00",
+  "path": "worker.js",
+  "sha256": "08a34fbce0799340e5ca1ca7a26b91423e7cdfa3f78c115977db99afc972d2dc",
+  "size": 2546,
+  "source": "https://solanatestnetminer.tech/worker.js",
+  "type": "text/javascript"
+ }
+}
