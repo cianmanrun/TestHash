@@ -6,7 +6,7 @@ from preview import Pages,ThreadingHTTPServer
 from playwright.sync_api import sync_playwright
 server=ThreadingHTTPServer(('127.0.0.1',0),Pages)
 threading.Thread(target=server.serve_forever,daemon=True).start()
-root='https://cianmanrun.github.io/TestHash/' if '--remote' in sys.argv else 'http://127.0.0.1:%s/TestHash/'%server.server_port
+root='https://testhash.xyz/' if '--remote' in sys.argv else 'http://127.0.0.1:%s/'%server.server_port
 with sync_playwright() as pw:
  b=pw.chromium.launch(channel='chrome',headless=True)
  failures=[]

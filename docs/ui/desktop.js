@@ -11,7 +11,7 @@ by('sounds').onclick=()=>{
  on=!on;
  const e=by('sounds'),title=on?'Mute sounds':'Enable sounds';
  e.title=title;e.setAttribute('aria-label',title);e.setAttribute('aria-pressed',String(on))
- e.querySelector('use').setAttribute('href','/TestHash/ui/icons.svg#'+(on?'sound':'mute'))
+ e.querySelector('use').setAttribute('href','/ui/icons.svg#'+(on?'sound':'mute'))
 };
 document.addEventListener('click',e=>{
  if(!on||!e.target.closest('button,a')||!window.AudioContext)return;
@@ -20,7 +20,7 @@ document.addEventListener('click',e=>{
  osc.type='triangle';osc.frequency.value=530;gain.gain.value=.035;gain.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+.09)
  osc.connect(gain).connect(audio.destination);osc.start();osc.stop(audio.currentTime+.1)
 })
-function restore(){if(!desk){location.href='/TestHash/';return}panel.hidden=false;task.hidden=false;window.scrollTo(0,0);flag()}
+function restore(){if(!desk){location.href='/';return}panel.hidden=false;task.hidden=false;window.scrollTo(0,0);flag()}
 app.onclick=()=>by('console').scrollIntoView()
 task.onclick=restore
 function flag(){
@@ -36,7 +36,7 @@ if(desk){
   reset()
   const full=panel.classList.toggle('maxed'),name=full?'restore':'maximize',btn=bar.querySelector('[data-win=maximize]')
   btn.setAttribute('aria-label',full?'Restore':'Maximize');btn.title=btn.getAttribute('aria-label')
-  btn.querySelector('use').setAttribute('href','/TestHash/ui/icons.svg#'+name)
+  btn.querySelector('use').setAttribute('href','/ui/icons.svg#'+name)
  }
  bar.ondblclick=e=>{if(!e.target.closest('button'))max()}
  bar.onpointerdown=e=>{
@@ -85,7 +85,7 @@ if(by('machineGrid')){
   props.textContent='Reading parts…'
   if(!modal.open)modal.showModal()
   try{
-   const data=await fetch('/TestHash/nft/'+id+'.json').then(r=>r.json())
+   const data=await fetch('/nft/'+id+'.json').then(r=>r.json())
    if(pool[selected]!==item)return
    props.replaceChildren(...data.attributes.map(a=>{
     const line=document.createElement('div'),value=document.createElement('b')

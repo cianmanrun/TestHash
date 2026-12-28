@@ -33,7 +33,7 @@ with sync_playwright() as pw:
   route.fulfill(json={'id':1,'jsonrpc':'2.0','result':result})
  p.route('https://api.testnet.solana.com/**',rpc)
  p.on('dialog',lambda d:d.accept())
- p.goto('http://127.0.0.1:%s/TestHash/'%server.server_port)
+ p.goto('http://127.0.0.1:%s/'%server.server_port)
  assert p.locator('#benchArt').is_visible()
  assert not p.locator('#machines3D').count()
  p.click('.quick [data-address]');p.click('#choices button')

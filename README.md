@@ -1,6 +1,6 @@
 # TestHash
 
-[Desktop](https://cianmanrun.github.io/TestHash/) · [Console](https://cianmanrun.github.io/TestHash/#console) · [Protocol](https://cianmanrun.github.io/TestHash/whitepaper/) · [X](https://x.com/testhashrun)
+[Desktop](https://testhash.xyz/) · [Console](https://testhash.xyz/#console) · [Protocol](https://testhash.xyz/whitepaper/) · [X](https://x.com/testhashrun)
 
 TestHash is a personal browser computing experiment with a Solana Testnet receipt reader. There is no mainnet settlement engine, mainnet token approval, active marketplace or entitlement to rewards. TestHash does not mine SOL. Testnet may reset.
 
@@ -14,7 +14,7 @@ TestHash is a personal browser computing experiment with a Solana Testnet receip
 
 ## Code map
 
-- desktop.py, templates and build_pages.py generate ten GitHub Pages routes at /TestHash/. The current deployment source is main /docs. No runtime build service is required.
+- desktop.py, templates and build_pages.py generate ten GitHub Pages routes at /. The current deployment source is main /docs. No runtime build service is required.
 - docs/ui/room.js builds four articulated Three.js machines with WebGL2. The console renders the same TH-01 model with driven fans and a thirty-proof indicator. The desktop illustration and prerendered console robot stay usable when graphics support is missing. Reduced motion and offscreen suspension are supported.
 - docs/worker.js, docs/pow.js, docs/hasher.wasm and docs/gpu.js run the local experiment. The CLI docs/miner.mjs uses only Node built-ins, writes a local JSON file and never signs.
 - docs/protocol.js defines the Testnet endpoint, genesis check, target, Memo format, index address, decoder and points. docs/ui/network.js reads recent receipts and activity. docs/ui/console.js handles bounded runs and an explicit Testnet publication action.
@@ -30,7 +30,7 @@ Use Node 24, Python 3.11+ and Chrome. Run commands from the repository root.
     npm test
     npm start
 
-Open http://127.0.0.1:8943/TestHash/ . Browser tests use a private loopback server. The worker test is a short real CPU batch. The wallet and token fixtures cannot publish a transaction or modify public configuration.
+Open http://127.0.0.1:8943/ . Browser tests use a private loopback server. The worker test is a short real CPU batch. The wallet and token fixtures cannot publish a transaction or modify public configuration.
 
     python -m pip install playwright
     python -B test_pages.py

@@ -11,7 +11,7 @@ for(const a of all('[data-page=analytics] dd'))if(a.textContent.trim()==='–')a
 for(const a of all('[data-page=analytics] .curve'))if(!a.children.length)a.textContent='No records available.'
 text('yFuel','Testnet');text('yHelped',INDEX);text('yProgram',PROGRAM)
 text('claimGo','Review proposed rules');$('claimGo').removeAttribute('data-address')
-$('claimGo').onclick=()=>location.assign('/TestHash/whitepaper/#money')
+$('claimGo').onclick=()=>location.assign('/whitepaper/#money')
 text('many','0 listings');text('noLots','No marketplace contract is active. Explore the catalog below.');show('noLots',true)
 text('noOwn','No TestHash machines issued.');show('noOwn',true);show('toMarket',true)
 text('mintNote','Planned mint · pricing preview only');text('mintGo','Minting inactive')
@@ -20,7 +20,7 @@ for(const id of ['payTokens','paySol'])$(id).onclick=()=>{
  text('payNote',id==='payTokens'?'Proposed cost per mint: 50,000 tokens.':'Proposed SOL route: buy the 50,000 tokens first. Live quotes require a verified market.')
 }
 $('payTokens').click()
-show('get',true);$('get').onclick=()=>location.assign('/TestHash/whitepaper/#burning')
+show('get',true);$('get').onclick=()=>location.assign('/whitepaper/#burning')
 $('burnForm').onsubmit=e=>{
  e.preventDefault();const input=$('amount').value.trim(),n=Number(input.replaceAll(',',''))
  text('burnStatus',/^(?:\d+|\d{1,3}(?:,\d{3})+)$/.test(input)&&Number.isSafeInteger(n)&&n>0?fmt(n**.75)+' weight units · proposal only. No tokens moved.':'Use a positive whole number of tokens.')
@@ -54,7 +54,7 @@ $('file').onchange=async()=>{
 }
 function bench(id){
  return new Promise(resolve=>{
-  const w=new Worker('/TestHash/worker.js',{type:'module'})
+  const w=new Worker('/worker.js',{type:'module'})
   const finish=v=>{clearTimeout(timer);w.terminate();resolve(v)}
   const timer=setTimeout(()=>finish(0),6000)
   w.onmessage=({data})=>{if(data.ready)w.postMessage({bench:id});if(data.bench)finish(data.rate)}

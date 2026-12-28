@@ -1,17 +1,13 @@
 import sys,threading
 from pathlib import Path
-from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
+from preview import Pages,ThreadingHTTPServer
 from playwright.sync_api import sync_playwright
-class Pages(SimpleHTTPRequestHandler):
- def translate_path(self,path):
-  return super().translate_path('/docs/'+path[len('/TestHash/'):]) if path.startswith('/TestHash/') else 'unavailable'
- def log_message(self,*args):pass
 if '--remote' in sys.argv:
- root='https://cianmanrun.github.io/TestHash/'
+ root='https://testhash.xyz/'
 else:
  server=ThreadingHTTPServer(('127.0.0.1',0),Pages)
  threading.Thread(target=server.serve_forever,daemon=True).start()
- root='http://127.0.0.1:%s/TestHash/'%server.server_port
+ root='http://127.0.0.1:%s/'%server.server_port
 with sync_playwright() as pw:
  b=pw.chromium.launch(channel='chrome',headless=True)
  failures=set()

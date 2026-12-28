@@ -12,8 +12,8 @@ with sync_playwright() as pw:
  errors=[]
  p.on('pageerror',lambda e:errors.append(str(e)))
  p.on('console',lambda msg:errors.append(msg.text[:160]) if msg.type=='error' else None)
- root='http://127.0.0.1:%s/TestHash/'%server.server_port
- if '--remote' in sys.argv:root='https://cianmanrun.github.io/TestHash/'
+ root='http://127.0.0.1:%s/'%server.server_port
+ if '--remote' in sys.argv:root='https://testhash.xyz/'
  p.add_init_script("Object.defineProperty(navigator,'clipboard',{value:{writeText:async s=>window.copied=s,readText:async()=>window.copied}})")
  p.goto(root)
  p.wait_for_selector('html[data-token-revision]',timeout=9000)

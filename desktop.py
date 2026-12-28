@@ -1,7 +1,7 @@
 """Desktop presentation for the TestHash workstation."""
 import html, json, re
 from pathlib import Path
-base='/TestHash/'
+base='/'
 names={'/':'Mining console','/profile':'Profile','/nfts':'Mining machines','/market':'Market','/burn':'Burn','/payouts':'Payouts','/ranking':'Ranking','/analytics':'Analytics','/how':'How it works','/whitepaper':'White paper'}
 icons=['computer','wallet','desk-1','folder','play','case','trophy','graph','guide','file']
 def icon(name,size=20):
