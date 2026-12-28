@@ -35,7 +35,7 @@ function render(config){
 
 const source='https://api.github.com/repos/cianmanrun/TestHash/contents/token.json?ref=token-config'
 const topic='https://ntfy.sh/th-cfg-cianmanrun-81a79a358344427ea1a0790f6f03e385'
-let stream,lastHint=0,rerun=false,queued
+let stream,lastHint=0,rerun=false,queued,lastDirect=0
 const key='TestHash.ca.v1'
 function cached(){
  try{
@@ -51,6 +51,7 @@ async function read(fast=false){
  running=true
  const controller=AbortSignal.timeout(6000)
  try{
+  if(fast)lastDirect=Date.now()
   const url=fast?source+'&t='+Date.now():endpoint
   const headers=fast?{Accept:'application/vnd.github.raw+json'}:{}
   const r=await fetch(url,{headers,credentials:'omit',cache:'no-store',signal:controller})
@@ -65,7 +66,7 @@ async function read(fast=false){
  finally{
   running=false
   if(rerun){rerun=false;return read(true)}
-  if(!document.hidden)timer=setTimeout(()=>read(false),delay)
+  if(!document.hidden)timer=setTimeout(()=>read(Date.now()-lastDirect>=80000),delay)
  }
 }
 function activate(event){
@@ -86,7 +87,7 @@ function activate(event){
    read(true)
   }catch{}
  }
- if(!event&&cached())read(false)
+ if(!event&&cached()){lastDirect=Date.now();read(false)}
  else read(true)
 }
 window.addEventListener('online',activate)

@@ -40,9 +40,21 @@ if(!current){
 console.log('Published',data)
 // Announce invalidation only. No data, address, credential or wallet is sent to the event relay.
 const start=Date.now()
-const notify=fetch('https://ntfy.sh/th-cfg-cianmanrun-81a79a358344427ea1a0790f6f03e385',{
- method:'POST',body:'invalidate-v1',headers:{Cache:'no',Firebase:'no'},signal:AbortSignal.timeout(5500)
-}).then(r=>r.ok).catch(()=>false)
+async function invalidate(){
+ for(let i=0;i<3;i++){
+  try{
+   const r=await fetch('https://ntfy.sh/th-cfg-cianmanrun-81a79a358344427ea1a0790f6f03e385',{
+    method:'POST',body:'invalidate-v1',headers:{Cache:'no',Firebase:'no'},signal:AbortSignal.timeout(5500)
+   })
+   if(r.ok)return true
+   console.warn('Status relay HTTP',r.status,(await r.text()).slice(0,165))
+   if(r.status<500&&r.status!==408)break
+  }catch(e){console.warn('Signal interrupted',e.message)}
+  await new Promise(r=>setTimeout(r,850*(i+1)))
+ }
+ return false
+}
+const notify=invalidate()
 const url='https://api.github.com/repos/'+repo+'/contents/token.json?ref='+branch
 let verified=false
 for(let n=0;n<6;n++){
@@ -50,5 +62,7 @@ for(let n=0;n<6;n++){
  if(r.ok&&await r.text()===data){verified=true;console.log('Origin confirmed after',Date.now()-start,'ms');break}
  await new Promise(r=>setTimeout(r,600))
 }
-console.log('Refresh signal accepted:',await notify)
+const accepted=await notify
+console.log('Refresh signal accepted:',accepted)
+if(!accepted){console.error('The public write may have succeeded. Wait for automatic readback instead of rewriting.');process.exitCode=2}
 if(!verified)throw Error('Configuration is committed, but the public origin is not verified yet.')
