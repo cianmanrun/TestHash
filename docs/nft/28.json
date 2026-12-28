@@ -1,1 +1,34 @@
-{"name":"Testnet Machine #28","symbol":"MACHINE","description":"A mining machine. The lights on its screen are the last proofs of the one who minted it on Solana's testnet. In a wallet that mines it raises the points.","image":"https://solanatestnetminer.tech/nft/28.png","external_url":"https://solanatestnetminer.tech","attributes":[{"trait_type":"Kind","value":"Normal"},{"trait_type":"Points","value":"x1.25"},{"trait_type":"Body","value":"Graphite"},{"trait_type":"Background","value":"Blush"},{"trait_type":"Lights","value":"Green"},{"trait_type":"Fans","value":"Dark"},{"trait_type":"On top","value":"Power box"}],"properties":{"category":"image","files":[{"uri":"https://solanatestnetminer.tech/nft/28.png","type":"image/png"}],"proofs":["2gz6cMa8fBFoxXcwbH3wRijv156CTYLmSycVhHPTCXVY1aQ9bQLrTHAac2QpEQxWEwcWSi8uEpk75K2JYMiSHB7T","5gZymiEUwpdrNJkQHPLA6HmQywHecxKikYkMhYWFqWSbhjLMC7TMDhXRHktt941wTNFCaQDxdb1GixBrWJvk6t7Z","3aGutQrGBJ7jgJkt8XUfa1KaZJY3rCWtp8k3WtzYvHdKqEw5TTivhNCrxURSUfErwGtvhTYeVY1irMfAAcoy5H41","2hN5EaKWmqH2AQ5KGRqcGYAmEjPZR9pv9Uz3YtjM9Zk8WCzEVkX7YRjVP8uds61CDvMYtqdw7e4n7pvqRgzrvZSm","2WiLEeEdz79qrz9KoPVab3XbU3bVuBgAxNrbo4X8eT4D6mfuupvqvh2ruCGnSG7o93wu5EkkP8xpt5FyF6r31T77","3GPrECuLGwdcrAQisMHSYnCeiF3EVmAAsAJssLXzgUnoYQt9c8kZx83UWJthzkpXWBVF3rBTfPFf6UmFM4CAyBWW","2rFbuXF2oSvnV1gJZUVa5Zt4dumcjojVkF295bzUwYpFv6KJU99ZPLeaLcMnxEs5PCA3zGUGmigFXEFcB6Z7hc6R","5rgoYTaWBej7AaCGkX347i5hXMixJR6BgXyuUkvL5isvbSzqC2KGEZCfA6Y6aXLD2zakvzS4WTcyePgWE5KkfrbQ","2GubFSCFKmbHFMDSiocjerN81BRdqaMMaqoEfYEc5uuXbMCXVGsg9UeqRP3jDTcJ8AqmFU7hsu7xKmUGfYk9PU8H","4Kpox6g3soPBFiKvm3HSFKtwUUNchdAZY1L7ZhcQ6GTMSYRjdHwPDpbiM4tAhyj6kTJed8Pb8oHkbsRGrmxFYdFu","3FEw68G1Gs8P5DeHAcvV4dGjpS6qG93vE7BRn8VY5aUM7RJJv7aEA7sM9LLGsrM89S4m7x5wW2bs1QH7dR54WFbg","37fPrVAsekj8LBSgF9r96z8UB6bxEimhfdzGYRfy7dNLCasvawCqFC1HwyFVknFLG7HgzrMqT3BKaaCMCdcfL1nP"]}}
+{
+  "name": "TestHash design #28",
+  "image": "28.png",
+  "attributes": [
+    {
+      "trait_type": "Kind",
+      "value": "Normal"
+    },
+    {
+      "trait_type": "Points",
+      "value": "x1.25"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Graphite"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Blush"
+    },
+    {
+      "trait_type": "Lights",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Fans",
+      "value": "Dark"
+    },
+    {
+      "trait_type": "On top",
+      "value": "Power box"
+    }
+  ]
+}

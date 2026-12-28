@@ -1,1 +1,34 @@
-{"name":"Testnet Machine #16","symbol":"MACHINE","description":"A mining machine. The lights on its screen are the last proofs of the one who minted it on Solana's testnet. In a wallet that mines it raises the points.","image":"https://solanatestnetminer.tech/nft/16.png","external_url":"https://solanatestnetminer.tech","attributes":[{"trait_type":"Kind","value":"Normal"},{"trait_type":"Points","value":"x1.25"},{"trait_type":"Body","value":"Graphite"},{"trait_type":"Background","value":"Mist"},{"trait_type":"Lights","value":"Amber"},{"trait_type":"Fans","value":"Plain"},{"trait_type":"On top","value":"Cactus"}],"properties":{"category":"image","files":[{"uri":"https://solanatestnetminer.tech/nft/16.png","type":"image/png"}],"proofs":["XnSoT8ke5V7iufSEpBgXwTyoMaJHRkbf83TegWvvmJCcnSehZGAXCtrdqBMSWMggKXavB3LcyTP18BF8JGcLXRU","3GGbo8vj1maK2RDQowURNjvy6Ffibhuiq9SfmaE9zEceDf8gALa97qsMLVLkvy8EgcpC6io6hJdwe3jtGKoaipPq","5mQayo3h1mL14tnY3Q5EsCExC9acqZsYkttkGvWhQcbT4VchFg81bwBbqcL27uuAqdrrM8Y74HZymkAdudUiL3s3","47CN41mdz54dnVmp81dvk9BY4RD8NergdoNZ5ijnCWSYodcWxpKHXVNpgbUtCxbzeAPUFEfhiMuEMKFp5KnhbrpL","2BRv95n22Uc5CtLFJTQiPHZLm1CgwQYneuEbFxw8K2YR2eaz5eDSkEA3mYwN22T4u9i2rMeFMxEFVCQbYpJiBiFY","5WQJqHNutsYHJ7UXMz6beEHDCEHrfQUrkBarhyXcb3yfi791aJXqc4S75N8UaDErwf5Zjb2vmCbhxT58Nf4xnHwq","3ZNTuu6skWUjrjKC3eKVBNm8MXa89BCRpN6yYgUuvsR6hCtNszHrAqK5cEiYZKA3pxwMGP1MYfnjHm6PCVbA3URt","2ckYBYymx3X8TWN5jZ7i3PGSBbusnjVfzzQeFXcDQUFHi1ft52JgmWAR7MFu7juCagooXVi72mGSiMo3jFY4anit","24h5RQmnAfYNMuS63k9wugXuShRvnDWB2XmbSPAPYgBpRRiDS3CEn4A5hg9xk1iprdZ4RBKSbUfVFvB2zEajnfH3","2hEUfdHX1W3omrTwo597wwvNVs5wELujecTSyWa86xn2RQshNtvAoYe9gtv8pYiB7HSVNvkFQ2Phv1qwSGQsCxuL","5exTVRZJ4xF9251YzyBHMYJmAwXUvuRCZryChGemUhwCCV6739tJLwtK5ttibyMdP28cMfoFn6ZiCAN4WERa7tEf","5rwVho5WPnkSdXBmEdiCWHjBd8mxtFo5NBdSGcVFbpGDf7iE1FoK1NPhvr3uh8zgYE5oEx7CjhUkfAEM1wmxQBCR"]}}
+{
+  "name": "TestHash design #16",
+  "image": "16.png",
+  "attributes": [
+    {
+      "trait_type": "Kind",
+      "value": "Normal"
+    },
+    {
+      "trait_type": "Points",
+      "value": "x1.25"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Graphite"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mist"
+    },
+    {
+      "trait_type": "Lights",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Fans",
+      "value": "Plain"
+    },
+    {
+      "trait_type": "On top",
+      "value": "Cactus"
+    }
+  ]
+}

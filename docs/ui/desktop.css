@@ -73,7 +73,7 @@ body:before{content:"";z-index:-1;position:fixed;inset:0;background:url(office.w
 #desktop+.workwin{margin-top:18px}
 .workwin{width:min(1290px,96%);margin:18px auto 0;padding:5px;scroll-margin-top:10px;color:var(--ink);font:16px/1.48 var(--deskfont)}
 .workwin>.winbar{position:relative;margin-bottom:4px}
-.archiveNote{text-align:center;background:var(--paper);font-size:14px;line-height:1.5;padding:7px 12px;border:1px solid #776d5b}
+.service{text-align:center;background:var(--paper);font-size:14px;line-height:1.5;padding:7px 12px;border:1px solid #776d5b}
 .workwin :is(input,button,select,textarea){font-family:var(--deskfont);border-radius:0}
 .workwin :is(h1,h2,h3,h4,b,button,nav a,.title,small,p){letter-spacing:0;word-spacing:0}
 .workwin :is(h1,h2){font:400 clamp(32px,3.2vw,52px)/1 var(--display)}
@@ -161,7 +161,7 @@ body:before{content:"";z-index:-1;position:fixed;inset:0;background:url(office.w
  .workwin .read{font-size:15px}
  .workwin .hero .in{padding-top:21px}
  .workwin #machineGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
- .archiveNote{font-size:12px}
+ .service{font-size:12px}
  .workwin #coin>.in{font-size:12px;line-height:1.4}
  .workwin #mint{font-size:11px}
  .workwin .yours{gap:5px}
@@ -232,3 +232,4 @@ body:before{content:"";z-index:-1;position:fixed;inset:0;background:url(office.w
 @media(max-width:560px){.workwin header .in{padding:8px 7px;row-gap:6px}}
 @media(min-width:761px) and (max-width:940px){.quick .key:not(.xbtn){font-size:14px;gap:4px;padding:5px}.shell .quick .key svg{width:18px}}
 @media(min-width:761px) and (max-width:800px){.shell .quick .key:not(.xbtn){font-size:0;gap:0;width:44px}}
+.spatial #benchArt{visibility:hidden}.spatial .station{height:69%;bottom:13%}.spatial .station span{z-index:3}

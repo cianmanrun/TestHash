@@ -1,50 +1,31 @@
-"""Rebuild the read-only GitHub Pages edition without changing the archive."""
-import json, re
+"""Generate the static TestHash site. No network or secrets required."""
+import re,shutil
 from pathlib import Path
-import preview as archive
-from desktop import wrap
+from desktop import names,icons,icon,base,desk,shell,library
+def read(p):return Path(p).read_text(encoding='utf-8-sig')
+for f in ['three.core.min.js','three.module.min.js']:
+    shutil.copyfile('node_modules/three/build/'+f,'docs/ui/three/'+f)
+shutil.copyfile('node_modules/three/LICENSE','docs/ui/three/LICENSE')
+shutil.copyfile('node_modules/@solana/web3.js/lib/index.iife.min.js','docs/web3.js')
+for route,title in names.items():
+    folder=Path('docs')/route.strip('/')
+    folder.mkdir(exist_ok=True)
+    paper=route=='/whitepaper'
+    s=read('templates/paper.html' if paper else 'templates/main.html')
+    bar=f'<div class="shell winbar workbar">{icon(icons[list(names).index(route)])}<b>TestHash · {title}</b><a href="/TestHash/" title="Return to desktop">{icon("close",16)}</a></div>'
+    extra=library().replace('data-page="nfts market"',f'data-page="{route[1:]}"') if route in ['/market','/nfts'] else ''
+    if paper:
+        s=s.replace('@@PAPER@@',read('templates/protocol.html'))
+    elif route!='/':
+        s=s.replace('<title>TestHash</title>',f'<title>{title} · TestHash</title>').replace('https://cianmanrun.github.io/TestHash/"','https://cianmanrun.github.io/TestHash'+route+'/"')
+    s=s.replace('@@BAR@@',bar).replace('@@DESKTOP@@',desk() if route=='/' else '').replace('@@EXTRA@@',extra)
+    s=s.replace("worker-src 'none'","worker-src 'self'").replace("script-src 'self'","script-src 'self' 'wasm-unsafe-eval'").replace("connect-src 'self'","connect-src 'self' https://api.testnet.solana.com https://api.github.com/repos/cianmanrun/TestHash/contents/token.json https://ntfy.sh/th-cfg-cianmanrun-81a79a358344427ea1a0790f6f03e385/sse https://raw.githubusercontent.com/cianmanrun/TestHash/token-config/")
+    s=s.replace('</head>','<link rel="stylesheet" href="/TestHash/ui/live.css"></head>')
+    target=base+route.strip('/')+'/' if route!='/' else base+'#console'
+    s=s.replace('href="'+target+'">','href="'+target+'" aria-current="page">')
+    s+=shell(route)
+    if route=='/':s+='<script src="/TestHash/ui/rigs.js"></script><script type="module" src="/TestHash/ui/room.js"></script>'
+    s+='<script src="/TestHash/ui/desktop.js"></script><script src="/TestHash/web3.js"></script><script type="module" src="/TestHash/ui/live.js"></script><script type="module" src="/TestHash/ui/token.js"></script></body></html>'
+    assert '@@' not in s and 'snapshot' not in s.lower()
+    (folder/'index.html').write_text(s,encoding='utf8')
 
-root=Path(__file__).resolve().parent
-out=root/'docs'
-prefix='/TestHash/'
-host='https://cianmanrun.github.io'+prefix
-archive.verify()
-out.mkdir(exist_ok=True)
-(out/'.nojekyll').touch()
-def put(name,data):
-    p=out/name
-    p.parent.mkdir(parents=True,exist_ok=True)
-    p.write_bytes(data.encode('utf8') if isinstance(data,str) else data)
-for src in archive.site.rglob('*'):
-    if src.is_file() and src.suffix!='.html' and not src.relative_to(archive.site).parts[0].startswith('_'):
-        put(src.relative_to(archive.site),src.read_bytes())
-for group,rows in archive.rank.items():
-    put('data/'+group+'.json',json.dumps(rows,separators=(',',':')))
-for key in archive.items:
-    if key.startswith('/api/') and key.split('?')[0][5:] not in archive.rank:
-        put('data/'+key.split('?')[0][5:]+'.json',archive.get(key))
-put('snapshot.js',(root/'snapshot-api.js').read_text('utf-8-sig'))
-csp="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' blob: data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; worker-src 'none'"
-pages=(root/'pages.txt').read_text('utf-8-sig').splitlines()
-for route in pages:
-    s=archive.lookup(route)[0].decode('utf8')
-    s=s.replace('<head>',f'<head><meta http-equiv="Content-Security-Policy" content="{csp}"><meta name="referrer" content="no-referrer">',1)
-    s=s.replace('/__local.js','/snapshot.js')
-    s=s.replace('https://solanatestnetminer.tech/',host)
-    s=s.replace("href = 'https://solanatestnetminer.tech' + (page === 'home' ? '/' : '/' + page)", "href = location.origin + '"+prefix+"' + (page === 'home' ? '' : page + '/')")
-    s=s.replace('url(/archivo.woff2)','url('+prefix+'archivo.woff2)')
-    def link(m):
-        name=m[2]
-        return m[1]+prefix+name.lstrip('/')+('/' if name!='/' and name in pages else '')+'"'
-    s=re.sub(r'((?:href|src)=")(/[^"]*)"',link,s)
-    s=s.replace("from './","from '"+prefix).replace('src: '+chr(96)+'/nft/', 'src: '+chr(96)+prefix+'nft/').replace('.src = '+chr(96)+'/nft/', '.src = '+chr(96)+prefix+'nft/')
-    s=s.replace('location.pathname]', 'window.archivePath(location.pathname)]')
-    s=s.replace("pageOf = (path) => (path ===", "pageOf = (raw) => { const path=window.archivePath(raw);return (path ===").replace(': null); let at = pageOf', ': null); }; let at = pageOf')
-    s=s.replace('a[href^="/"]','a[href^="'+prefix+'"]')
-    s=re.sub(r'async function ask\(path, body\) \{.*?\n\}', 'const ask = window.archiveRead;', s, count=1, flags=re.S)
-    s=s.replace("import { connect, findWallets } from '"+prefix+"wallets.js';","const findWallets=cb=>cb([]);")
-    s=s.replace("function openWallets() {", "function openWallets() { return window.archiveNotice();")
-    s=s.replace('<meta charset="utf-8">','',1).replace('<head>',"<head><meta charset=\"utf-8\"><script>window.archivePath=p=>'/'+p.slice("+str(len(prefix))+").replace(/\\/?(?:index\\.html)?$/,'');</script>",1)
-    s=wrap(s,route)
-    put(route.strip('/')+'/index.html' if route!='/' else 'index.html',s)
-print('Published',len(pages),'routes', {k:len(v) for k,v in archive.rank.items()})

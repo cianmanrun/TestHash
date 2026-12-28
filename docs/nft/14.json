@@ -1,1 +1,34 @@
-{"name":"Testnet Machine #14","symbol":"MACHINE","description":"A mining machine. The lights on its screen are the last proofs of the one who minted it on Solana's testnet. In a wallet that mines it raises the points.","image":"https://solanatestnetminer.tech/nft/14.png","external_url":"https://solanatestnetminer.tech","attributes":[{"trait_type":"Kind","value":"Normal"},{"trait_type":"Points","value":"x1.25"},{"trait_type":"Body","value":"Bone"},{"trait_type":"Background","value":"Haze"},{"trait_type":"Lights","value":"Green"},{"trait_type":"Fans","value":"Plain"},{"trait_type":"On top","value":"Antennas"}],"properties":{"category":"image","files":[{"uri":"https://solanatestnetminer.tech/nft/14.png","type":"image/png"}],"proofs":["ZiCTDVbXswu5enJSXork1otv3awLgyQM8dMDmPw5tSvsQXpLzbYkxHBxW24ihBG9QhxCfibbsBDvdrNDwtYdRy2","3vER5DFsWvRg25MA3mNWsiwPxCVgqP18CpQzA2BDNoSbwmV3edsYtk65aUAw9hbpxVeLm5gGYtp5vUepNwfAeU5x","4cavKqVVrTPF1LjSLJBzwU6K6pNaLVq9RDi1VDyhktt6N5wB7G775Ti9JMpfJTGmGUWaUB76NvVnnvFkecdvvVD3","y58NUd1zSJaHwE3PpNxowReqf3mYW2rCbd1tLACHfKVfkMeKAJRQJvbaCSwp4oKphhKbqxiqnV84Nri543RHgj4","TQC9UrsbZULNDbw9DBohqPn6A4HeotK7aUBZMEbJsLaRvZiZeBXYzYN2XamNnmqgLSRLyQhm13tnqMhwQqcN1X6","ZSxwW1arRrzdZuq8sqS7wiUibvHoMt6Nyk7sUCzEyrRDNt2ckSGSjSCE9eKkNCa5F2TRBc6tusvSz4HGFsSAdk7","3YEJYzfszjAyhUuZ1NR1qEYUkhn5F8NTcBZs6az2GZzW55gZ5Q8PMMKosbrEYpHV6bPqPEGKJdXaryPrtruV1euB","5xNLH39mheavpQ78AeUvBUNDWoKbqTyDKgqCFMoP17t1L9SG7mYo7YXnbZ1odFtvaLJqMK25HgeDGemk5eELpNYX","f7jMeWyYusnNpXyoU1xp1tHCPRwNyHk4ruRhFfGBYYEPsQW4Rqjse8GMxJV7GzUyNbrWYD7KXMdZRbpxne1d13M","27WwsGpjWauqcg2JgTnQFvBhbVicGyf5LyPUFh91Dz3SxmemiSP5j8nTnxGq3YXiUyRHnQ2vUAqFfg1BgviYNJv7","4zwqbZeMpgTk1D4HkqUuU7vf6Atf9udksyc3u4vRzhANaFUnsEHKY1LSchTkEPkfdZSkLShZnvFYn3TEqUDH4obh","4HyPNws1hE8tsRARN3Yacpom9ru44iHDdJFgcEBCXNikzCjgCyxfHFqhnnSGzQf57wtyPbVzekh8rk9YCxrxbfPD"]}}
+{
+  "name": "TestHash design #14",
+  "image": "14.png",
+  "attributes": [
+    {
+      "trait_type": "Kind",
+      "value": "Normal"
+    },
+    {
+      "trait_type": "Points",
+      "value": "x1.25"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Bone"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Haze"
+    },
+    {
+      "trait_type": "Lights",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Fans",
+      "value": "Plain"
+    },
+    {
+      "trait_type": "On top",
+      "value": "Antennas"
+    }
+  ]
+}

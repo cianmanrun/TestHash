@@ -1,1 +1,34 @@
-{"name":"Testnet Machine #19","symbol":"MACHINE","description":"A mining machine. The lights on its screen are the last proofs of the one who minted it on Solana's testnet. In a wallet that mines it raises the points.","image":"https://solanatestnetminer.tech/nft/19.png","external_url":"https://solanatestnetminer.tech","attributes":[{"trait_type":"Kind","value":"Normal"},{"trait_type":"Points","value":"x1.25"},{"trait_type":"Body","value":"Mustard"},{"trait_type":"Background","value":"Blush"},{"trait_type":"Lights","value":"Pink"},{"trait_type":"Fans","value":"Dark"},{"trait_type":"On top","value":"Duck"}],"properties":{"category":"image","files":[{"uri":"https://solanatestnetminer.tech/nft/19.png","type":"image/png"}],"proofs":["VAuyejv5rAnyxtXYYVy8zwM5wXRskNvVgwzPKeTpiFVK5LbtUV5zu8FP6YqfiZe5jN5zBKcwuGtdcDR5kuMMraG","FSK9EUM22LcMHok2U2cLnoA6r2ztPveCCYhmE8wzjakHjVczKsYE8NJV2WjHF7sFhkF4FMoqDxUBsscCAq9bZcJ","3P3Ex1m1cFNF77cuC8so2mtTf2wj8TBhYR8YK6bHkBJb5WywWump7fMhmGVzhX5XoJWYhYiXBYSaMNcLfMamaabk","fBV2ZiAedUwC2NRTcoEZmnJcZB7RU61ieUhxVhkLNeEJ4TucBniJMqXeXJ9qBmHN4hQMq8rHCyoMBMPxV5zDr8Q","4wav9EEveDf4QGAVoCktCF1fpXRLcd8EzTXqxWmqayMSiy5tJbw9i6SRsCsM3uGyvGfc9SqoveNuKQ8xxjeVWAL8","3L4eFNHEa1ZNG3DuY99tfiwUTRhuAL7aTvB99f9tjqMwMyTmVKFZ2dKkzn4WYUumXtGmgyYrmoyaLC1rUSEGS4JH","5KLMix2KQqQwWAU5XvpTq3PQU8hzyiJcYXQUsMkFmJzJMNdUvjBCZ7cJBP9xKxB1obHXYiuwnS9Bfxsuj89sgwU","2MWAcPDxomNLvTRJD6VZCZjybajV975e7WtzPdtPmY2E8znG1rd5qA5TzKPNMymFgF6XwnL3BPcvHBg1hsgrNWbC","34WkCtjv4sdBfE94WaLCQ49EUYBTmq5P2MeymjBQZZwp5HdsunJ2du7cnxLRdXCJCxBhH9iDTWbYYzyBMEXEM5Lu","5SR8dehJ9HcPtvSGrtXSRWsJYpQzY6K47EzJ1z9m5s8GP9xPVhGWUT3STB53Be6BpA8iNSTJjsXvc4VgVVo371dM","22NCyxpDZDRobzvE2dbFj8xNNQqTG1pmZreRmSwxFfwSX1ugtn58mHf94edy6eKTrvTGXJYY4LVC67KvgG1fvLsR","2EiYwmJ9ebTJFN8QNnGCsD3TzkeiuPjHNawt4bHmxCQrTbrhCMLy4qCNx4TrsYPSmz5PoRo1yCSAbEHqze3V1rZW"]}}
+{
+  "name": "TestHash design #19",
+  "image": "19.png",
+  "attributes": [
+    {
+      "trait_type": "Kind",
+      "value": "Normal"
+    },
+    {
+      "trait_type": "Points",
+      "value": "x1.25"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Mustard"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Blush"
+    },
+    {
+      "trait_type": "Lights",
+      "value": "Pink"
+    },
+    {
+      "trait_type": "Fans",
+      "value": "Dark"
+    },
+    {
+      "trait_type": "On top",
+      "value": "Duck"
+    }
+  ]
+}

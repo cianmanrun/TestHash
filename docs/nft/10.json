@@ -1,1 +1,34 @@
-{"name":"Testnet Machine #10","symbol":"MACHINE","description":"A mining machine. The lights on its screen are the last proofs of the one who minted it on Solana's testnet. In a wallet that mines it raises the points.","image":"https://solanatestnetminer.tech/nft/10.png","external_url":"https://solanatestnetminer.tech","attributes":[{"trait_type":"Kind","value":"Normal"},{"trait_type":"Points","value":"x1.25"},{"trait_type":"Body","value":"Sky"},{"trait_type":"Background","value":"Mist"},{"trait_type":"Lights","value":"Amber"},{"trait_type":"Fans","value":"White"},{"trait_type":"On top","value":"Duck"}],"properties":{"category":"image","files":[{"uri":"https://solanatestnetminer.tech/nft/10.png","type":"image/png"}],"proofs":["3gDxcUbC6ARR4XWbci3vzQbJFmqokztz1RTMXwk6FxF52jW993QXQJfPjP2gCXzuzsVKxHHZfKtQ8huDFm7GjcNL","3FEC7RZFptU6ytR5X5Gzng4BFHVGgy9FT7ggMCnggwHyb3JkTyXnWqvvmqqu8PyffWzRPc3yKQ1CRq9a4gjHBzuq","5CUwVy6v15dZ4xwGXYCvB2a5E6ZVeMF12gEfKSt2XxH8gwrSitm3caxYsqZZXQTHCjmEnkQhJaFKVwed9rpQSMre","poRE7GYGAQPqFGsTSWkTYdLGq94LnXS1WiD5FcZqMCVnF5LFvjWrsMG3Yb6izPERYVX5zAtxriBfUZHyuBy2NUE","3SpXErx8aaVwYBehuzxb43Eaxn2uNYHQhTw4HcNXNqDHBv5V5GX194GYHPQXZQbzaEdUMgJVgcmsba65bgZACzmA","2qsR8pY3q9y7RFRxPDn7LtGTzXbMpKrkAvZXBvy1iGhoChxygu5T38tyPL4F3owKGaZs6JhTCznkj999FjRwq1fF","iTuWkWfsaWT354gD4Kf857agZcUQw7WRK3ofacqFntBDTgiX26uXQFCgH7hs1PWhYtow9oZ2aSds4fE8mm4a1y6","VuE72AH29RURXFj7UM4LwbYtU6XRPiooiaqLjwiL2a1YXhuUfjvyz8FUHoYwvDJqnnJmz3X9C178VHNXqLkvVQ4","33Q5ApgeHXTCKH5gg6ihpUGJJmcnbCrc9c43ocNyzx8fsCCJp1M9aEhMg55MDK12D3CBWkKYMPSLGZgTKXzmvXf7","4WFRwmT5jDiz8zfvrQWmzQnLC7nWh6kzkJXpLF9wPipB2uVHAPWPHKF23dmuVQvSgwD6yzBrkhcnkvfNrNPujazq","Q7q75nNrsfigLRNTfZyJko4FkeSMv2VnytoUYRmEid3FHUSGjKKNG1GvbgPLRnXT76vu5PJsRcRK3ZDwAWMhezB","2uUnZz6uuXPtVyZJv2NqBWzR6bxVG72iQVyw57K26e6JGEGg1kY3fUA24uxVdNfUVfqgoZDgUD8Ur6vmupNHaJaU"]}}
+{
+  "name": "TestHash design #10",
+  "image": "10.png",
+  "attributes": [
+    {
+      "trait_type": "Kind",
+      "value": "Normal"
+    },
+    {
+      "trait_type": "Points",
+      "value": "x1.25"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Sky"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Mist"
+    },
+    {
+      "trait_type": "Lights",
+      "value": "Amber"
+    },
+    {
+      "trait_type": "Fans",
+      "value": "White"
+    },
+    {
+      "trait_type": "On top",
+      "value": "Duck"
+    }
+  ]
+}

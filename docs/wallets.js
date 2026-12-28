@@ -25,8 +25,9 @@ export async function connect(W, wallet, { silent = false, onChange = () => {} }
   return {
     name: wallet.name, key: new W.PublicKey(account.address),
     async sign(tx) {
-      const transaction = tx.serialize({ requireAllSignatures: false, verifySignatures: false });
-      const [r] = await wallet.features['solana:signTransaction'].signTransaction({ account, transaction: new Uint8Array(transaction) }).catch(() => { throw new Error('It was not signed in ' + wallet.name + ', so nothing was sent.'); });
+      if (!account.chains.includes('solana:testnet')) throw Error('Select a wallet account that supports Solana Testnet.');
+      const transaction = tx.serialize();
+      const [r] = await wallet.features['solana:signTransaction'].signTransaction({ account, chain: 'solana:testnet', transaction: new Uint8Array(transaction) }).catch(() => { throw new Error('It was not signed in ' + wallet.name + ', so nothing was sent.'); });
       return r.signedTransaction;
     },
     /** Stops listening, without telling the wallet to forget this site. */

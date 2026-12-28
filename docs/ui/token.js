@@ -1,0 +1,83 @@
+// One public record. This module never receives GitHub credentials or trusts a remote URL.
+import {short,text} from './common.js'
+const endpoint='https://raw.githubusercontent.com/cianmanrun/TestHash/token-config/token.json'
+let revision=0,running=false,timer,delay=30000,mint=null
+const labels=document.querySelectorAll('[data-ca]')
+function render(config){
+ if(config?.project!=='TestHash'||!Number.isSafeInteger(config.revision)||config.revision<=revision)return
+ if(config.mint!==null){
+  if(typeof config.mint!=='string'||!/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(config.mint))throw Error('Invalid address')
+  if(new window.solanaWeb3.PublicKey(config.mint).toBase58()!==config.mint)throw Error('Invalid mint')
+ }
+ revision=config.revision;mint=config.mint
+ document.documentElement.dataset.tokenRevision=revision
+ for(const b of labels){
+  b.disabled=!mint
+  b.textContent=mint?'CA '+short(mint)+' ⧉':'CA  TBA'
+  b.title=mint?'Click to copy '+mint:'Contract address not announced'
+  b.setAttribute('aria-label',b.title)
+  b.onclick=async()=>{
+   const value=mint
+   if(!value)return
+   try{
+    await navigator.clipboard.writeText(value)
+    if(mint!==value)return
+    b.textContent='CA copied'
+    setTimeout(()=>{if(mint===value)b.textContent='CA '+short(value)+' ⧉'},1200)
+   }catch{window.prompt('Copy the contract address',value)}
+  }
+ }
+ for(const a of document.querySelectorAll('[data-pump]'))a.href=mint?'https://pump.fun/coin/'+mint:'https://pump.fun/'
+ for(const n of document.querySelectorAll('[data-mint]'))n.textContent=mint||'TBA'
+ for(const n of document.querySelectorAll('[data-launch-note]'))n.textContent=mint?'No funded mainnet payouts or NFT sale are active.':'No mainnet token, NFT sale or funded payout pool is active.'
+ text('yMint',mint||'TBA')
+}
+
+const source='https://api.github.com/repos/cianmanrun/TestHash/contents/token.json?ref=token-config'
+const topic='https://ntfy.sh/th-cfg-cianmanrun-81a79a358344427ea1a0790f6f03e385'
+let stream,lastHint=0,rerun=false,queued
+async function read(fast=false){
+ clearTimeout(timer)
+ if(document.hidden)return
+ if(running){rerun=rerun||fast;return}
+ running=true
+ const controller=AbortSignal.timeout(6000)
+ try{
+  const url=fast?source+'&t='+Date.now():endpoint
+  const headers=fast?{Accept:'application/vnd.github.raw+json'}:{}
+  const r=await fetch(url,{headers,credentials:'omit',cache:'no-store',signal:controller})
+  if(!r.ok)throw Error('Configuration unavailable')
+  render(await r.json())
+  delay=30000
+ }catch{delay=revision?30000:6000;if(!revision&&fast)setTimeout(()=>read(false),150)}
+ finally{
+  running=false
+  if(rerun){rerun=false;return read(true)}
+  if(!document.hidden)timer=setTimeout(()=>read(false),delay)
+ }
+}
+function activate(){
+ stream?.close();clearTimeout(timer)
+ if(document.hidden)return
+ // Public, untrusted invalidation signal. Neither mint nor URL is taken from it.
+ stream=new EventSource(topic+'/sse')
+ stream.onmessage=evt=>{
+  try{
+   const hint=JSON.parse(evt.data)
+   if(hint.message!=='invalidate-v1')return
+   if(Date.now()-lastHint<4000){
+    clearTimeout(queued)
+    queued=setTimeout(()=>{lastHint=Date.now();read(true)},4100)
+    return
+   }
+   lastHint=Date.now()
+   read(true)
+  }catch{}
+ }
+ read(true)
+}
+window.addEventListener('online',activate)
+window.addEventListener('pagehide',()=>{stream?.close();clearTimeout(timer)})
+window.addEventListener('pageshow',e=>{if(e.persisted)activate()})
+document.addEventListener('visibilitychange',activate)
+activate()

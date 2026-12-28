@@ -1,1 +1,38 @@
-{"name":"Testnet Machine #23","symbol":"MACHINE","description":"A mining machine. The lights on its screen are the last proofs of the one who minted it on Solana's testnet. In a wallet that mines it raises the points.","image":"https://solanatestnetminer.tech/nft/23.png","external_url":"https://solanatestnetminer.tech","attributes":[{"trait_type":"Kind","value":"Rare"},{"trait_type":"Points","value":"x1.5"},{"trait_type":"Body","value":"Bone"},{"trait_type":"Second body","value":"Graphite"},{"trait_type":"Background","value":"Sand"},{"trait_type":"Lights","value":"Ice"},{"trait_type":"Fans","value":"Dark"},{"trait_type":"On top","value":"Cactus"}],"properties":{"category":"image","files":[{"uri":"https://solanatestnetminer.tech/nft/23.png","type":"image/png"}],"proofs":["dZNAkz1CtVMnMkZCYfo9ZZ9Nx6KrooxZHxmyaVXc7vS4VTKUResPvSPLhQTykVpMdzBAPGJEincPUkVj3JeZUbX","5nezDTmx1SMuYxtvaZmWqefUCcX8REXfnUrmRg7YMq11HqYsHzr8m7RbRxw13dJDbmkdhnS7zbMMt9t7XNwzyhm","THKTeqWuPHqZwzaKBXxPrAHhQw9i8K6q1V3qgU718NgNdCP2sBxAGCP5g6wSGEVbUDkYZngtMEwCwmk9xVnGzWE","5WPuntGm6mZQ9L53bvwoG4sHU7e3ZBWQjEAV4RGxPKWxCGmhRFRUqcovHinLssxGoXvMiwoZQg2jAcnck8kj4CQ7","2gAYb2bwCic2mx8Go2VuasGaigm4YrtYARpycQMmyhUJWTux7FM7ePAK31FHFQXntKtpbqjjNJoWJ7L1uDpTshjF","3JGnUne4usvrntkrc3JB8c84i4Q5yPXNCbNxcevK2ZNLsvAThHF1FrNfgiU6jfWNBAbbya1q7Hcd5ubQeP7nUeTf","XChwmAN8xjvpAX8KceVGcqtZQrrYpLFiWx57Y2xD2ijL3L4wKWmKpP4EiyBLE7EyYdT13i8QmvhVY7j61bchvQg","2XJz5LuLbS4SbpkCXwYAFDGwora52g7KnpuTXYnYT8AbrsN2HsNrhoo4K83TA6i6XPhrJezYPWFc1WxnMQi7bFE8","3iFDJsEAt2kYwo8hwcx3Ana2BuAXehmGLYK95ka2QFQYRLWcWRJSSYRwUDevoSHPeMnrbAAv4PVEWHBEAHLr2Qvt","2JGFLMxDTHjSKmNcFMMaJy8ubYXRMQijYbJRQaPGhkq6A45HAoRozMHCdXWPKU9iJwDy7CzUivZueK55WnndnPpe","5qKJUNvTBT8FjHv2zoZhgeyVLYcAkiYxE69XSkd85CUKVCaaTFNqK5ZJN2zReARtHZwuoxgPCEqauzdjXz381KaN","knx3xir72fBWNmqV8jNHDYkcfz7QXxwZ7XwNScGSc4uPjT9oXF7p3UwBd4F7PaSQSTrtHQDsDMxAAWuRxkAo2C7"]}}
+{
+  "name": "TestHash design #23",
+  "image": "23.png",
+  "attributes": [
+    {
+      "trait_type": "Kind",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Points",
+      "value": "x1.5"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Bone"
+    },
+    {
+      "trait_type": "Second body",
+      "value": "Graphite"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Sand"
+    },
+    {
+      "trait_type": "Lights",
+      "value": "Ice"
+    },
+    {
+      "trait_type": "Fans",
+      "value": "Dark"
+    },
+    {
+      "trait_type": "On top",
+      "value": "Cactus"
+    }
+  ]
+}

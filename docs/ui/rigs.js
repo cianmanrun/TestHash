@@ -105,9 +105,10 @@ function frame(t){
  for(const [x,y,i] of lamps)rect(x,y,4,5,Math.floor(t/345+i)%4?'#b8ed70':'#586943')
 }
 let id,visible=false,last=-100;
-function draw(t){if(!visible||document.hidden||reduced.matches)return;if(t-last>48){frame(t);last=t}id=requestAnimationFrame(draw)}
+function draw(t){if(!visible||document.hidden||reduced.matches||canvas.parentElement.classList.contains("spatial"))return;if(t-last>48){frame(t);last=t}id=requestAnimationFrame(draw)}
 function sync(){cancelAnimationFrame(id);draw(performance.now())}
 frame(0)
+new MutationObserver(sync).observe(canvas.parentElement,{attributeFilter:['class']})
 new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync()}).observe(canvas)
 document.addEventListener('visibilitychange',sync);reduced.addEventListener('change',sync)
 const top=document.querySelector('#mast');

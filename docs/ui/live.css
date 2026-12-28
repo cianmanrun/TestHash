@@ -1,0 +1,51 @@
+#choices{display:grid;gap:8px;margin-bottom:10px}
+#choices .key{width:100%;justify-content:flex-start}
+#walletInfo .inside{max-height:72vh;overflow:auto}
+#feedback,.service,#purpose,#publishStatus,#verdict,#walletInfo .key,.workwin dd,.workwin code{overflow-wrap:anywhere}
+#purpose,.workwin #receipts .read{font-size:15px;line-height:1.35;margin:8px 0}
+.workwin .tools,#wallets{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.workwin .tools button,#wallets button,.workwin #export,.workwin #older,.workwin #get{background:var(--face);box-shadow:var(--lift);min-height:34px;padding:6px 11px;font-weight:bold;color:var(--ink);font-size:15px}
+.workwin button:disabled{cursor:not-allowed;opacity:.65}
+#signature{flex:1;min-width:180px}
+#verdict,#publishStatus,#payNote,#burnStatus{margin:12px 0;line-height:1.4}
+#verdict:empty,#publishStatus:empty{display:none}
+#verify,#receipts,#catalog{scroll-margin-top:12px}
+.workwin .curve,.workwin .chart{min-height:90px;height:auto;display:flex;flex-direction:column;justify-content:center;color:var(--soft);font-size:15px}
+.timeline{height:100px;display:flex;gap:2px;align-items:flex-end;border-bottom:1px solid #6b6048}
+.timeline button{flex:1;min-width:0;min-height:1px;padding:0;background:var(--bar);box-shadow:none}
+.timeline button:hover,.timeline button:focus{background:#ac6338}
+#machineGrid button[hidden]{display:none!important}
+.workwin #mineStatus,.workwin #chance{white-space:normal;font-size:15px}
+.workwin .say{height:auto;min-height:45px}
+#publish:not(:disabled){background:var(--bar);color:#fff}
+#gpu[aria-pressed=true]{background:var(--bar);color:white}
+@media(max-width:760px){.spatial .station span{font-size:13px}.workwin .tools{gap:10px}#signature{flex:1 0 100%;min-width:0}#wallets button{font-size:14px}}
+@media print{#dock,#walletInfo,.workbar,.get,.paperwin nav{display:none!important}html,body,body:before,.workwin,.paperwin,.paperwin *{background:white!important;color:#171717!important;box-shadow:none!important}body:before{display:none}.workwin,.paperwin main,.paperwin .in{display:block!important;margin:0!important;padding:0!important;width:100%!important;max-width:none!important}.paperwin h2{break-after:avoid}.paperwin table,tr,.paperwin p{break-inside:avoid}}
+
+html[data-at=ranking] #payouts>h2 .full,html[data-at=ranking] #payouts>.two>div:first-child{display:none!important}
+html[data-at=ranking] #payouts>h2 .trial{display:inline!important}
+html[data-at=ranking] #payouts>.two{display:block}
+html[data-at=ranking] #board{max-width:860px}
+#purpose{font-size:16px}
+#guest,.workwin #wallets button{white-space:normal}
+.workwin #wallets{display:flex!important}
+#doneList li{font-size:14px;min-width:118px}
+#choices .key{white-space:normal}
+.workwin .curve .timeline button{cursor:pointer}
+#localRows td{white-space:nowrap}
+#localRows td:last-child{text-align:right}
+.paperwin nav[aria-label=Contents]{max-width:100%;overflow:auto}
+@media(max-width:760px){.paperwin nav[aria-label=Contents]{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row!important;gap:6px}.paperwin nav[aria-label=Contents] a{white-space:normal!important;line-height:1.25;text-align:left;justify-content:start}}
+
+@media(min-width:761px) and (max-width:950px){#desktop .bench{min-width:0;width:100%}#desktop .shift{display:none}}
+@media(max-width:520px){.workwin #sheet{max-width:205px;margin:auto}.workwin .hero .in{padding-top:18px}.workwin #purpose{font-size:14px}.workwin .hero h1{font-size:36px}}
+@media(hover:none){.shell .station span{opacity:1;font-size:12px;padding:2px 6px;transform:translateY(-80%)}}
+#meter{transition:width .21s linear}
+#machineGrid button{cursor:pointer}
+
+#desktop .links .ca{font:inherit;background:transparent;box-shadow:var(--sink);color:var(--ink);white-space:pre;min-height:30px;opacity:1;padding:5px 10px}
+#desktop .links .ca:not(:disabled){cursor:copy}
+#desktop .links .ca:not(:disabled):hover{background:#ebe4d2}
+#desktop .links .ca:disabled{cursor:default}
+@media(max-width:480px){#desktop .links{gap:9px;font-size:13px}#desktop .links .ca{padding:4px 6px}}
+@media(max-width:360px){#desktop .links{gap:6px;font-size:12px}#desktop .links .ca{padding:3px}}

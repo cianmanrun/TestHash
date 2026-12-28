@@ -64,61 +64,6 @@ if(desk){
  }
  panel.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{if(panel.classList.contains('maxed'))max()}))
 }
-const address=by('walletInfo')
-document.addEventListener('click',e=>{
- const button=e.target.closest('[data-address],#join,#wallets button,#startStop,#bench,[data-demo]')
- if(!button)return
- e.preventDefault();e.stopImmediatePropagation()
- if(button.matches('#startStop,#bench,[data-demo]'))window.archiveNotice()
- else address.showModal()
-},true)
-by('mineForm')?.addEventListener('submit',e=>{e.preventDefault();e.stopImmediatePropagation();window.archiveNotice()},true)
-address.querySelector('[data-shut]').onclick=()=>address.close()
-window.archiveNotice=()=>{
- by('readonlyMessage')?.remove()
- const msg=document.createElement('div')
- msg.id='readonlyMessage';msg.setAttribute('role','status')
- msg.textContent='Read-only snapshot. Mining, benchmarking and transactions are offline.'
- document.body.append(msg);setTimeout(()=>msg.remove(),4200)
-}
-const lookup=by('lookupForm')
-if(lookup){
- const result=by('historyResult')
- lookup.onsubmit=async e=>{
-  e.preventDefault()
-  const address=lookup.elements.address.value.trim()
-  result.textContent='Reading public records...'
-  try{
-   const page=await window.archiveRead('/api/board?find='+address)
-   const rank=page.list.find(row=>row[1]===address)
-   const payments=await fetch('/TestHash/data/claims.json').then(r=>r.json())
-   const rows=payments.filter(r=>r[1]===address)
-   const total=rows.reduce((sum,r)=>sum+BigInt(r[2]),0n)
-   result.textContent=(rank?'Rank #'+rank[0]:'Not in the ranking')+' / '+rows.length+' saved payouts / '+(Number(total)/1e9).toFixed(9)+' SOL'
-   for(const [when,,lamports,signature] of rows){
-    const item=document.createElement('a')
-    item.href='https://explorer.solana.com/tx/'+signature;item.target='_blank';item.rel='noopener'
-    item.textContent=new Date(when*1000).toISOString().slice(0,16).replace('T',' ')+' UTC / '+(Number(lamports)/1e9).toFixed(9)+' SOL'
-    result.append(item)
-   }
-  }catch{result.textContent='Could not read the saved records. Please retry.'}
- }
-}
-address.querySelector('form').onsubmit=e=>{
- e.preventDefault()
- const term=by('walletSearch').value.trim()
- address.close()
- if(document.documentElement.dataset.at==='ranking'){
-   by('find').value=term
-   by('find').dispatchEvent(new Event('input',{bubbles:true}))
-   by('find').scrollIntoView({block:'center'})
- }else location.assign('/TestHash/ranking/#find='+encodeURIComponent(term))
-}
-const term=new URLSearchParams(location.hash.slice(1)).get('find')
-if(term&&by('find'))window.addEventListener('load',()=>{
- by('find').value=term.slice(0,44)
- by('find').dispatchEvent(new Event('input',{bubbles:true}))
-})
 if(by('machineGrid')){
  const all=[...by('machineGrid').children],filter=by('filterKind')
  const modal=document.createElement('dialog')
@@ -140,7 +85,7 @@ if(by('machineGrid')){
   props.textContent='Reading parts…'
   if(!modal.open)modal.showModal()
   try{
-   const data=await window.archiveRead('/nft/'+id+'.json')
+   const data=await fetch('/TestHash/nft/'+id+'.json').then(r=>r.json())
    if(pool[selected]!==item)return
    props.replaceChildren(...data.attributes.map(a=>{
     const line=document.createElement('div'),value=document.createElement('b')
